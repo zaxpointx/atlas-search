@@ -1,0 +1,37 @@
+{
+ "nist-800-61r3:nvlpubs.nist.gov_nistpubs_SpecialPublications_NIST.SP.800-61r3.pdf": {
+  "Page 10": [
+   "when does a strange computer event count as a real security incident"
+  ],
+  "Page 12": [
+   "why did the advice for handling hacks change from the old four step cycle"
+  ],
+  "Page 15": [
+   "who needs to be involved when a company gets hacked"
+  ],
+  "Page 17": [
+   "what should be written in a plan for handling a hack"
+  ],
+  "Page 28": [
+   "what plans should we have ready before something goes wrong"
+  ],
+  "Page 36": [
+   "we have several attacks at once, which do we deal with first"
+  ],
+  "Page 39": [
+   "who do we have to tell after customer data leaks"
+  ],
+  "Page 40": [
+   "how do we stop an attack from spreading"
+  ],
+  "Page 41": [
+   "the attacker is contained, how do we get rid of them for good"
+  ],
+  "Page 42": [
+   "when should we start bringing systems back after an attack"
+  ],
+  "Page 43": [
+   "who should hear how the cleanup after a hack is going"
+  ]
+ }
+}

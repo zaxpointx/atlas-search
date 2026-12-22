@@ -1,0 +1,157 @@
+{
+ "postgres-best-practices:skills/supabase-postgres-best-practices/references/advanced-full-text-search.md": {
+  "Use tsvector for Full-Text Search": [
+   "searching text with LIKE and percent signs is slow, what should postgres use instead"
+  ]
+ },
+ "postgres-best-practices:skills/supabase-postgres-best-practices/references/advanced-jsonb-indexing.md": {
+  "Index JSONB Columns for Efficient Querying": [
+   "I store json in postgres and searching inside it takes forever"
+  ]
+ },
+ "postgres-best-practices:skills/supabase-postgres-best-practices/references/conn-idle-timeout.md": {
+  "Configure Idle Connection Timeouts": [
+   "lots of database connections are sitting there doing nothing, can they close by themselves"
+  ]
+ },
+ "postgres-best-practices:skills/supabase-postgres-best-practices/references/conn-limits.md": {
+  "Set Appropriate Connection Limits": [
+   "how many connections should I allow my postgres server to have"
+  ]
+ },
+ "postgres-best-practices:skills/supabase-postgres-best-practices/references/conn-pooling.md": {
+  "Use Connection Pooling for All Applications": [
+   "I get too many clients errors when traffic goes up, what is the fix"
+  ]
+ },
+ "postgres-best-practices:skills/supabase-postgres-best-practices/references/conn-prepared-statements.md": {
+  "Use Prepared Statements Correctly with Pooling": [
+   "error says prepared statement already exists after I put a pooler in front of the database"
+  ]
+ },
+ "postgres-best-practices:skills/supabase-postgres-best-practices/references/data-batch-inserts.md": {
+  "Batch INSERT Statements for Bulk Data": [
+   "inserting 100,000 rows one by one takes ages, how do I speed it up"
+  ]
+ },
+ "postgres-best-practices:skills/supabase-postgres-best-practices/references/data-n-plus-one.md": {
+  "Eliminate N+1 Queries with Batch Loading": [
+   "my page runs one query for the list and then another for every single item"
+  ]
+ },
+ "postgres-best-practices:skills/supabase-postgres-best-practices/references/data-pagination.md": {
+  "Use Cursor-Based Pagination Instead of OFFSET": [
+   "the further I go through the pages of results the slower the query gets"
+  ]
+ },
+ "postgres-best-practices:skills/supabase-postgres-best-practices/references/data-upsert.md": {
+  "Use UPSERT for Insert-or-Update Operations": [
+   "add the row if it is new, otherwise update it, without two requests clashing"
+  ]
+ },
+ "postgres-best-practices:skills/supabase-postgres-best-practices/references/lock-advisory.md": {
+  "Use Advisory Locks for Application-Level Locking": [
+   "how do I make sure only one copy of a job runs at a time using postgres"
+  ]
+ },
+ "postgres-best-practices:skills/supabase-postgres-best-practices/references/lock-deadlock-prevention.md": {
+  "Prevent Deadlocks with Consistent Lock Ordering": [
+   "two transactions are each waiting on the other and one gets killed, how do I stop that"
+  ]
+ },
+ "postgres-best-practices:skills/supabase-postgres-best-practices/references/lock-short-transactions.md": {
+  "Keep Transactions Short to Reduce Lock Contention": [
+   "is it bad to call an outside API in the middle of a database transaction"
+  ]
+ },
+ "postgres-best-practices:skills/supabase-postgres-best-practices/references/lock-skip-locked.md": {
+  "Use SKIP LOCKED for Non-Blocking Queue Processing": [
+   "several workers pull jobs from one table and keep blocking each other"
+  ]
+ },
+ "postgres-best-practices:skills/supabase-postgres-best-practices/references/monitor-explain-analyze.md": {
+  "Use EXPLAIN ANALYZE to Diagnose Slow Queries": [
+   "how do I see why one query is slow and what the database is really doing"
+  ]
+ },
+ "postgres-best-practices:skills/supabase-postgres-best-practices/references/monitor-pg-stat-statements.md": {
+  "Enable pg_stat_statements for Query Analysis": [
+   "how do I find which queries eat the most time overall"
+  ]
+ },
+ "postgres-best-practices:skills/supabase-postgres-best-practices/references/monitor-vacuum-analyze.md": {
+  "Maintain Table Statistics with VACUUM and ANALYZE": [
+   "a query that used to be fast suddenly picks a terrible plan after a big import"
+  ]
+ },
+ "postgres-best-practices:skills/supabase-postgres-best-practices/references/query-composite-indexes.md": {
+  "Create Composite Indexes for Multi-Column Queries": [
+   "I filter on two columns, does the order of columns in the index matter"
+  ]
+ },
+ "postgres-best-practices:skills/supabase-postgres-best-practices/references/query-covering-indexes.md": {
+  "Use Covering Indexes to Avoid Table Lookups": [
+   "can the database answer from the index alone without touching the table"
+  ]
+ },
+ "postgres-best-practices:skills/supabase-postgres-best-practices/references/query-index-types.md": {
+  "Choose the Right Index Type for Your Data": [
+   "are there different kinds of indexes and how do I know which to use"
+  ]
+ },
+ "postgres-best-practices:skills/supabase-postgres-best-practices/references/query-missing-indexes.md": {
+  "Add Indexes on WHERE and JOIN Columns": [
+   "simple lookup on a big table reads every row, what am I missing"
+  ]
+ },
+ "postgres-best-practices:skills/supabase-postgres-best-practices/references/query-partial-indexes.md": {
+  "Use Partial Indexes for Filtered Queries": [
+   "I only ever query the active rows, can I index just those"
+  ]
+ },
+ "postgres-best-practices:skills/supabase-postgres-best-practices/references/schema-constraints.md": {
+  "Add Constraints Safely in Migrations": [
+   "how do I add a rule to a table that already has data without breaking the migration"
+  ]
+ },
+ "postgres-best-practices:skills/supabase-postgres-best-practices/references/schema-data-types.md": {
+  "Choose Appropriate Data Types": [
+   "should I store money as a float and dates as text in postgres"
+  ]
+ },
+ "postgres-best-practices:skills/supabase-postgres-best-practices/references/schema-foreign-key-indexes.md": {
+  "Index Foreign Key Columns": [
+   "deleting a parent row is super slow, could the child table be the reason"
+  ]
+ },
+ "postgres-best-practices:skills/supabase-postgres-best-practices/references/schema-lowercase-identifiers.md": {
+  "Use Lowercase Identifiers for Compatibility": [
+   "postgres says my column does not exist but I can see it, is it the capital letters"
+  ]
+ },
+ "postgres-best-practices:skills/supabase-postgres-best-practices/references/schema-partitioning.md": {
+  "Partition Large Tables for Better Performance": [
+   "my events table has hundreds of millions of rows, how do I split it by month"
+  ]
+ },
+ "postgres-best-practices:skills/supabase-postgres-best-practices/references/schema-primary-keys.md": {
+  "Select Optimal Primary Key Strategy": [
+   "random ids or counting numbers for the main key of each table"
+  ]
+ },
+ "postgres-best-practices:skills/supabase-postgres-best-practices/references/security-privileges.md": {
+  "Apply Principle of Least Privilege": [
+   "should my app connect to the database as the superuser"
+  ]
+ },
+ "postgres-best-practices:skills/supabase-postgres-best-practices/references/security-rls-basics.md": {
+  "Enable Row Level Security for Multi-Tenant Data": [
+   "how do I make sure one customer can never see another customer's rows"
+  ]
+ },
+ "postgres-best-practices:skills/supabase-postgres-best-practices/references/security-rls-performance.md": {
+  "Optimize RLS Policies for Performance": [
+   "my per user row rules made every query slow, how do I speed them up"
+  ]
+ }
+}

@@ -1,0 +1,834 @@
+{
+ "mdn-web:files/en-us/web/accessibility/aria/guides/live_regions/index.md": {
+  "Live regions": [
+   "New messages pop into my page but blind users never hear about them, how do I announce changes?",
+   "How does a screen reader find out that part of a page updated without a reload?"
+  ]
+ },
+ "mdn-web:files/en-us/web/accessibility/aria/guides/multipart_labels/index.md": {
+  "Problem": [
+   "My setting reads like a sentence with an input box in the middle, how do I label it properly?"
+  ],
+  "Can this be done without ARIA?": [
+   "Can I label a field using several pieces of text without any special attributes?"
+  ]
+ },
+ "mdn-web:files/en-us/web/accessibility/guides/accessible_web_applications_and_widgets/index.md": {
+  "The problem": [
+   "Why does a slider or tree menu made of divs make no sense to a screen reader?"
+  ],
+  "State changes": [
+   "How do I tell assistive tech that a custom item is now checked, hidden or open?"
+  ]
+ },
+ "mdn-web:files/en-us/web/accessibility/guides/browsing_safely/index.md": {
+  "Use Reader Mode on browsers": [
+   "Busy web pages make me feel sick, is there a way to strip a page down to just the article?"
+  ],
+  "Turn off animated GIFs in the browser": [
+   "How can I stop moving GIFs from playing everywhere I browse?"
+  ],
+  "Turn off animations in the operating system": [
+   "Where do I switch off motion effects for my whole computer or phone?"
+  ],
+  "Grayscale": [
+   "Would turning my screen black and white help if bright colors trigger symptoms?"
+  ]
+ },
+ "mdn-web:files/en-us/web/accessibility/guides/cognitive_accessibility/index.md": {
+  "Overview": [
+   "What makes a website hard to use for someone with memory or attention problems?"
+  ],
+  "Timers": [
+   "My quiz logs people out after five minutes, how do I make that fair for slow readers?"
+  ],
+  "Moving, blinking, scrolling": [
+   "Is an auto-scrolling news ticker a problem for people who get distracted easily?"
+  ],
+  "Ability to bypass blocks of content": [
+   "How do I let keyboard users jump past the huge menu at the top of every page?"
+  ],
+  "Link text conveys meaning": [
+   "Why is writing \"click here\" for every link a bad idea?"
+  ],
+  "Reading level": [
+   "How simple should the writing on my site be so most people understand it?"
+  ],
+  "Define abbreviations": [
+   "Should I spell out short forms like CSS or NASA for readers, and how?"
+  ],
+  "Convey automated error detection": [
+   "What should a form say when someone types something wrong so they can actually fix it?"
+  ],
+  "Prevent catastrophes": [
+   "How do I keep users from accidentally submitting a purchase or deleting something important?"
+  ],
+  "Provide instructions for user input": [
+   "Where should I explain the date format I want people to type in a field?"
+  ]
+ },
+ "mdn-web:files/en-us/web/accessibility/guides/colors_and_luminance/index.md": {
+  "Contrast": [
+   "Why are thin letters hard to read even when the colors look different enough?"
+  ],
+  "Contrast and font size": [
+   "Can big headings get away with weaker color difference than small text?"
+  ],
+  "Red / green color blindness": [
+   "How can I preview my site the way someone who mixes up red and green sees it?"
+  ],
+  "Working with blue": [
+   "Why does pure blue next to pure red seem to shimmer on my screen?"
+  ],
+  "Saturated red": [
+   "Why is flashing bright red worse than flashing other colors?"
+  ],
+  "Flashing and seizures": [
+   "Can the colors on my page actually trigger a seizure in someone?"
+  ]
+ },
+ "mdn-web:files/en-us/web/accessibility/guides/information_for_web_authors/index.md": {
+  "Automated Checking & Repair": [
+   "Are there tools that scan my site and list accessibility mistakes for me?"
+  ]
+ },
+ "mdn-web:files/en-us/web/accessibility/guides/keyboard-navigable_javascript_widgets/index.md": {
+  "Using tabindex": [
+   "How do I make a div reachable with the Tab key?",
+   "What is the difference between tabindex 0 and tabindex -1?"
+  ],
+  "Grouping controls": [
+   "Should every item in my custom menu be a tab stop, or should arrow keys move inside it?"
+  ],
+  "Technique 1: Roving tabindex": [
+   "How do I code a toolbar so Tab enters it once and arrows move between the buttons?"
+  ],
+  "Disabled controls": [
+   "Should a grayed out custom control still be reachable by keyboard?"
+  ],
+  "Ensure that the keyboard can be used to activate element": [
+   "My fake button works with the mouse but pressing Enter does nothing, what did I miss?"
+  ]
+ },
+ "mdn-web:files/en-us/web/accessibility/guides/mobile_accessibility_checklist/index.md": {
+  "Color": [
+   "What contrast numbers should my phone app hit for normal text and big text?"
+  ],
+  "Focus": [
+   "Which parts of my mobile app need to be able to take focus, and in what order?"
+  ],
+  "Text equivalents": [
+   "What should I add to icons and images in my mobile app for people who cannot see them?"
+  ],
+  "Orientation": [
+   "Is it okay to lock my app so it only works in portrait?"
+  ]
+ },
+ "mdn-web:files/en-us/web/accessibility/guides/seizure_disorders/index.md": {
+  "Seizures": [
+   "What kinds of things on a website can set off a seizure?"
+  ],
+  "Flashing, blinking, & flickering": [
+   "How many flashes per second on a page become dangerous?"
+  ],
+  "Photosensitive Epilepsy Analysis Tool (PEAT)": [
+   "Is there a free tool that checks whether my video could cause seizures?"
+  ],
+  "Ensure the user can also stop animations as well as start them": [
+   "How do I give visitors a way to pause the moving stuff on my page?"
+  ]
+ },
+ "mdn-web:files/en-us/web/accessibility/guides/accessibility_and_spatial_patterns/index.md": {
+  "Distance between stripes": [
+   "Can striped backgrounds bother some people, and does the spacing of the lines matter?"
+  ]
+ },
+ "mdn-web:files/en-us/web/accessibility/guides/understanding_wcag/index.md": {
+  "The four principles": [
+   "What are the main things every page has to get right to count as accessible?"
+  ],
+  "Legal standing": [
+   "Could I get in legal trouble if my website does not work for disabled people?"
+  ]
+ },
+ "mdn-web:files/en-us/web/accessibility/guides/understanding_wcag/keyboard/index.md": {
+  "Avoid using tabindex attribute greater than zero": [
+   "I set tabindex to 1, 2, 3 to fix the order, why do people say not to?"
+  ],
+  "Clickable elements must be focusable and should have interactive semantics": [
+   "I put a click handler on a span, what else does it need for people without a mouse?"
+  ],
+  "Focusable element must have focus styling": [
+   "A designer wants me to remove the blue outline around buttons, what goes wrong if I do?"
+  ]
+ },
+ "mdn-web:files/en-us/web/accessibility/guides/understanding_wcag/operable/index.md": {
+  "Guideline 2.2 — Enough Time: Provide users enough time to read and use content": [
+   "What are the rules about time limits on things like checkout or booking pages?"
+  ],
+  "Guideline 2.5 Input Modalities: Make it easier for users to operate functionality through various inputs beyond keyboard": [
+   "What about people who cannot do swipes, pinches or precise taps?"
+  ]
+ },
+ "mdn-web:files/en-us/web/accessibility/guides/understanding_wcag/perceivable/color_contrast/index.md": {
+  "Solution": [
+   "How do I choose text and background colors that everyone can read?",
+   "What contrast ratio does body text need to pass the standard?"
+  ]
+ },
+ "mdn-web:files/en-us/web/accessibility/guides/understanding_wcag/perceivable/use_of_color/index.md": {
+  "Solution": [
+   "My form only turns the box red when there is an error, is that enough?"
+  ]
+ },
+ "mdn-web:files/en-us/web/accessibility/guides/understanding_wcag/perceivable/index.md": {
+  "Guideline 1.2 — Providing text alternatives for time-based media": [
+   "Do I need captions or a transcript for the videos on my site?"
+  ],
+  "Guideline 1.1 — Providing text alternatives for non-text content": [
+   "Which things on a page need a text version, and what about purely decorative pictures?"
+  ]
+ },
+ "mdn-web:files/en-us/web/accessibility/guides/understanding_wcag/text_labels_and_names/index.md": {
+  "Dialogs should be labeled": [
+   "Does a popup window need a name, and how do I give it one?"
+  ],
+  "Documents must have a title": [
+   "Does the text in the browser tab matter for blind visitors?"
+  ],
+  "Use a legend to label a fieldset": [
+   "How do I give a group of radio buttons one shared question?"
+  ],
+  "Form elements should have a visible text label": [
+   "Is hidden label text good enough for a form box, or should people see it?"
+  ],
+  "Use title attribute to describe <iframe> content": [
+   "I embedded a map in my page, what should I add so screen readers know what it is?"
+  ]
+ },
+ "mdn-web:files/en-us/web/accessibility/guides/understanding_wcag/understandable/index.md": {
+  "Guideline 3.2 — Predictable: Make Web pages appear and operate in predictable ways": [
+   "Why is it bad if a page jumps somewhere as soon as I pick a dropdown option?"
+  ]
+ },
+ "mdn-web:files/en-us/web/accessibility/aria/reference/attributes/aria-label/index.md": {
+  "Description": [
+   "My button is only an X icon, how do I give it a name a screen reader can say?"
+  ]
+ },
+ "mdn-web:files/en-us/web/accessibility/aria/reference/attributes/aria-labelledby/index.md": {
+  "Description": [
+   "Can I reuse a heading already on the page as the name of a section or box?"
+  ]
+ },
+ "mdn-web:files/en-us/web/accessibility/aria/reference/attributes/aria-describedby/index.md": {
+  "Description": [
+   "How do I connect the little hint under a password box to the box itself?"
+  ]
+ },
+ "mdn-web:files/en-us/web/accessibility/aria/reference/attributes/aria-hidden/index.md": {
+  "Description": [
+   "How do I make a screen reader skip a decorative icon that is still visible?",
+   "Is it safe to hide something from assistive tech if it can still be tabbed to?"
+  ]
+ },
+ "mdn-web:files/en-us/web/accessibility/aria/reference/attributes/aria-live/index.md": {
+  "Choosing the aria-live value": [
+   "Should a page update interrupt the person right away or wait until they are idle?"
+  ]
+ },
+ "mdn-web:files/en-us/web/accessibility/aria/reference/attributes/aria-expanded/index.md": {
+  "Description": [
+   "How do I tell people whether my dropdown or accordion is open or closed?"
+  ]
+ },
+ "mdn-web:files/en-us/web/accessibility/aria/reference/attributes/aria-current/index.md": {
+  "Description": [
+   "How do I mark which link in the menu is the page you are on?"
+  ]
+ },
+ "mdn-web:files/en-us/web/accessibility/aria/reference/attributes/aria-invalid/index.md": {
+  "Description": [
+   "How can code mark a form field as wrong so assistive tech knows about it?"
+  ]
+ },
+ "mdn-web:files/en-us/web/accessibility/aria/reference/attributes/aria-modal/index.md": {
+  "Description": [
+   "When my popup opens, how do I say the rest of the page is off limits?"
+  ]
+ },
+ "mdn-web:files/en-us/web/accessibility/aria/reference/attributes/aria-disabled/index.md": {
+  "Description": [
+   "How is marking a button disabled with ARIA different from the normal disabled attribute?"
+  ]
+ },
+ "mdn-web:files/en-us/web/accessibility/aria/reference/attributes/aria-pressed/index.md": {
+  "Description": [
+   "How do I show that a mute button is currently switched on?"
+  ]
+ },
+ "mdn-web:files/en-us/web/accessibility/aria/reference/attributes/aria-placeholder/index.md": {
+  "Description": [
+   "Can the gray example text inside a box replace a real label?"
+  ]
+ },
+ "mdn-web:files/en-us/web/accessibility/aria/reference/attributes/aria-sort/index.md": {
+  "Description": [
+   "My table can be ordered by clicking a column, how do I announce which way it is sorted?"
+  ]
+ },
+ "mdn-web:files/en-us/web/accessibility/aria/reference/roles/alert_role/index.md": {
+  "Description": [
+   "What should I use for an urgent message that must be read out immediately?"
+  ]
+ },
+ "mdn-web:files/en-us/web/accessibility/aria/reference/roles/button_role/index.md": {
+  "Description": [
+   "When should I use a real button element instead of a div dressed up as one?"
+  ],
+  "Required event handlers": [
+   "Which keys and clicks does a homemade button have to respond to?"
+  ]
+ },
+ "mdn-web:files/en-us/web/accessibility/aria/reference/roles/dialog_role/index.md": {
+  "Description": [
+   "What does a popup box need so people using screen readers can use it?"
+  ],
+  "Focus management": [
+   "Where should the cursor go when a popup opens, and where after it closes?"
+  ]
+ },
+ "mdn-web:files/en-us/web/accessibility/aria/reference/roles/heading_role/index.md": {
+  "Best practices": [
+   "Is it okay to skip from h1 to h4 because I like the smaller size?"
+  ]
+ },
+ "mdn-web:files/en-us/web/accessibility/aria/reference/roles/img_role/index.md": {
+  "SVG and role=\"img\"": [
+   "How do I make an inline SVG picture get read as one image with a description?"
+  ]
+ },
+ "mdn-web:files/en-us/web/accessibility/aria/reference/roles/main_role/index.md": {
+  "Skip navigation": [
+   "What is that hidden \"skip to content\" link some sites have, and how do I add one?"
+  ],
+  "Use only one main role per document": [
+   "Can one page have two main content areas?"
+  ]
+ },
+ "mdn-web:files/en-us/web/accessibility/aria/reference/roles/navigation_role/index.md": {
+  "Multiple landmarks": [
+   "I have a top menu and a footer menu, how do I tell them apart for screen readers?"
+  ]
+ },
+ "mdn-web:files/en-us/web/accessibility/aria/reference/roles/presentation_role/index.md": {
+  "Description": [
+   "How do I tell assistive tech that a table is only there for layout?"
+  ]
+ },
+ "mdn-web:files/en-us/web/accessibility/aria/reference/roles/progressbar_role/index.md": {
+  "Description": [
+   "How do I make my upload bar announce how far along it is?"
+  ]
+ },
+ "mdn-web:files/en-us/web/accessibility/aria/reference/roles/status_role/index.md": {
+  "Description": [
+   "What is a quiet way to announce \"saved\" without cutting off what is being read?"
+  ]
+ },
+ "mdn-web:files/en-us/web/accessibility/aria/reference/roles/switch_role/index.md": {
+  "Description": [
+   "Is an on/off toggle treated differently from a checkbox?"
+  ]
+ },
+ "mdn-web:files/en-us/web/accessibility/aria/reference/roles/tab_role/index.md": {
+  "Description": [
+   "How should tabs that swap panels on a page be marked up?"
+  ]
+ },
+ "mdn-web:files/en-us/web/accessibility/aria/reference/roles/timer_role/index.md": {
+  "Accessibility concerns": [
+   "I have to end sessions after a while for security, what choice should people get?"
+  ]
+ },
+ "mdn-web:files/en-us/web/accessibility/aria/reference/roles/tooltip_role/index.md": {
+  "Accessibility concerns": [
+   "Are little hover hints a bad place to put important information?"
+  ],
+  "Required JavaScript features": [
+   "When should a hover hint appear and disappear for someone using only a keyboard?"
+  ]
+ },
+ "mdn-web:files/en-us/web/security/attacks/clickjacking/index.md": {
+  "A clickjacking example": [
+   "How can a hidden page on top of another one trick me into clicking something?"
+  ]
+ },
+ "mdn-web:files/en-us/web/security/attacks/csrf/index.md": {
+  "Overview": [
+   "Can another website make my browser do something on a site where I am logged in?"
+  ],
+  "CSRF tokens": [
+   "What is that random hidden value inside forms, and what does it protect against?"
+  ],
+  "Defense in depth: SameSite cookies": [
+   "Which cookie setting helps stop other sites from sending requests as my users?"
+  ]
+ },
+ "mdn-web:files/en-us/web/security/attacks/idor/index.md": {
+  "URL tampering": [
+   "If I change the order number in the address bar, could I see a stranger's order?"
+  ],
+  "Identifier complexity": [
+   "Would long random IDs be enough to keep people out of each other's records?"
+  ]
+ },
+ "mdn-web:files/en-us/web/security/attacks/mitm/index.md": {
+  "Defenses against MITM": [
+   "How do I protect visitors when someone on the same wifi is spying on or changing traffic?"
+  ]
+ },
+ "mdn-web:files/en-us/web/security/attacks/phishing/index.md": {
+  "Overview": [
+   "How do fake login pages manage to steal accounts?"
+  ],
+  "Password managers": [
+   "Why would a password manager refuse to fill in my login on a copycat site?"
+  ],
+  "Passkeys": [
+   "Is there a way to log in that a fake website cannot steal?"
+  ]
+ },
+ "mdn-web:files/en-us/web/security/attacks/prototype_pollution/index.md": {
+  "Anatomy of prototype pollution": [
+   "How can a key called __proto__ in some JSON mess up my whole JavaScript app?"
+  ],
+  "Use Map and Set instead": [
+   "What should I store user-chosen keys in instead of a plain object?"
+  ]
+ },
+ "mdn-web:files/en-us/web/security/attacks/ssrf/index.md": {
+  "Example scenario": [
+   "My server fetches any link a user gives it, what could an attacker reach that way?"
+  ],
+  "Input validation and allow-listing": [
+   "How should I limit which addresses my server is willing to fetch?"
+  ]
+ },
+ "mdn-web:files/en-us/web/security/attacks/subdomain_takeover/index.md": {
+  "During deprovisioning": [
+   "I am shutting down an old hosted site, in what order should I remove the DNS and hosting?"
+  ],
+  "My subdomain has been taken over. What should I do?": [
+   "Someone else's content is showing on one of my web addresses, what do I do now?"
+  ]
+ },
+ "mdn-web:files/en-us/web/security/attacks/supply_chain_attacks/index.md": {
+  "Managing third-party dependencies": [
+   "How do I lower the risk that a package I installed turns malicious?"
+  ],
+  "Using Subresource Integrity": [
+   "What if the company hosting a script I link to gets hacked?"
+  ]
+ },
+ "mdn-web:files/en-us/web/security/attacks/xs-leaks/index.md": {
+  "Leaking page existence using error events": [
+   "Can a random site figure out whether I am logged in somewhere else?"
+  ]
+ },
+ "mdn-web:files/en-us/web/security/attacks/xss/index.md": {
+  "Overview": [
+   "What can happen if someone manages to run their own script on my page?"
+  ],
+  "Output encoding": [
+   "How do I show a user's comment on a page without it running as code?"
+  ],
+  "Sanitization": [
+   "I want to let users write bold text and links, how do I clean their HTML safely?"
+  ],
+  "Document contexts": [
+   "Why is escaping text for HTML not enough when I put it inside a script or link?"
+  ]
+ },
+ "mdn-web:files/en-us/web/security/authentication/federated_identity/index.md": {
+  "Authentication flow": [
+   "What actually happens between the sites when I click sign in with Google?"
+  ],
+  "Strengths and weaknesses": [
+   "Is letting people log in through a big provider better than running my own passwords?"
+  ],
+  "Authorization code injection": [
+   "What stops someone who steals the login code in a redirect from using it?"
+  ]
+ },
+ "mdn-web:files/en-us/web/security/authentication/otp/index.md": {
+  "SMS OTP": [
+   "Are texted login codes safe, or can someone hijack them?"
+  ],
+  "TOTP": [
+   "How does an app make six digit codes that work without internet?"
+  ],
+  "Autocompleting SMS codes": [
+   "How do I get the phone to fill in the texted code by itself?"
+  ],
+  "Weaknesses": [
+   "Can a fake site still trick me out of my one time code?"
+  ]
+ },
+ "mdn-web:files/en-us/web/security/authentication/passkeys/index.md": {
+  "Registration": [
+   "What happens behind the scenes when someone creates a passkey on my site?"
+  ],
+  "Security properties of passkeys": [
+   "Why are passkeys harder to steal than passwords if my database leaks?"
+  ],
+  "Handling lost passkeys": [
+   "How does a user get back in after losing the phone with their passkey?"
+  ],
+  "Migrating from passwords": [
+   "How do I move existing users off passwords without locking anyone out?"
+  ]
+ },
+ "mdn-web:files/en-us/web/security/authentication/passwords/index.md": {
+  "Hashing passwords": [
+   "Why should a site never be able to tell me what my password is?"
+  ],
+  "Salt and pepper": [
+   "Two users picked the same password, how do I keep that from showing in the database?"
+  ],
+  "Password reset": [
+   "What is a safe way to build a forgot password email?"
+  ],
+  "Form design": [
+   "How should I build a login form so password managers work with it?"
+  ],
+  "Email verification": [
+   "Should I make new users confirm their email, and how does that work?"
+  ]
+ },
+ "mdn-web:files/en-us/web/security/authentication/session_management/index.md": {
+  "Centralized session management": [
+   "How does a site remember who I am after I log in?"
+  ],
+  "Session fixation": [
+   "Could someone give me a session ID ahead of time and then share my login?"
+  ],
+  "Session ID storage": [
+   "Where should the browser keep the login token, a cookie or local storage?"
+  ],
+  "Invalidation events": [
+   "When should a site force everyone's old logins to stop working?"
+  ],
+  "Session lifetime": [
+   "How long should people stay logged in before they have to sign in again?"
+  ]
+ },
+ "mdn-web:files/en-us/web/security/defenses/certificate_transparency/index.md": {
+  "Background": [
+   "How do the public logs of website certificates work, and why were they started?"
+  ]
+ },
+ "mdn-web:files/en-us/web/security/defenses/input_validation/index.md": {
+  "Implement validation as an allowlist": [
+   "Is it better to block bad characters or only accept the ones I expect?"
+  ],
+  "Client-side validation": [
+   "My form already checks input in JavaScript, is that secure enough?"
+  ],
+  "File uploads": [
+   "What should I check when users can send files to my site?"
+  ]
+ },
+ "mdn-web:files/en-us/web/security/defenses/local_network_access/index.md": {
+  "Background": [
+   "Can a public website reach the router or printer in my house?"
+  ]
+ },
+ "mdn-web:files/en-us/web/security/defenses/mixed_content/index.md": {
+  "Fixing mixed content issues": [
+   "I switched to HTTPS and now some images and scripts will not load, how do I fix it?"
+  ],
+  "Blockable content": [
+   "Why does the browser refuse to load an http script on my https page?"
+  ]
+ },
+ "mdn-web:files/en-us/web/security/defenses/operational_security/index.md": {
+  "Handling secrets securely": [
+   "Where should I keep API keys so they do not end up in my repo?"
+  ],
+  "Use a lockfile": [
+   "What is the point of committing that giant package lock file?"
+  ],
+  "Evaluating new dependencies": [
+   "What should I look at before adding some random package to my project?"
+  ],
+  "Making backups": [
+   "Why bother backing up my site, and do the backups themselves need protecting?"
+  ]
+ },
+ "mdn-web:files/en-us/web/security/defenses/same-origin_policy/index.md": {
+  "Definition of an origin": [
+   "Are the same site on http and https, or on two ports, treated as different sites?"
+  ],
+  "Cross-origin network access": [
+   "Why can my page show an image from another site but not read its data?"
+  ]
+ },
+ "mdn-web:files/en-us/web/security/defenses/secure_contexts/index.md": {
+  "Why should some features be restricted?": [
+   "Why do some browser features only work on https pages?"
+  ],
+  "Potentially trustworthy origins": [
+   "Why does the camera work on localhost without https but not on my live http site?"
+  ],
+  "Feature detection": [
+   "How can my script check whether the page counts as secure?"
+  ]
+ },
+ "mdn-web:files/en-us/web/security/defenses/subresource_integrity/index.md": {
+  "Setting the integrity attribute": [
+   "What is that long sha384 string on some script tags?"
+  ],
+  "Using OpenSSL": [
+   "How do I make the integrity hash for a script from the command line?"
+  ],
+  "How browsers handle Subresource Integrity": [
+   "What does the browser do if a linked script does not match its expected hash?"
+  ]
+ },
+ "mdn-web:files/en-us/web/security/defenses/transport_layer_security/index.md": {
+  "TLS handshake": [
+   "What do my browser and a server agree on before they start sending encrypted data?"
+  ],
+  "Server authentication": [
+   "How does my browser know it is talking to the real website and not an imposter?"
+  ],
+  "Upgrading HTTP connections": [
+   "People still type my address without https, how do I move them over safely?"
+  ]
+ },
+ "mdn-web:files/en-us/web/security/defenses/user_activation/index.md": {
+  "Transient activation": [
+   "Why does my popup only open right after someone clicks something?"
+  ]
+ },
+ "mdn-web:files/en-us/web/security/practical_implementation_guides/cookies/index.md": {
+  "Solution": [
+   "Which settings should I put on a login cookie to lock it down?"
+  ],
+  "Examples": [
+   "Can you show me what a well protected session cookie header looks like?"
+  ]
+ },
+ "mdn-web:files/en-us/web/security/practical_implementation_guides/cors/index.md": {
+  "Solution": [
+   "Which header lets one specific other site call my API?"
+  ]
+ },
+ "mdn-web:files/en-us/web/security/practical_implementation_guides/csp/index.md": {
+  "Report-only CSPs": [
+   "How can I test a content policy without breaking my live site?"
+  ],
+  "Steps for implementing CSP": [
+   "I have never locked down which scripts can run on my site, where do I begin?"
+  ]
+ },
+ "mdn-web:files/en-us/web/security/practical_implementation_guides/mime_types/index.md": {
+  "Solution": [
+   "What does the nosniff header do and should I turn it on?"
+  ]
+ },
+ "mdn-web:files/en-us/web/security/practical_implementation_guides/referrer_policy/index.md": {
+  "Problem": [
+   "When I click a link, does the next site find out what page I came from?"
+  ],
+  "Solution": [
+   "How do I stop my site from telling other sites which page a visitor was on?"
+  ]
+ },
+ "mdn-web:files/en-us/web/security/practical_implementation_guides/robots_txt/index.md": {
+  "Solution": [
+   "Is robots.txt a safe way to hide private pages?"
+  ],
+  "Examples": [
+   "What do I write to keep every search engine from crawling my site?"
+  ]
+ },
+ "mdn-web:files/en-us/web/security/practical_implementation_guides/turning_off_form_autocompletion/index.md": {
+  "Disabling autocompletion": [
+   "How do I stop the browser from remembering what people type in a sensitive field?"
+  ],
+  "Managing autofill for login fields": [
+   "Why does the browser still offer to save passwords after I turned autocomplete off?"
+  ]
+ },
+ "mdn-web:files/en-us/web/security/threat_modeling/index.md": {
+  "What is threat modeling?": [
+   "How do I think through what could go wrong with my app before someone attacks it?"
+  ],
+  "How to do threat modeling?": [
+   "When in a project should I sit down and list the security risks?"
+  ]
+ },
+ "mdn-web:files/en-us/web/security/threat_modeling/frameworks/index.md": {
+  "STRIDE": [
+   "Is there a simple checklist of attack types I can walk through for my design?"
+  ],
+  "LINDDUN": [
+   "Is there a method for finding privacy problems instead of hacking problems?"
+  ]
+ },
+ "mdn-web:files/en-us/web/security/threat_modeling/example_threat_model/index.md": {
+  "Identified threats": [
+   "Can I see an example list of risks for something simple like a blog?"
+  ],
+  "Threat responses": [
+   "After listing risks, how do I write down what I will do about each one?"
+  ]
+ },
+ "mdn-web:files/en-us/web/http/guides/authentication/index.md": {
+  "Security of basic authentication": [
+   "Is the plain browser login popup safe to use on my site?"
+  ]
+ },
+ "mdn-web:files/en-us/web/http/guides/browser_detection_using_the_user_agent/index.md": {
+  "Why feature detection is better than browser detection": [
+   "Should my code check which browser someone has, or check what it can do?"
+  ]
+ },
+ "mdn-web:files/en-us/web/http/guides/caching/index.md": {
+  "Cache Busting": [
+   "I updated my CSS but visitors still see the old version, how do I fix that?"
+  ],
+  "Do not share with others": [
+   "How do I keep one user's account page from being stored and shown to someone else?"
+  ],
+  "Force Revalidation": [
+   "How do I make the browser always ask whether its saved copy is still fresh?"
+  ],
+  "Heuristic caching": [
+   "Why is my page being cached when I never told anything to cache it?"
+  ],
+  "ETag/If-None-Match": [
+   "How does a browser check if a file changed without downloading it again?"
+  ]
+ },
+ "mdn-web:files/en-us/web/http/guides/compression/index.md": {
+  "End-to-end compression": [
+   "How do servers shrink text files before sending them, and how does the browser agree to it?"
+  ]
+ },
+ "mdn-web:files/en-us/web/http/guides/conditional_requests/index.md": {
+  "Avoiding the lost update problem with optimistic locking": [
+   "Two people edit the same page and one wipes out the other's changes, how do I prevent that?"
+  ]
+ },
+ "mdn-web:files/en-us/web/http/guides/content_negotiation/index.md": {
+  "The Accept-Language header": [
+   "How does a site know which language to show me the first time I visit?"
+  ]
+ },
+ "mdn-web:files/en-us/web/http/guides/cookies/index.md": {
+  "What cookies are used for": [
+   "What do websites actually use cookies for?"
+  ],
+  "Removal: defining the lifetime of a cookie": [
+   "Why do some cookies vanish when I close the browser and others stay for months?"
+  ],
+  "Block access to your cookies": [
+   "How do I stop scripts on my page from reading the login cookie?"
+  ],
+  "Privacy and tracking": [
+   "How do ads follow me from one website to another?"
+  ],
+  "Cookie-related regulations": [
+   "Why does every site show me that annoying cookie banner?"
+  ]
+ },
+ "mdn-web:files/en-us/web/http/guides/cors/errors/index.md": {
+  "Identifying a CORS issue": [
+   "Where do I look to find out why the browser blocked my request to another site?"
+  ]
+ },
+ "mdn-web:files/en-us/web/http/guides/cors/errors/corsmissingalloworigin/index.md": {
+  "What went wrong?": [
+   "My fetch works in curl but the browser says the Access-Control-Allow-Origin header is missing, why?"
+  ],
+  "If you don't control the server": [
+   "The API I want is blocked by the browser and I do not own it, what are my options?"
+  ]
+ },
+ "mdn-web:files/en-us/web/http/guides/cors/errors/corsrequestnothttp/index.md": {
+  "Loading a local file": [
+   "Why does my project break when I just double click the HTML file to open it?"
+  ]
+ },
+ "mdn-web:files/en-us/web/http/guides/cors/index.md": {
+  "Preflighted requests": [
+   "Why does my browser send an extra OPTIONS request before my real one?"
+  ],
+  "Credentialed requests and wildcards": [
+   "Why can I not use a star for allowed sites when my request sends cookies?"
+  ]
+ },
+ "mdn-web:files/en-us/web/http/guides/csp/index.md": {
+  "CSP overview": [
+   "Can I give the browser a list of what my page is allowed to load?"
+  ],
+  "Nonces": [
+   "How do I allow my own inline script but still block injected ones?"
+  ],
+  "Inline JavaScript": [
+   "Why did my onclick handlers stop working after I added a security policy?"
+  ],
+  "Clickjacking protection": [
+   "How do I say which sites are allowed to put my page in a frame?"
+  ],
+  "The strict-dynamic keyword": [
+   "A third party script loads more scripts and my policy blocks them, what now?"
+  ]
+ },
+ "mdn-web:files/en-us/web/http/guides/evolution_of_http/index.md": {
+  "HTTP/2 – A protocol for greater performance": [
+   "What did HTTP/2 change to make pages load faster?"
+  ],
+  "HTTP/3 - HTTP over QUIC": [
+   "What is different about the newest version of HTTP under the hood?"
+  ]
+ },
+ "mdn-web:files/en-us/web/http/guides/messages/index.md": {
+  "HTTP requests": [
+   "What does the raw text my browser sends to a server look like?"
+  ],
+  "HTTP responses": [
+   "What is inside the reply a web server sends back?"
+  ]
+ },
+ "mdn-web:files/en-us/web/http/guides/mime_types/index.md": {
+  "application/octet-stream": [
+   "Why does the browser download my file instead of showing it?"
+  ],
+  "Importance of setting the correct MIME type": [
+   "What goes wrong if my server labels a file as the wrong type?"
+  ],
+  "MIME sniffing": [
+   "Why would a browser ignore the file type my server told it?"
+  ]
+ },
+ "mdn-web:files/en-us/web/http/guides/overview/index.md": {
+  "HTTP is stateless, but not sessionless": [
+   "If the server forgets me after each request, how does my shopping cart survive?"
+  ],
+  "HTTP flow": [
+   "What are the steps between typing an address and getting a page back?"
+  ],
+  "Proxies": [
+   "What are the machines sitting between my browser and the website doing?"
+  ]
+ },
+ "mdn-web:files/en-us/web/http/guides/permissions_policy/index.md": {
+  "Concepts and usage": [
+   "How can I stop embedded ads from asking for the camera or location?"
+  ]
+ }
+}

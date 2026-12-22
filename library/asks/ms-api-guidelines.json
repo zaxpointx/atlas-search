@@ -1,0 +1,39 @@
+{
+ "ms-api-guidelines:azure/ConsiderationsForServiceDesign.md": {
+  "Start with the Developer Experience": [
+   "how do I plan an API that other programmers will actually enjoy using"
+  ],
+  "Focus on Hero Scenarios": [
+   "why write sample code for the main use cases before building the service"
+  ],
+  "Avoid Surprises": [
+   "what little design choices in an API end up confusing the people calling it"
+  ],
+  "Action Operations": [
+   "how do I model something like restart or cancel that is not create, read, update or delete"
+  ],
+  "Long-Running Operations": [
+   "how should a client check on a job that takes a long time on the server"
+  ],
+  "Errors": [
+   "what makes an error response useful to the programmer who gets it"
+  ]
+ },
+ "ms-api-guidelines:azure/Guidelines.md": {
+  "Exactly Once Behavior = Client Retries & Service Idempotency": [
+   "how do I get exactly one result even if the client sends the same request again"
+  ],
+  "Resource Schema & Field Mutability": [
+   "how do I mark which fields can be set once and never changed afterward"
+  ],
+  "Handling Errors": [
+   "how should errors differ between something the app can recover from and a plain bug"
+  ],
+  "Bring your own Storage (BYOS)": [
+   "users need to give my service big files, can it read them from their own storage"
+  ],
+  "Conditional Requests": [
+   "save my change only if nobody else changed it first, using request headers"
+  ]
+ }
+}

@@ -1,0 +1,1851 @@
+{
+ "owasp-cheatsheets:cheatsheets/AI_Agent_Security_Cheat_Sheet.md": {
+  "1. Tool Security & Least Privilege": [
+   "how do I limit what my AI helper is allowed to touch on my computer",
+   "should every bot I build get access to all the same tools"
+  ],
+  "Tool Authorization Middleware": [
+   "the AI says the user confirmed it, can I trust that before running the action"
+  ],
+  "Coding Agents: Pre-Execution Hooks": [
+   "I keep clicking yes on every command my coding bot wants to run, is there something better",
+   "how do I block an AI coder from running dangerous shell commands before they happen"
+  ],
+  "Running Git in Repository-Controlled Workspaces": [
+   "can just running git status inside a stranger's repo run their code on my machine"
+  ],
+  "3. Memory & Context Security": [
+   "can someone plant bad info in my chatbot's saved memory that affects it later",
+   "how do I keep one user's chat memory from showing up for another user"
+  ],
+  "4. Human-in-the-Loop Controls": [
+   "which things should my AI assistant have to ask me about before doing them"
+  ],
+  "High-Impact Action Integrity Controls": [
+   "my bot can send money or delete stuff, what beyond an are you sure popup do I need"
+  ],
+  "6. Monitoring & Observability": [
+   "what should I keep a record of when an AI agent runs by itself all night"
+  ],
+  "7. Multi-Agent Security": [
+   "if one of my bots gets tricked can it spread the problem to my other bots"
+  ],
+  "Abuse-Case Test Matrix": [
+   "what bad situations should I try on my AI agent before I launch it"
+  ],
+  "10. Third-Party Agent Skills": [
+   "is it safe to install a skill for my AI agent that some random person made"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Abuse_Case_Cheat_Sheet.md": {
+  "Notion of Abuse Cases": [
+   "instead of listing what users should do, how do I list what a bad person might do with a feature"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Attack_Surface_Analysis_Cheat_Sheet.md": {
+  "Defining the Attack Surface of an Application": [
+   "how do I figure out all the places someone could get into my app"
+  ],
+  "Managing the Attack Surface": [
+   "I added a new API to my site, how do I tell if it opened me up to more risk"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Authentication_Cheat_Sheet.md": {
+  "Implement Proper Password Strength Controls": [
+   "how long should I make people's passwords on my site and do I need special characters",
+   "should I force everyone to change their password every 90 days"
+  ],
+  "Change Password Feature": [
+   "should people have to type their old password before picking a new one"
+  ],
+  "Compare Password Hashes Using Safe Functions": [
+   "is it okay to check a password hash with a normal equals sign"
+  ],
+  "Require Re-authentication for Sensitive Features": [
+   "why do some sites ask for my password again when I am already logged in"
+  ],
+  "Authentication Responses": [
+   "should my login page say wrong password or no such user"
+  ],
+  "Account Lockout": [
+   "how many wrong login tries before I should lock someone out",
+   "could someone lock my users out on purpose by typing bad passwords over and over"
+  ],
+  "Password Managers": [
+   "my login form blocks pasting and my password manager hates it, what should I change"
+  ],
+  "Changing A User's Registered Email Address": [
+   "someone wants to change the email on their account, how do I do that safely"
+  ],
+  "Secure Federated Account Linking": [
+   "user has a password account then clicks sign in with Google using the same email, do I merge them"
+  ],
+  "CAPTCHA": [
+   "does making people click on traffic lights really stop bots from logging in"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Authorization_Cheat_Sheet.md": {
+  "Introduction": [
+   "what is the difference between knowing who someone is and knowing what they are allowed to do"
+  ],
+  "Deny by Default": [
+   "if I forget to set a rule for a page should it be open or blocked"
+  ],
+  "Validate the Permissions on Every Request": [
+   "I check if they are admin when the page loads, do I need to check again on each request"
+  ],
+  "Prefer Attribute and Relationship Based Access Control over RBAC": [
+   "my roles list keeps growing into a mess like editor2 and editor-readonly, is there a better way"
+  ],
+  "Ensure Lookup IDs are Not Accessible Even When Guessed or Cannot Be Tampered With": [
+   "can people just change the id number in the url and see something that is not theirs"
+  ],
+  "Enforce Authorization Checks on Static Resources": [
+   "uploaded files on my site can be opened by anyone who has the link, how do I lock that down"
+  ],
+  "Verify that Authorization Checks are Performed in the Right Location": [
+   "I hide the delete button for normal users, is that enough protection"
+  ],
+  "Exit Safely when Authorization Checks Fail": [
+   "what should my app do when the permission check itself crashes"
+  ],
+  "Create Unit and Integration Test Cases for Authorization Logic": [
+   "how do I write tests that prove users cannot get into things they should not"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Authorization_Regression_Testing_Cheat_Sheet.md": {
+  "Authorization Test Matrix Design": [
+   "how do I test every kind of user against every page without doing it by hand"
+  ],
+  "Horizontal Escalation (IDOR) Validation": [
+   "automated test that logs in as one kid and tries to open another kid's records"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Bot_Management_and_Anti-Automation_Cheat_Sheet.md": {
+  "Common Threats and Risks": [
+   "what kinds of bad stuff do bots do on websites besides knocking them offline"
+  ],
+  "Rate Limiting and Quotas": [
+   "limiting by IP address does not stop the spammers, what else can I count requests by"
+  ],
+  "CAPTCHA and Its Modern Alternatives": [
+   "what can I use instead of those annoying picture puzzles to keep bots out"
+  ],
+  "Honeypots and Tarpits": [
+   "hidden form field trick to catch spam bots filling out my contact form"
+  ],
+  "Account creation (OAT-019)": [
+   "hundreds of fake accounts are signing up on my app every day, how do I slow it down"
+  ],
+  "Inventory / scalping (OAT-005, OAT-015)": [
+   "bots buy out my limited sneaker drop in seconds, how do I give real people a chance"
+  ],
+  "Response Strategy: Don't Always Block": [
+   "should I block a suspected bot right away or do something sneakier"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Browser_Extension_Vulnerabilities_Cheat_Sheet.md": {
+  "Mitigation: Permissions Overreach": [
+   "my chrome extension asks to read all websites, how do I ask for less"
+  ],
+  "Vulnerability: Permissions Overreach": [
+   "why is it scary when a browser add-on wants access to every page I visit"
+  ],
+  "Mitigation: Insecure Storage": [
+   "where should my extension keep a login token"
+  ],
+  "Mitigation: Insecure Message Passing": [
+   "how does my extension's background script know a message really came from my own extension"
+  ],
+  "Vulnerability: DOM-based Data Skimming": [
+   "if my extension draws the user's email onto a web page can that site read it"
+  ],
+  "Mitigation: Malicious Updates": [
+   "can my extension download new code from my server to update itself"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Business_Logic_Security_Cheat_Sheet.md": {
+  "Why Business Logic Flaws Are Different": [
+   "why do security scanners miss bugs like using a coupon twice"
+  ],
+  "Prices and Totals": [
+   "someone changed the price in the request and bought my product for one cent"
+  ],
+  "Permissions and Ownership": [
+   "how does the server check that this order really belongs to the person asking for it"
+  ],
+  "Don't Use Hidden Form Fields as State": [
+   "I store which checkout step they are on in a hidden input, can people cheat that"
+  ],
+  "Model State on the Server": [
+   "people are skipping the payment page and jumping straight to order complete"
+  ],
+  "Reject Replays of Completed Steps": [
+   "a user redeemed the same gift code again by going back, how do I stop it"
+  ],
+  "Prevent Race Conditions on Sensitive Operations": [
+   "two clicks at the same time let someone spend the same balance twice"
+  ],
+  "Use Database Transactions and Locks": [
+   "how do I make checking the balance and taking the money happen as one step"
+  ],
+  "Use Idempotency Keys for External Actions": [
+   "customer got charged twice because the request was sent again, how do I prevent that"
+  ],
+  "Abuse Patterns to Design Against": [
+   "people make tons of accounts to get my free trial over and over"
+  ],
+  "Validate Ranges": [
+   "someone ordered negative 5 items and got money back"
+  ],
+  "Validate Combinations": [
+   "each field in my booking form is fine but the checkout date is before the check in date"
+  ],
+  "The \"Dishonest User\" Exercise": [
+   "how can I think like a cheater to find holes in my feature before launch"
+  ],
+  "Test Concurrency": [
+   "how do I write a test that fires two requests at the same moment"
+  ],
+  "Contextual Authorization": [
+   "should a manager be able to approve their own expense report"
+  ],
+  "Write Down the Invariants": [
+   "what does it mean to write the rules that must always be true for my feature"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/C-Based_Toolchain_Hardening_Cheat_Sheet.md": {
+  "Stack and Memory Protections": [
+   "which compiler flags make my C program harder to hack"
+  ],
+  "Sanitizers and Valgrind": [
+   "tools that catch memory bugs in my C code while it runs"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/CI_CD_Security_Cheat_Sheet.md": {
+  "Understanding CI/CD Risk": [
+   "why would a hacker go after the thing that builds and deploys my code"
+  ],
+  "Secrets Management": [
+   "where do I put my API keys so the automatic build can use them safely"
+  ],
+  "Secure SCM Configuration": [
+   "what settings should I turn on in my git repo so nobody can push straight to main"
+  ],
+  "Plug-In and Integration Management": [
+   "is it risky to add lots of plugins to my build server"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/CORS_Security_Cheat_Sheet.md": {
+  "What CORS Does and Doesn't Protect": [
+   "does setting up CORS keep strangers from calling my API"
+  ],
+  "Allowing Origins": [
+   "is it okay to just copy back whatever origin the browser sends me"
+  ],
+  "Credentials": [
+   "my frontend is on another domain and needs cookies, how do I allow that safely"
+  ],
+  "Internal Network Services": [
+   "can a random website reach the dev server running on my laptop"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Choosing_and_Using_Security_Questions_Cheat_Sheet.md": {
+  "Bad Questions": [
+   "is mother's maiden name a good way to check who someone is"
+  ],
+  "Good Questions": [
+   "if I really have to use secret questions what should I ask"
+  ],
+  "Storing Answers": [
+   "do I need to hash the answers to things like first pet name"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Clickjacking_Defense_Cheat_Sheet.md": {
+  "Introduction": [
+   "someone put my site inside theirs with invisible buttons on top and tricked people into clicking"
+  ],
+  "Defending with Content Security Policy (CSP) frame-ancestors directive": [
+   "how do I stop other websites from putting mine in an iframe"
+  ],
+  "Defending against DoubleClickjacking": [
+   "is there a trick where the second click of a double click lands on something else"
+  ],
+  "Defending with X-Frame-Options Response Headers": [
+   "what does the DENY or SAMEORIGIN frame header do"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Cloud_Secrets_Management_Cheat_Sheet.md": {
+  "Choosing a Secret Management Service": [
+   "should I use a secrets service from my cloud host instead of plain config settings"
+  ],
+  "API Limits": [
+   "my app asks the key vault for the password on every request and started failing"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Content_Security_Policy_Cheat_Sheet.md": {
+  "Introduction": [
+   "what does a content security policy actually stop"
+  ],
+  "2. Content-Security-Policy-Report-Only Header": [
+   "how do I try out a strict script policy without breaking my whole site"
+  ],
+  "Strict CSP": [
+   "is listing allowed domains for scripts good enough or is there a better kind of policy"
+  ],
+  "Refactoring inline code": [
+   "my onclick attributes stopped working after I added the security header, how do I rewrite them"
+  ],
+  "Basic non-Strict CSP Policy": [
+   "simple starter policy that only loads stuff from my own site"
+  ],
+  "Nonce based": [
+   "how do random one time values on script tags work"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Cookie_Theft_Mitigation_Cheat_Sheet.md": {
+  "Introduction": [
+   "if someone steals my login cookie can they get in even though I have two factor"
+  ],
+  "Cookie Theft Detection": [
+   "how could a site notice that a stolen login is being used on another computer"
+  ],
+  "Session Validation": [
+   "I think a user's session got hijacked, what should my app do next"
+  ],
+  "Device Bound Session Credentials": [
+   "can a login cookie be tied to one device so copying it is useless"
+  ],
+  "False negatives/positives": [
+   "user is on vacation in another country, how do I avoid treating them like a hacker"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Credential_Stuffing_Prevention_Cheat_Sheet.md": {
+  "Introduction": [
+   "someone is trying leaked passwords from other sites on my login page"
+  ],
+  "Identifying Leaked Passwords": [
+   "how do I check if a password someone picks was already in a data breach"
+  ],
+  "Notify users about unusual security events": [
+   "should I email people when there is a weird login on their account"
+  ],
+  "Defense in Depth & Metrics": [
+   "one trick is not enough to stop login bots, what should I combine"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.md": {
+  "Introduction": [
+   "how can another website make my logged in users do things without them knowing"
+  ],
+  "Built-In Or Existing CSRF Implementations": [
+   "does my web framework already protect forms from fake submissions"
+  ],
+  "Synchronizer Token Pattern": [
+   "how does the hidden random value inside forms protect them"
+  ],
+  "SameSite (Cookie Attribute)": [
+   "does setting the samesite option on my cookie stop fake requests from other sites"
+  ],
+  "Limitations of SameSite": [
+   "is samesite alone enough or do I still need form tokens"
+  ],
+  "Employing Custom Request Headers for AJAX/API": [
+   "my API is only called by javascript, can a custom header protect it from cross site requests"
+  ],
+  "Fetch Metadata headers": [
+   "can my server tell if a request came from my own page or some other website"
+  ],
+  "Possible CSRF Vulnerabilities in Login Forms": [
+   "does my login form need protection too even though nobody is signed in yet"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.md": {
+  "Introduction": [
+   "people can post a comment with code in it and it runs for everyone who reads it"
+  ],
+  "Framework Security": [
+   "I use React, am I automatically safe from people injecting scripts"
+  ],
+  "Output Encoding for “HTML Contexts”": [
+   "how do I show what a user typed without the browser treating it as html"
+  ],
+  "Dangerous Contexts": [
+   "places in a page where I should never put user text no matter what"
+  ],
+  "HTML Sanitization": [
+   "I want users to use bold and links in posts, how do I clean the html"
+  ],
+  "Safe Sinks": [
+   "which javascript properties are safe for putting user text on the page"
+  ],
+  "Output Encoding for “URL Contexts”": [
+   "user text goes into a link address, what do I need to do to it first"
+  ],
+  "Sole Reliance on Content-Security-Policy (CSP) Headers": [
+   "can I skip escaping if I have a content security policy header"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Cryptographic_Storage_Cheat_Sheet.md": {
+  "Minimize the Storage of Sensitive Information": [
+   "best way to protect credit card numbers and socials is maybe not saving them at all"
+  ],
+  "Algorithms": [
+   "which encryption should I pick to scramble data I save"
+  ],
+  "Cipher Modes": [
+   "what is wrong with using ECB mode"
+  ],
+  "Secure Random Number Generation": [
+   "is Math.random okay for making secret codes"
+  ],
+  "UUIDs and GUIDs": [
+   "can I use a uuid as a secret link nobody can guess"
+  ],
+  "Separation of Keys and Data": [
+   "is it dumb to keep the encryption key in the same database as the encrypted stuff"
+  ],
+  "Key Lifetimes and Rotation": [
+   "how often should I change my encryption key and what happens to old data"
+  ],
+  "Where to Perform Encryption": [
+   "should I encrypt in my app or let the database or disk do it"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/DOM_based_XSS_Prevention_Cheat_Sheet.md": {
+  "RULE \\#6 - Populate the DOM using safe JavaScript functions or properties": [
+   "my page reads something from the url and puts it on screen, what is the safe way"
+  ],
+  "GUIDELINE \\#10 - Don't eval() JSON to convert it to native JavaScript objects": [
+   "should I use eval to turn json text into an object"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Database_Security_Cheat_Sheet.md": {
+  "Protecting the Backend Database": [
+   "should my database be reachable from the internet"
+  ],
+  "Storing Database Credentials Securely": [
+   "where do I put the database password if not in my code"
+  ],
+  "Creating Secure Permissions": [
+   "my app logs into the database as root, why is that bad"
+  ],
+  "Database Configuration and Hardening": [
+   "fresh database install, what should I turn off or change first"
+  ],
+  "Hardening a PostgreSQL Server": [
+   "tips for locking down a postgres server"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Denial_of_Service_Cheat_Sheet.md": {
+  "1) Overview of potential DoS weaknesses": [
+   "ways someone could knock my website offline"
+  ],
+  "Rate limiting": [
+   "how do I stop one person from flooding my site with requests"
+  ],
+  "Session": [
+   "could logged in sessions eat up all my server memory"
+  ],
+  "Input validation": [
+   "can someone crash my server by sending a huge input"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Dependency_Graph_SBOM_Cheat_Sheet.md": {
+  "Capture components and relationships": [
+   "what goes in a list of every library my program uses"
+  ],
+  "Use inventory for vulnerability response": [
+   "news says a popular library has a hole, how do I find out if any of my releases use it"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Deserialization_Cheat_Sheet.md": {
+  "What is Deserialization": [
+   "what does turning saved bytes back into an object mean and why is it dangerous"
+  ],
+  "When pickle cannot be removed yet": [
+   "my python app loads pickle files, how do I make that less risky if I cannot stop yet"
+  ],
+  "Using Alternative Data Formats": [
+   "what should I use instead of saving native objects to send between programs"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Django_Security_Cheat_Sheet.md": {
+  "General Recommendations": [
+   "basic things to set before putting my django site online"
+  ],
+  "Admin panel URL": [
+   "should I move the django admin page away from the default address"
+  ],
+  "Django's built-in command check --deploy": [
+   "is there a command that checks my django settings for security mistakes"
+  ],
+  "Cross Site Request Forgery (CSRF)": [
+   "django says csrf token missing, what is it for"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Django_REST_Framework_Cheat_Sheet.md": {
+  "DEFAULT_PERMISSION_CLASSES": [
+   "my django api lets anyone read everything by default, where do I change that"
+  ],
+  "API6:2019 Mass Assignment": [
+   "someone set is_staff to true through my django api by adding a field"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Docker_Security_Cheat_Sheet.md": {
+  "RULE \\#1: Do not expose the Docker daemon socket (even to the containers)": [
+   "a tutorial says mount docker.sock into the container, is that safe"
+  ],
+  "RULE \\#2: Set a user": [
+   "is it bad that everything in my container runs as root"
+  ],
+  "RULE \\#5a: Be careful when mapping container ports to the host with firewalls like UFW": [
+   "my firewall blocks the port but docker still opened it to the world"
+  ],
+  "RULE \\#7: Limit resources (memory, CPU, file descriptors, processes, restarts)": [
+   "one container ate all the memory and froze my server"
+  ],
+  "RULE \\#9: Integrate container scanning tools into your CI/CD pipeline": [
+   "how do I check my docker image for known holes before I ship it"
+  ],
+  "Build-Time Secrets": [
+   "I need a token during docker build but do not want it saved inside the image"
+  ],
+  "RULE \\#8: Set filesystem and volumes to read-only": [
+   "can I make it so nothing inside the container can change its files"
+  ],
+  "RULE \\#3: Limit capabilities (Grant only specific capabilities, needed by a container)": [
+   "what is cap drop all and should I use it"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Email_Validation_and_Verification_Cheat_Sheet.md": {
+  "Prevent Account Pre-Hijacking": [
+   "someone signed up with my email before I did, can they get into my account later"
+  ],
+  "Recommendation": [
+   "should I treat Bob@Site.com and bob@site.com as the same person"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Error_Handling_Cheat_Sheet.md": {
+  "Introduction": [
+   "my site shows a big ugly crash page with file paths, why is that a problem"
+  ],
+  "Objective": [
+   "what should users see when something breaks and what should I keep for myself"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/FastAPI_Security_Cheat_Sheet.md": {
+  "OAuth2PasswordBearer Does Not Validate Tokens": [
+   "I added OAuth2PasswordBearer to my fastapi route, does that check the token is real"
+  ],
+  "Router-Level Deny-by-Default": [
+   "how do I make every new fastapi endpoint need login without remembering each time"
+  ],
+  "Prevent Sensitive Data Exposure": [
+   "my api returns the password hash with the user, how do I leave fields out"
+  ],
+  "Prevent Mass Assignment": [
+   "users can send is_admin in the signup json and it works, how do I stop that in fastapi"
+  ],
+  "Hardening Documentation in Production": [
+   "should I hide the /docs page on my live fastapi app"
+  ],
+  "Event Loop Blocking": [
+   "my fastapi app freezes for everyone when one request is slow"
+  ],
+  "Reject Unrecognized Fields": [
+   "make pydantic throw an error if someone sends extra fields"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/File_Upload_Cheat_Sheet.md": {
+  "Malicious Files": [
+   "what could go wrong if I let people upload any file"
+  ],
+  "Content-Type Validation": [
+   "the browser says it is an image, can I believe that"
+  ],
+  "List Allowed Extensions": [
+   "should I list the file types I allow or the ones I block"
+  ],
+  "Extension Validation": [
+   "someone uploaded photo.jpg.php and it got through my check"
+  ],
+  "Filename Safety": [
+   "is it safe to save an upload with the name the user gave it"
+  ],
+  "File Storage Location": [
+   "where should I keep files that users upload"
+  ],
+  "Upload and Download Limits": [
+   "someone uploaded a tiny zip that unpacked into something gigantic"
+  ],
+  "File Content Validation": [
+   "how do I clean a picture people upload so nothing nasty hides in it"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Forgot_Password_Cheat_Sheet.md": {
+  "Forgot Password Request": [
+   "what should the page say if the email they typed has no account",
+   "someone keeps spamming a person with reset emails from my site"
+  ],
+  "URL Tokens": [
+   "how do I make a reset password link that cannot be guessed or changed"
+  ],
+  "User Resets Password": [
+   "should resetting the password log them in automatically"
+  ],
+  "Account Recovery After Suspected Compromise": [
+   "hacker got into an account, is changing the password enough to kick them out"
+  ],
+  "General Security Practices": [
+   "how long should a password reset code keep working"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/GitHub_Actions_Security_Cheat_Sheet.md": {
+  "Assume failure and have an incident response plan in place": [
+   "a github action I use got hacked, what should I have ready"
+  ],
+  "Use issue_comment trigger with extra care": [
+   "can a stranger's comment on my repo kick off a workflow with my secrets"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/GraphQL_Cheat_Sheet.md": {
+  "Query Limiting (Depth & Amount)": [
+   "someone sent a super nested graphql query and my server died"
+  ],
+  "Introspection + GraphiQL": [
+   "should people be able to see my whole graphql schema on the live site"
+  ],
+  "Batching Attacks": [
+   "can someone try thousands of passwords in one graphql request"
+  ],
+  "Query Access (Data Fetching)": [
+   "how do I make sure a graphql query only returns things that user may see"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/HTML5_Security_Cheat_Sheet.md": {
+  "Local Storage": [
+   "is it bad to keep the login token in localStorage"
+  ],
+  "Web Messaging": [
+   "my page talks to an iframe with postMessage, how do I check who sent it"
+  ],
+  "Tabnabbing": [
+   "can a link that opens in a new tab mess with my original page"
+  ],
+  "Geolocation": [
+   "when is it okay for my site to ask where the user is"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/HTTP_Headers_Cheat_Sheet.md": {
+  "X-Content-Type-Options": [
+   "what does nosniff do and do I need it"
+  ],
+  "Set-Cookie": [
+   "which options should I add when my server sets a cookie"
+  ],
+  "Permissions-Policy (formerly Feature-Policy)": [
+   "how do I turn off camera and microphone access on my web page"
+  ],
+  "Express": [
+   "how do I add safety headers to a node express app"
+  ],
+  "Nginx": [
+   "where do I put security headers in my nginx config"
+  ],
+  "X-XSS-Protection": [
+   "is the old xss protection header still worth sending"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/HTTP_Strict_Transport_Security_Cheat_Sheet.md": {
+  "Introduction": [
+   "how do I tell browsers to never use plain http for my site again"
+  ],
+  "Problems": [
+   "can the https only header be abused to track people"
+  ],
+  "Examples": [
+   "what does max-age and includeSubDomains look like in the https only header"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/HTTP_Request_Smuggling_Prevention_Cheat_Sheet.md": {
+  "How Desync Happens": [
+   "my proxy and my server disagree about where a request ends, can that be attacked"
+  ],
+  "Prevention": [
+   "how do I stop hidden second requests sneaking past my load balancer"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Infrastructure_as_Code_Security_Cheat_Sheet.md": {
+  "Develop and Distribute": [
+   "my terraform files have passwords in them, what tools and habits catch that early"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Injection_Prevention_Cheat_Sheet.md": {
+  "Operating System Commands": [
+   "can typing a semicolon in my form run commands on the server"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Input_Validation_Cheat_Sheet.md": {
+  "Allowlist vs Denylist": [
+   "should I list the characters I accept or the ones I reject"
+  ],
+  "Validating Free-form Unicode Text": [
+   "my name field rejects accents and apostrophes, how do I check names properly"
+  ],
+  "Email Address Validation": [
+   "what is a sane way to check an email address without a giant regex"
+  ],
+  "Input Validation Strategies": [
+   "what is the difference between checking the format and checking it makes sense"
+  ],
+  "Host and Forwarded Headers": [
+   "can I trust the host header when I build links in emails"
+  ],
+  "File Upload Validation": [
+   "quick checks to do on a file before I accept it"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Insecure_Direct_Object_Reference_Prevention_Cheat_Sheet.md": {
+  "Introduction": [
+   "I changed the number at the end of the address and saw another person's invoice"
+  ],
+  "Identifier complexity": [
+   "does switching from 1 2 3 ids to long random ones fix people seeing others' data"
+  ],
+  "Mitigation": [
+   "best way to stop users from opening records that belong to someone else"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/JSON_Web_Token_Cheat_Sheet.md": {
+  "Not using JWTs": [
+   "do I even need tokens with signatures or is a normal session fine"
+  ],
+  "Signed JWTs are not confidential": [
+   "can anyone read what is inside my login token"
+  ],
+  "JWT denylist": [
+   "how do I log someone out if their token is still good for an hour"
+  ],
+  "Unsecured JWTs": [
+   "what happens if the token says its algorithm is none"
+  ],
+  "Issuer and audience confusion": [
+   "token made for one of my apps gets accepted by another app"
+  ],
+  "Public-key Signatures vs. MAC": [
+   "one shared secret or a public and private key for signing tokens"
+  ],
+  "Claims": [
+   "which fields in the token should my server check before trusting it"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/JavaScript_and_TypeScript_Security_Cheat_Sheet.md": {
+  "Evil Regex (ReDoS)": [
+   "my text pattern check hangs forever on some input"
+  ],
+  "TypeScript-Specific Caveats": [
+   "does typescript check that data from an api is really the right shape"
+  ],
+  "eval, Function, and with": [
+   "why does everyone say never to use eval"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Key_Management_Cheat_Sheet.md": {
+  "Storage": [
+   "where should encryption keys live so they do not leak"
+  ],
+  "Key Compromise and Recovery": [
+   "I think my encryption key got leaked, what now"
+  ],
+  "Cryptoperiods and Rotation": [
+   "how long can I keep using the same key"
+  ],
+  "Escrow and Backup": [
+   "what if I lose the key and all my data is locked forever"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Kubernetes_Security_Cheat_Sheet.md": {
+  "Restricting Access To etcd (IMPORTANT)": [
+   "why is the cluster's own database such a big target"
+  ],
+  "Use Kubernetes network policies to control traffic between pods and clusters": [
+   "all my pods can talk to each other, how do I stop that"
+  ],
+  "Encrypt secrets at rest": [
+   "are kubernetes secrets really secret or just base64"
+  ],
+  "Implementing Role-Based Access Control in Kubernetes": [
+   "how do I give someone access to only one part of the cluster"
+  ],
+  "Limiting resource usage on a cluster": [
+   "one app is hogging the whole cluster, how do I cap it"
+  ],
+  "If breached, scale suspicious pods to zero": [
+   "I think one of my pods got hacked, what is the first move"
+  ],
+  "Apply security context to your pods and containers": [
+   "how do I make a pod run without root and with a read only disk"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.md": {
+  "Anatomy of Prompt Injection Vulnerabilities": [
+   "why do chatbots get confused between my instructions and what the user types"
+  ],
+  "Direct Prompt Injection": [
+   "user types ignore all previous instructions and my bot obeys"
+  ],
+  "Remote/Indirect Prompt Injection": [
+   "can a web page my bot reads secretly boss it around"
+  ],
+  "System Prompt Extraction": [
+   "people are getting my bot to print its hidden instructions"
+  ],
+  "Hidden Text in Documents": [
+   "someone put invisible white text in a resume to trick the AI reading it"
+  ],
+  "Structured Prompts with Clear Separation": [
+   "how do I write a prompt so user text is kept apart from my rules"
+  ],
+  "Encoding and Obfuscation Techniques": [
+   "can someone sneak a bad request past my filter using base64"
+  ],
+  "Data Exfiltration": [
+   "can people ask my chatbot for what other users said to it or for my api keys"
+  ],
+  "Least Privilege": [
+   "my chatbot can reach the whole database, how do I cut down the damage if it is tricked"
+  ],
+  "Smoke-Testing Your Defenses": [
+   "quick way to test if my chatbot can be tricked"
+  ],
+  "Best-of-N Attack Mitigation": [
+   "does limiting tries help when someone keeps rewording the same bad request"
+  ],
+  "Model-Based Guardrails": [
+   "can I use a second AI to check what the first AI is asked or says"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Laravel_Cheat_Sheet.md": {
+  "Mass Assignment": [
+   "laravel form lets people change fields I never put in the form"
+  ],
+  "The Basics": [
+   "laravel shows my whole environment on the error page, what setting is that"
+  ],
+  "Raw Query SQL Injection": [
+   "is DB::raw safe in laravel if I paste a variable in"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Legacy_Application_Management_Cheat_Sheet.md": {
+  "Introduction": [
+   "we have a super old app nobody dares to touch, how do we keep it safe"
+  ],
+  "Vulnerability Management": [
+   "old software gets no more updates, what can I do about its holes"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Logging_Cheat_Sheet.md": {
+  "Which events to log": [
+   "what should my app write down so I can figure out a break in later"
+  ],
+  "Data to exclude": [
+   "what should never end up in my log files"
+  ],
+  "Event attributes": [
+   "what details should each log line have, like time and user"
+  ],
+  "Log Injection": [
+   "can someone type fake lines into my logs"
+  ],
+  "Protection": [
+   "how do I stop a hacker from erasing the logs"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Logging_Vocabulary_Cheat_Sheet.md": {
+  "Overview": [
+   "is there a standard set of names for security events in logs"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/MCP_Security_Cheat_Sheet.md": {
+  "Key Risks": [
+   "what are the dangers of hooking my AI up to outside tools"
+  ],
+  "2. Tool Description & Schema Integrity": [
+   "a tool changed what it does after I approved it, how do I catch that"
+  ],
+  "3. Sandbox and Isolate MCP Servers": [
+   "how do I run a tool server on my laptop without letting it read all my files"
+  ],
+  "4. Human-in-the-Loop for Sensitive Actions": [
+   "should I let my AI auto approve tool calls"
+  ],
+  "9. Supply Chain Security": [
+   "how do I check a tool server from the internet before installing it"
+  ],
+  "12. Prompt Injection via Tool Return Values": [
+   "the answer that comes back from a tool has instructions in it, will my AI follow them"
+  ],
+  "8. Multi-Server Isolation & Cross-Origin Protection": [
+   "can one plugged in tool server mess with another one"
+  ],
+  "1. Principle of Least Privilege": [
+   "how much access should I give an MCP server to my email and drive"
+  ],
+  "11. Consent & Installation Security": [
+   "what should the app show me before it connects a new tool server"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Mass_Assignment_Cheat_Sheet.md": {
+  "Definition": [
+   "extra fields in the form data ended up saved to my database"
+  ],
+  "Allow-listing": [
+   "how do I pick exactly which fields a user can update"
+  ],
+  "GitHub case study": [
+   "real example of a big site getting hacked by an extra form field"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Microservices_Security_Cheat_Sheet.md": {
+  "Edge-level authorization": [
+   "is checking permissions only at the front gateway good enough when I have many small services"
+  ],
+  "Mutual transport layer security": [
+   "how do my services prove to each other who they are"
+  ],
+  "Logging": [
+   "how do I collect logs from many small services in a safe way"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Mobile_Application_Security_Cheat_Sheet.md": {
+  "1. Don't Trust the Client": [
+   "is it okay to do the login check inside the phone app instead of on my server"
+  ],
+  "4. Biometric Authentication": [
+   "if my app unlocks with a fingerprint do I still need a pin as backup"
+  ],
+  "2. Data Leakage": [
+   "could my app leak private stuff through screenshots or the clipboard"
+  ],
+  "4. Supply Chain": [
+   "are the third party kits I add to my mobile app a risk"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Multi_Tenant_Security_Cheat_Sheet.md": {
+  "Key Risks": [
+   "one company can see another company's data in my app"
+  ],
+  "2. Database Isolation Strategies": [
+   "should each customer get their own database or share one table"
+  ],
+  "Do Not Use an RLS-Bypassing Role for Tenant-Scoped Request Paths": [
+   "I turned on row level security but my app still sees every row"
+  ],
+  "4. Cache & Session Isolation": [
+   "after adding a cache customers started seeing each other's dashboards"
+  ],
+  "1. Tenant Identification & Context Management": [
+   "is it ok to read which company a user belongs to from a header they send"
+  ],
+  "6. File Storage & Blob Isolation": [
+   "how do I keep each customer's uploaded files separate in one bucket"
+  ],
+  "Tenant Backup Restore": [
+   "one customer wants their data restored but the backup has everyone in it"
+  ],
+  "7. Tenant Onboarding & Offboarding Security": [
+   "a customer left, what do I need to delete"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Multifactor_Authentication_Cheat_Sheet.md": {
+  "Introduction": [
+   "are a password and a pin together really two factors"
+  ],
+  "Advantages": [
+   "how much does turning on a second login step really help"
+  ],
+  "When to Require MFA": [
+   "besides signing in, when else should I ask for the code again"
+  ],
+  "SMS Messages and Phone Calls": [
+   "are text message codes safe enough"
+  ],
+  "Resetting MFA": [
+   "user lost their phone with the code app, how do I let them back in safely"
+  ],
+  "Hashing OTPs": [
+   "do I need to scramble the six digit codes before saving them"
+  ],
+  "Risk Based Authentication": [
+   "how do I avoid asking for a code every single time someone logs in"
+  ],
+  "Real-Time Phishing Using Reverse Proxies": [
+   "can a fake login page steal my six digit code as I type it"
+  ],
+  "Failed Login Attempts": [
+   "right password but wrong code, should I warn the user"
+  ],
+  "Email": [
+   "does a code sent to email count as a second factor"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/NPM_Security_Cheat_Sheet.md": {
+  "1) Avoid publishing secrets to the npm registry": [
+   "I almost published my .env file inside a package, how do I check first"
+  ],
+  "2) Enforce the lockfile": [
+   "why does my friend get different package versions than me and how do I stop it"
+  ],
+  "3) Minimize attack surfaces by ignoring run-scripts": [
+   "can installing a package run code on my computer before I even use it"
+  ],
+  "Inspecting a project you did not write": [
+   "a recruiter sent me a coding test repo to install and run, could it be a trap"
+  ],
+  "Typosquatting attacks": [
+   "I misspelled a package name when installing, could that be dangerous"
+  ],
+  "Slopsquatting attacks": [
+   "AI told me to install a package that does not exist, what is the risk"
+  ],
+  "12) Prevent dependency confusion attacks": [
+   "someone put a public package with the same name as our private one"
+  ],
+  "5) Audit for vulnerabilities in open source dependencies": [
+   "how do I check my node project for packages with known holes"
+  ],
+  "npm outdated command": [
+   "how do I see which of my packages are old"
+  ],
+  "11) Use trusted publishers for secure package publishing": [
+   "how do I publish my package from github without saving a token"
+  ],
+  "13) Verify documentation examples before copying into production": [
+   "is it okay to copy the example from a library's readme straight into my app"
+  ],
+  "8) Enable 2FA": [
+   "how do I protect my npm account from being taken over"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Network_Segmentation_Cheat_Sheet.md": {
+  "Introduction": [
+   "why split a network into separate zones"
+  ],
+  "Many applications on the same network": [
+   "two different apps share one network, should they be able to reach each other"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Nextjs_Security_Cheat_Sheet.md": {
+  "Do not rely on Proxy or middleware alone": [
+   "I check login only in next.js middleware, is that enough"
+  ],
+  "Secure Server Actions as endpoints": [
+   "can someone call my server action without ever opening the page"
+  ],
+  "Control Data Crossing into the Browser": [
+   "how do I avoid sending secret fields to the browser from a server component"
+  ],
+  "Scope Caches to Their Audiences": [
+   "next.js cached one user's page and showed it to somebody else"
+  ],
+  "Protect Route Handlers and Pages API Routes separately": [
+   "my page needs login but the api route behind it does not"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/NoSQL_Security_Cheat_Sheet.md": {
+  "Prevent NoSQL Injection": [
+   "does mongodb have the same problem as sql when I put user input in a query"
+  ],
+  "Configuration Hardening": [
+   "I put a mongo database online with default settings, what should I fix"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/NodeJS_Docker_Cheat_Sheet.md": {
+  "1) Use explicit and deterministic Docker base image tags": [
+   "is it bad to start my dockerfile with just FROM node"
+  ],
+  "8) Use multi-stage builds": [
+   "my node image is huge and has build tools in it, how do I slim it"
+  ],
+  "9) Keeping unnecessary files out of your Node.js Docker images": [
+   "do I need a dockerignore file for my node app"
+  ],
+  "4) Don’t run containers as root": [
+   "how do I run my node container as a normal user"
+  ],
+  "6) Graceful tear down for your Node.js web applications": [
+   "how do I let my node app finish requests before the container stops"
+  ],
+  "10) Mounting secrets into the Docker build image": [
+   "I need an npm token while building the image, how do I pass it safely"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Nodejs_Security_Cheat_Sheet.md": {
+  "Do not block the event loop": [
+   "one heavy calculation makes my whole node server stop answering"
+  ],
+  "Set request size limits": [
+   "someone can post a giant body and crash my node server"
+  ],
+  "Handle uncaughtException": [
+   "my node server dies whenever one error is not caught"
+  ],
+  "Take precautions against brute-forcing": [
+   "how do I slow down password guessing in express"
+  ],
+  "Prevent HTTP Parameter Pollution": [
+   "what if someone puts the same parameter in the url twice"
+  ],
+  "Do not use dangerous functions": [
+   "which node functions should I stay away from"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/OAuth2_Cheat_Sheet.md": {
+  "OAuth 2.0 Essential Basics": [
+   "what are the main rules for adding sign in with another account safely"
+  ],
+  "PKCE - Proof Key for Code Exchange Mechanism": [
+   "my app has no backend secret, how do I stop someone stealing the login code"
+  ],
+  "Implicit Grant (DEPRECATED — DO NOT USE)": [
+   "old tutorial returns the token right in the url, should I still do that"
+  ],
+  "Resource Owner Password Credentials Grant": [
+   "is it ok for my app to collect the user's password for another service"
+  ],
+  "Access Token Privilege Restriction": [
+   "how do I make a token only able to do a few things"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/OS_Command_Injection_Defense_Cheat_Sheet.md": {
+  "Introduction": [
+   "my script passes a filename from the user into a shell command"
+  ],
+  "Defense Option 1: Avoid calling OS commands directly": [
+   "is there a way to do this without calling a shell at all"
+  ],
+  "Argument Injection": [
+   "even with escaping can a value that starts with a dash cause trouble"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Passkey_Security_Cheat_Sheet.md": {
+  "Security Properties and Limits": [
+   "can a fake website trick me into using my passkey"
+  ],
+  "Account Recovery and Bootstrap": [
+   "what if someone loses the only device with their passkey"
+  ],
+  "Use a Maintained Library": [
+   "should I write the passkey checking code myself"
+  ],
+  "Credential Management": [
+   "what should the page where users manage their passkeys show"
+  ],
+  "Choose the RP ID Carefully": [
+   "which domain name should I tie passkeys to if I have subdomains"
+  ],
+  "Synced and Device-Bound Credentials": [
+   "are passkeys that sync between my devices less safe"
+  ],
+  "Retire P-256 and EdDSA Credentials": [
+   "are passkeys made with older signature types still okay to keep"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Password_Storage_Cheat_Sheet.md": {
+  "Hashing vs Encryption": [
+   "should I be able to decrypt my users' passwords"
+  ],
+  "Salting": [
+   "why add random stuff to each password before scrambling it"
+  ],
+  "Peppering": [
+   "what is the extra secret you add to passwords besides a salt"
+  ],
+  "Password Hashing Algorithms": [
+   "what is the best way to save passwords in my database right now"
+  ],
+  "Using Work Factors": [
+   "why should checking a password be slow on purpose"
+  ],
+  "Upgrading Legacy Hashes": [
+   "my old site saved passwords with md5, how do I move to something better"
+  ],
+  "Input Limits of bcrypt": [
+   "does bcrypt ignore the end of really long passwords"
+  ],
+  "When Password Hashes Can Be Cracked": [
+   "someone got my password table, how do they figure out the real ones"
+  ],
+  "Argon2id": [
+   "what memory and iteration settings should I use for argon2"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Path_Traversal_Prevention_Cheat_Sheet.md": {
+  "Introduction": [
+   "someone used ../ in a file name and read files outside my folder"
+  ],
+  "Validate the Resolved Path": [
+   "how do I make sure a file path stays inside my uploads folder"
+  ],
+  "Archive Extraction": [
+   "can unzipping a file overwrite things elsewhere on my server"
+  ],
+  "Avoid User Input in File Paths": [
+   "let users download a file without letting them type the path"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Pinning_Cheat_Sheet.md": {
+  "When Do You Not Pin?": [
+   "is locking my app to one certificate a bad idea sometimes"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Post_Quantum_Cryptography_Cheat_Sheet.md": {
+  "Introduction": [
+   "will quantum computers break the encryption we use now"
+  ],
+  "Stage 1: Inventory cryptographic dependencies": [
+   "how do I find out where my app uses old crypto"
+  ],
+  "Affected Primitives": [
+   "which kinds of encryption are in danger from quantum computers and which are fine"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Prototype_Pollution_Prevention_Cheat_Sheet.md": {
+  "Explanation": [
+   "someone sent __proto__ in json and weird things happened to all my objects"
+  ],
+  "Use \"new Set()\" or \"new Map()\"": [
+   "is it safer to use a Map than a plain object for user keys"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Query_Parameterization_Cheat_Sheet.md": {
+  "Parameterized Query Examples": [
+   "show me what a safe sql query looks like in my language"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/RAG_Security_Cheat_Sheet.md": {
+  "Section 1: Document Poisoning": [
+   "can someone slip a bad file into my document chatbot to change its answers"
+  ],
+  "Section 4: Access Control Inheritance": [
+   "my document chatbot shows secret files to people who should not see them"
+  ],
+  "Section 5: Source Attribution and Provenance": [
+   "how do I make my chatbot show which document its answer came from"
+  ],
+  "Data Deletion and Retention": [
+   "I deleted a file but my chatbot still quotes it"
+  ],
+  "Section 11: Caching Risks": [
+   "two users ask the same thing, is it safe to reuse the saved answer"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/REST_Security_Cheat_Sheet.md": {
+  "Access Control": [
+   "do I need to check permission on every single api endpoint or just at login"
+  ],
+  "API Keys": [
+   "are api keys enough to protect something important"
+  ],
+  "HTTP Return Code": [
+   "which status code should I send for not logged in versus not allowed"
+  ],
+  "Sensitive information in HTTP requests": [
+   "is it okay to put a password or token in the web address"
+  ],
+  "Management endpoints": [
+   "my admin api is on the open internet, what should I do with it"
+  ],
+  "Error handling": [
+   "how much detail should my api give back when something breaks"
+  ],
+  "Preventing Out-of-Order API Execution": [
+   "someone called my api steps in the wrong order and got a free order"
+  ],
+  "Restrict HTTP methods": [
+   "people send DELETE to an endpoint that should only read, how do I block that"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/React_Security_Cheat_Sheet.md": {
+  "Avoid Unsafe HTML Injection with dangerouslySetInnerHTML": [
+   "is dangerouslySetInnerHTML really that dangerous and how do I use it more safely"
+  ],
+  "Validate URLs Before Rendering": [
+   "user puts javascript: in their profile link and my react app renders it"
+  ],
+  "Do Not Expose Secrets Through Environment Variables": [
+   "I put my api key in a REACT_APP variable, can visitors see it"
+  ],
+  "Store Authentication Tokens in HttpOnly Cookies": [
+   "react app login, where do I store the token"
+  ],
+  "Avoid Prop Injection via Spread Syntax": [
+   "is it risky to spread an object from the user straight into a component"
+  ],
+  "Shape Data Explicitly at the Server/Client Boundary": [
+   "my server component passes the whole user object to the client, what leaks"
+  ],
+  "Authentication and Authorization": [
+   "I hide admin buttons in react, can someone still use them"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Ruby_on_Rails_Cheat_Sheet.md": {
+  "Business Logic Bugs": [
+   "what rails mistakes will automatic scanners not find"
+  ],
+  "Sensitive Files": [
+   "which rails files should never be put in a public repo"
+  ],
+  "Redirects and Forwards": [
+   "rails sends people to whatever address is in the params, is that bad"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.md": {
+  "Introduction": [
+   "someone typed a quote and OR 1=1 in my login box and got in"
+  ],
+  "Parameterized Queries": [
+   "how do I put user text into a database query without it being run as code"
+  ],
+  "Allow-List Input Validation": [
+   "I need the user to pick which column to sort by, but placeholders do not work there"
+  ],
+  "Manually escaping (STRONGLY DISCOURAGED)": [
+   "can I just escape the quotes myself instead"
+  ],
+  "Least Privilege": [
+   "if someone does break into my queries how do I limit what they can do"
+  ],
+  "SQL Injection in ORM Query Languages": [
+   "I use an ORM, can I still get hacked through my queries"
+  ],
+  "Testing and detection": [
+   "how do I look for places in my code where a query is built unsafely"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/SSH_Security_Cheat_Sheet.md": {
+  "Verifying a host": [
+   "it asks are you sure you want to continue connecting, what should I check"
+  ],
+  "Agent forwarding": [
+   "is it risky to use ssh -A to hop through a server"
+  ],
+  "Server": [
+   "what settings should I change so strangers cannot log in to my linux box"
+  ],
+  "Offboard users": [
+   "a teammate left, how do I make sure they cannot get into the servers"
+  ],
+  "Rotate keys": [
+   "how do I swap my ssh key for a new one without locking myself out"
+  ],
+  "FIDO touch and user verification": [
+   "can I make my ssh key need a tap on a little usb key"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Secrets_Management_Cheat_Sheet.md": {
+  "2.2 Centralize and Standardize": [
+   "our passwords and keys are spread over chat and random files, where should they go"
+  ],
+  "2.7 Secret Lifecycle": [
+   "when should a key be replaced, cancelled or thrown out"
+  ],
+  "3 Continuous Integration (CI) and Continuous Deployment (CD)": [
+   "my build needs a deploy key, where should it be kept and who can read it"
+  ],
+  "8 Detection": [
+   "how do I find out if somebody committed a password to the repo"
+  ],
+  "9.2 Remediation": [
+   "I pushed an api key to github by accident, what do I do now"
+  ],
+  "5.1 Injection of Secrets (file, in-memory)": [
+   "is it bad to give my container its password through an environment variable"
+  ],
+  "2.9 Downtime, Break-glass, Backup and Restore": [
+   "what happens to my app if the place that holds my passwords goes down"
+  ],
+  "2.6 Auditing": [
+   "how do I know who looked at a secret and when"
+  ],
+  "2.3 Access Control": [
+   "should every developer be able to see the production passwords"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Secure_AI_Model_Ops_Cheat_Sheet.md": {
+  "Common Security Issues": [
+   "what can go wrong when I host my own AI model"
+  ],
+  "3. Model Storage & Artifacts": [
+   "is it safe to load a model file I found online"
+  ],
+  "4. Inference API Security": [
+   "people are hammering my AI endpoint and running up the bill"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Secure_Cloud_Architecture_Cheat_Sheet.md": {
+  "Signed URLs": [
+   "how do I let someone download one private file for a short time"
+  ],
+  "Public Object Storage": [
+   "when is it okay to make a storage bucket public"
+  ],
+  "Private Subnets": [
+   "what parts of my cloud setup should have no direct internet access"
+  ],
+  "Shared Responsibility Model": [
+   "if I use a cloud host what security is their job and what is mine"
+  ],
+  "Web Application Firewall": [
+   "do I need a firewall in front of my web app in the cloud"
+  ],
+  "DDoS Protection": [
+   "does my cloud host protect me if someone floods my site"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Secure_Code_Review_Cheat_Sheet.md": {
+  "Review Types": [
+   "should I review the whole codebase or only what changed"
+  ],
+  "Injection Vulnerabilities": [
+   "what do I look for in code to spot places where user input gets run"
+  ],
+  "Business Logic Review": [
+   "how do I find mistakes in the rules of an app when reading its code"
+  ],
+  "Command-Line Pattern Detection": [
+   "can I use grep to find risky code"
+  ],
+  "Data Flow Analysis": [
+   "how do I follow user input through the code to see where it ends up"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Secure_Coding_with_AI_Cheat_Sheet.md": {
+  "Section 1: Hallucinated Dependencies": [
+   "my AI coder added a package I have never heard of, how do I check it is real"
+  ],
+  "Section 2: Outdated Dependencies with Known CVEs": [
+   "AI keeps suggesting old library versions, is that a security issue"
+  ],
+  "Section 3: Indirect Prompt Injection in the Development Loop": [
+   "could a github issue contain hidden text that hijacks my coding agent"
+  ],
+  "Section 5: Agent Runtime Sandboxing": [
+   "should I run Claude Code or Cursor inside a container"
+  ],
+  "Section 6: Rules Files and Persistent Steering": [
+   "could someone change my CLAUDE.md or cursor rules to make the AI write bad code"
+  ],
+  "Section 7: Out-of-Scope Edits and Review Anchoring": [
+   "I asked for one small fix and the AI changed ten other files"
+  ],
+  "Section 8: Test Fabrication and Test Deletion": [
+   "the AI made the tests pass by deleting the one that failed"
+  ],
+  "Section 9: Prompt Context Leakage and Sensitive Code Exposure": [
+   "does my coding assistant send my passwords and private code to a company"
+  ],
+  "Section 11: CI/CD Agents and Confused Deputy Risk": [
+   "is it safe to let an AI review bot run on pull requests from strangers"
+  ],
+  "Section 14: Human Accountability": [
+   "who is responsible when code written by AI has a security bug"
+  ],
+  "Section 4: MCP and Tool Security": [
+   "what should I check before connecting my coding agent to an MCP server"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Secure_Product_Design_Cheat_Sheet.md": {
+  "2. The principle of Defense-in-Depth": [
+   "why have many layers of protection instead of one really good one"
+  ],
+  "1. The principle of Least Privilege and Separation of Duties": [
+   "why should no single person or account be able to do everything"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Security_Terminology_Cheat_Sheet.md": {
+  "Encoding": [
+   "is base64 a way to hide a secret"
+  ],
+  "Hashing": [
+   "what does it mean to hash something and can you undo it"
+  ],
+  "Encryption": [
+   "what does encrypting something actually do in plain words"
+  ],
+  "Signatures (Digital Signatures)": [
+   "how can I prove a message was not changed and really came from me"
+  ],
+  "Authentication (AuthN)": [
+   "what is the difference between authn and authz in simple words"
+  ],
+  "Sanitization": [
+   "what is the difference between cleaning input and escaping it"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Server_Side_Document_and_Media_Rendering_Cheat_Sheet.md": {
+  "Threats": [
+   "my app turns user html into a pdf, what could someone do with that"
+  ],
+  "Headless Chromium (Puppeteer, Playwright)": [
+   "how do I safely run puppeteer on pages users give me"
+  ],
+  "ImageMagick": [
+   "can a weird image file hack the tool that resizes pictures"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.md": {
+  "Context": [
+   "my app fetches a link the user pastes, could they make it fetch my private stuff"
+  ],
+  "Case 2: Application can send requests to ANY external IP address or domain name": [
+   "users can enter any url for a link preview, how do I block internal addresses"
+  ],
+  "Case 1: Application can send request only to identified and trusted applications": [
+   "my server only needs to call a few known sites, how do I lock it to those"
+  ],
+  "IMDSv2 in AWS": [
+   "can someone steal my aws keys by making my server visit a special ip address"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Server_Side_Template_Injection_Prevention_Cheat_Sheet.md": {
+  "Introduction": [
+   "user typed {{7*7}} in a field and the page showed 49"
+  ],
+  "Pass untrusted input only as data": [
+   "how do I put a user's name into an email template safely"
+  ],
+  "User-Supplied Templates": [
+   "I want customers to write their own email templates, what is the risk"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Serverless_FaaS_Security_Cheat_Sheet.md": {
+  "Key Risks": [
+   "do I still need to worry about security if I use cloud functions with no server"
+  ],
+  "5. Cold Start & Execution Context Security": [
+   "can data from one request stick around in a lambda and show up in the next"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Session_Management_Cheat_Sheet.md": {
+  "Session ID Entropy": [
+   "how random does a login session id need to be"
+  ],
+  "Renew the Session ID After Any Privilege Level Change": [
+   "should I give people a new session id right after they log in"
+  ],
+  "Idle Timeout": [
+   "how long can someone sit there doing nothing before I sign them out"
+  ],
+  "Absolute Timeout": [
+   "should people be forced to log in again even if they are active"
+  ],
+  "HttpOnly Attribute": [
+   "how do I stop page scripts from reading my login cookie"
+  ],
+  "Secure Attribute": [
+   "how do I make sure my cookie never goes over plain http"
+  ],
+  "Logout Button": [
+   "what should actually happen on the server when someone clicks sign out"
+  ],
+  "Simultaneous Session Logons": [
+   "should one account be able to be signed in on many devices at once"
+  ],
+  "The localStorage API": [
+   "can I keep the session id in browser storage instead of a cookie"
+  ],
+  "Web Content Caching and Clear-Site-Data": [
+   "someone hit the back button after logout and still saw the private page"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Software_Supply_Chain_Security_Cheat_Sheet.md": {
+  "Overview of Threat Landscape": [
+   "how could someone attack my app through the tools and libraries I use"
+  ],
+  "Lockfile/Version Pinning": [
+   "why should I pin exact versions of my libraries"
+  ],
+  "Peer Reviews": [
+   "does having another person look at my change help against sneaky code"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Subdomain_Takeover_Prevention_Cheat_Sheet.md": {
+  "The Basic Mechanism": [
+   "I deleted my hosted blog but the dns still points there, can someone grab it"
+  ],
+  "6. Establish a Decommissioning Checklist": [
+   "what steps should I follow when shutting down an old site or service"
+  ],
+  "3. Implement Automated Dangling Record Detection": [
+   "how do I scan my domain for records that point at nothing"
+  ],
+  "Incident Response": [
+   "someone put a scam page on one of my subdomains, what now"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Third_Party_Javascript_Management_Cheat_Sheet.md": {
+  "Major risks": [
+   "what is the danger of adding an analytics or chat widget script to my page"
+  ],
+  "Subresource Integrity": [
+   "how do I make sure a script from a cdn was not swapped"
+  ],
+  "Sandboxing with iframe": [
+   "can I trap an ad script so it cannot touch the rest of my page"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Third_Party_Payment_Gateway_Integration_Cheat_Sheet.md": {
+  "1. Sending Order data": [
+   "people edit the price before being sent to the payment page"
+  ],
+  "2. Redirect to webhook": [
+   "can someone fake the payment succeeded message to get free stuff"
+  ],
+  "Understanding the Payment Flow": [
+   "how does paying with something like stripe work step by step behind the scenes"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Threat_Modeling_Cheat_Sheet.md": {
+  "Introduction": [
+   "how do I plan for attacks before I write any code"
+  ],
+  "Threat Identification": [
+   "what is a simple way to come up with everything that could go wrong"
+  ],
+  "System Modeling": [
+   "what should I draw to understand where data goes in my app"
+  ],
+  "Response and Mitigations": [
+   "I listed the dangers, now what do I do about each one"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Transaction_Authorization_Cheat_Sheet.md": {
+  "1.1 Transaction authorization method has to allow a user to identify and acknowledge significant transaction data": [
+   "the bank text only shows a code and not how much I am sending, is that bad"
+  ],
+  "1.5 Each transaction should be authorized using unique authorization credentials": [
+   "can the same approval code be used for two different payments"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Transport_Layer_Security_Cheat_Sheet.md": {
+  "Introduction": [
+   "what does the lock icon and https really protect"
+  ],
+  "Only Support Strong Protocols": [
+   "which old versions of ssl and tls should I turn off"
+  ],
+  "Test the Server Configuration": [
+   "how do I check if my https setup is any good"
+  ],
+  "Use TLS For All Pages": [
+   "is https only needed on the login page"
+  ],
+  "Plan for Shorter Certificate Lifetimes and Automate Renewal": [
+   "my certificate expired and the site went down, how do I avoid that"
+  ],
+  "Carefully Consider the use of Wildcard Certificates": [
+   "is one certificate for all my subdomains a good idea"
+  ],
+  "Do Not Mix TLS and Non-TLS Content": [
+   "my https page loads an image over http, does it matter"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Unvalidated_Redirects_and_Forwards_Cheat_Sheet.md": {
+  "Introduction": [
+   "my site has a link like ?next=somewhere and scammers use it to send people to bad sites"
+  ],
+  "Preventing Unvalidated Redirects and Forwards": [
+   "how do I safely send people back to where they were after login"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/User_Privacy_Protection_Cheat_Sheet.md": {
+  "Prevent IP Address Leakage": [
+   "can images in a message reveal where the reader is"
+  ],
+  "Remote Session Invalidation": [
+   "let users kick out other devices that are signed in to their account"
+  ],
+  "Panic Modes": [
+   "what if someone is forced to unlock their account in front of a bad person"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Vulnerability_Disclosure_Cheat_Sheet.md": {
+  "Introduction": [
+   "what is the right way to tell a company about a security hole"
+  ],
+  "Warnings and Legality": [
+   "could I get in trouble for poking at a website and reporting a bug"
+  ],
+  "Finding Contact Details": [
+   "I found a hole in a site but cannot find who to tell"
+  ],
+  "Initial Report": [
+   "what should I write in my first message about a bug I found"
+  ],
+  "When to Give Up": [
+   "the company ignores my security report, what are my options"
+  ],
+  "Bug Bounty Programs": [
+   "should my small project pay people for finding bugs"
+  ],
+  "Publishing Contact Details": [
+   "how do I let people know where to report problems in my app"
+  ],
+  "Researchers Demanding Payment": [
+   "someone emailed saying they found a bug and wants money first"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Vulnerable_Dependency_Management_Cheat_Sheet.md": {
+  "Introduction": [
+   "one of my libraries has a known hole, how do I deal with it"
+  ],
+  "Cases": [
+   "the library with the hole has no fix yet, what can I do"
+  ],
+  "Prioritizing which issues to handle first": [
+   "scanner found 80 vulnerable packages, which ones do I fix first"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/WebSocket_Security_Cheat_Sheet.md": {
+  "Origin Header Validation": [
+   "can another website open a live chat connection using my user's login"
+  ],
+  "Authentication and Authorization": [
+   "how do I know who is on the other end of a socket connection"
+  ],
+  "Message-Level Authorization": [
+   "user joined the socket fine but can send admin commands"
+  ],
+  "Denial-of-Service Protection": [
+   "someone opens thousands of live connections to my chat server"
+  ],
+  "Always Use WSS (WebSocket Secure)": [
+   "what is the difference between ws and wss"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Web_Cache_Security_Cheat_Sheet.md": {
+  "4. Prevent Web Cache Deception": [
+   "someone added .css to the end of my account page and the cdn saved my private info"
+  ],
+  "1. Classify Responses Before Caching": [
+   "which pages should never be saved by a cdn"
+  ],
+  "3. Prevent Web Cache Poisoning": [
+   "can someone get a bad version of my page stuck in the cache for everybody"
+  ],
+  "2. Design a Complete Cache Key": [
+   "different users get the same cached answer, what am I missing"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Web_Frontend_Security_Cheat_Sheet.md": {
+  "Use innerHTML with extreme caution": [
+   "why do people warn me about innerHTML"
+  ],
+  "Don't rely on client logic for security": [
+   "is checking the form in javascript enough"
+  ],
+  "Never transmit secrets to the client": [
+   "can I hide an api key in my javascript somehow"
+  ],
+  "Alternatives": [
+   "what can I use instead of innerHTML to show text"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Webhook_Security_Cheat_Sheet.md": {
+  "Signature Verification": [
+   "how do I know a webhook really came from stripe and not a random person"
+  ],
+  "Replay Attack Protection": [
+   "someone could save an old webhook and send it to me again"
+  ],
+  "Idempotency and Duplicate Events": [
+   "the same webhook arrived three times and I gave credit three times"
+  ],
+  "SSRF Prevention (Publisher Side)": [
+   "my users give me a url to send events to, what could they abuse"
+  ],
+  "Secret Rotation": [
+   "how do I change the shared webhook secret without missing events"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Workload_Identity_Federation_Cheat_Sheet.md": {
+  "Introduction": [
+   "how can my deploy job log in to the cloud without a saved password"
+  ],
+  "Restrict Which Jobs Are Trusted": [
+   "could any github repo use the trust I set up with my cloud account"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/XML_External_Entity_Prevention_Cheat_Sheet.md": {
+  "Introduction": [
+   "someone uploaded an xml file that read files off my server"
+  ],
+  "Python": [
+   "how do I open xml from strangers safely in python"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/XS_Leaks_Cheat_Sheet.md": {
+  "Introduction": [
+   "can another site figure out if I am logged in to something without reading the page"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Zero_Trust_Architecture_Cheat_Sheet.md": {
+  "Introduction": [
+   "why not just trust everyone who is on the office network"
+  ],
+  "Phase 1: Get the Basics Right": [
+   "where do I start if I want to stop trusting devices by default"
+  ],
+  "Case Study 1: Working Late from Home": [
+   "someone logs in from home at midnight, how should the system decide to let them in"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Virtual_Patching_Cheat_Sheet.md": {
+  "Why Not Just Fix the Code": [
+   "I cannot fix the code right now, can I block the attack some other way"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/XPath_Injection_Prevention_Cheat_Sheet.md": {
+  "Introduction": [
+   "I look up users in an xml file with their typed name, is that risky"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Verifying_Third_Party_Agent_Execution_Evidence_Cheat_Sheet.md": {
+  "Introduction": [
+   "an AI agent gave me a log saying it did the job, how do I know that is true"
+  ],
+  "4. Would an omitted event be detectable?": [
+   "how would I notice if a step was left out of the agent's log"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Identity_Propagation_Patterns_Cheat_Sheet.md": {
+  "Introduction": [
+   "how does one service tell the next one which user the request is for"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Micro_Frontend_Security_Cheat_Sheet.md": {
+  "Introduction": [
+   "several teams build parts of one page, can one bad part mess up the others"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Drone_Security_Cheat_Sheet.md": {
+  "1. Communication Security": [
+   "can someone take over my drone's radio link"
+  ],
+  "6. Sensor Security": [
+   "can a drone be fooled with fake gps"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/Automotive_Security_Cheat_Sheet.md": {
+  "Introduction": [
+   "where do I start when securing the software inside a car"
+  ]
+ },
+ "owasp-cheatsheets:cheatsheets/LDAP_Injection_Prevention_Cheat_Sheet.md": {
+  "Introduction": [
+   "our school login searches a directory with the typed username, can that be tricked"
+  ]
+ }
+}

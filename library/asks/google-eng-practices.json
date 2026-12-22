@@ -1,0 +1,144 @@
+{
+ "google-eng-practices:review/developer/cl-descriptions.md": {
+  "First Line": [
+   "what should the first line of my commit message say"
+  ],
+  "Body is Informative": [
+   "what background should I explain in a change description besides what I changed"
+  ],
+  "Bad CL Descriptions": [
+   "is writing \"fix bug\" as the description really that bad"
+  ]
+ },
+ "google-eng-practices:review/developer/handling-comments.md": {
+  "Don't Take it Personally": [
+   "I got a pile of criticism on my code and feel bad, how should I take it"
+  ],
+  "Fix the Code": [
+   "the reviewer did not understand my code, do I explain in the chat or change the code"
+  ],
+  "Think Collaboratively": [
+   "I disagree with what a reviewer asked for, how do I answer without starting a fight"
+  ]
+ },
+ "google-eng-practices:review/developer/small-cls.md": {
+  "Why Write Small CLs?": [
+   "why does everyone want me to break my work into tiny pull requests"
+  ],
+  "What is Small?": [
+   "how small is small enough for one change"
+  ],
+  "When are Large CLs Okay?": [
+   "is it ever fine to send a giant pull request"
+  ],
+  "Splitting Vertically": [
+   "how do I split a big feature into pieces that each work on their own"
+  ],
+  "Separate Out Refactorings": [
+   "should I clean up old code in the same change as my new feature"
+  ],
+  "Keep related test code in the same CL": [
+   "do the tests go in with the code or in a separate change"
+  ],
+  "Can't Make it Small Enough": [
+   "I really can't make this change any smaller, what do I do"
+  ]
+ },
+ "google-eng-practices:review/emergencies.md": {
+  "What Is An Emergency?": [
+   "production is broken and I need a fix in now, can we skip the normal review"
+  ],
+  "What Is NOT An Emergency?": [
+   "my boss wants this out this week, does that count as an emergency"
+  ]
+ },
+ "google-eng-practices:review/index.md": {
+  "What Do Code Reviewers Look For?": [
+   "what am I even supposed to check when someone asks me to look over their code"
+  ],
+  "Picking the Best Reviewers": [
+   "who should I ask to review my change"
+  ],
+  "In-Person Reviews (and Pair Programming)": [
+   "we wrote it together at one computer, does it still need a review"
+  ]
+ },
+ "google-eng-practices:review/reviewer/comments.md": {
+  "Courtesy": [
+   "how do I point out problems in someone's code without sounding mean"
+  ],
+  "Explain Why": [
+   "should I give the reason behind each comment I leave"
+  ],
+  "Giving Guidance": [
+   "do I tell them the exact fix or just point at the problem"
+  ],
+  "Label comment severity": [
+   "how do I show that a comment is just a small nitpick and not a blocker"
+  ]
+ },
+ "google-eng-practices:review/reviewer/looking-for.md": {
+  "Design": [
+   "what is the most important thing to look at when reviewing a change"
+  ],
+  "Complexity": [
+   "how can I tell that code is more complicated than it needs to be"
+  ],
+  "Tests": [
+   "what should I look for in the tests that come with a change"
+  ],
+  "Comments": [
+   "are comments in code supposed to say what it does or why it is there"
+  ],
+  "Every Line": [
+   "do I really have to read every line of the pull request"
+  ],
+  "Good Things": [
+   "is it weird to leave a compliment in a code review"
+  ]
+ },
+ "google-eng-practices:review/reviewer/navigate.md": {
+  "Step One: Take a broad view of the change": [
+   "I opened a huge review, what do I look at first"
+  ],
+  "Step Two: Examine the main parts of the CL": [
+   "which file should I read first when a change touches twenty files"
+  ]
+ },
+ "google-eng-practices:review/reviewer/pushback.md": {
+  "Who is right?": [
+   "the author says my suggestion is wrong, how do we figure out who is right"
+  ],
+  "Cleaning It Up Later": [
+   "they promise to clean the code up later, should I let it through"
+  ],
+  "General Complaints About Strictness": [
+   "my team complains that reviews got too strict, how do I handle that"
+  ]
+ },
+ "google-eng-practices:review/reviewer/speed.md": {
+  "How Fast Should Code Reviews Be?": [
+   "how long is it ok to leave somebody waiting for a review"
+  ],
+  "Speed vs. Interruption": [
+   "should I drop what I am coding to go review something"
+  ],
+  "LGTM With Comments": [
+   "can I approve something while still leaving a few small comments"
+  ],
+  "Large CLs": [
+   "someone sent me a review so big I can't get to it, what do I say"
+  ]
+ },
+ "google-eng-practices:review/reviewer/standard.md": {
+  "The Standard of Code Review": [
+   "should I hold up a change until it is perfect"
+  ],
+  "Principles": [
+   "how do we settle arguments about style when both ways are fine"
+  ],
+  "Resolving Conflicts": [
+   "the reviewer and author can't agree at all, what is the next step"
+  ]
+ }
+}

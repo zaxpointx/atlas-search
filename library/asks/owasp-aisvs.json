@@ -1,0 +1,134 @@
+{
+ "owasp-aisvs:1.0/en/0x02-Preface.md": {
+  "Why AISVS Exists": [
+   "why aren't normal app security checklists enough for AI apps"
+  ]
+ },
+ "owasp-aisvs:1.0/en/0x03-Using-AISVS.md": {
+  "Artificial Intelligence Security Verification Levels": [
+   "which level of AI security checks does my small project need"
+  ],
+  "Level 1 requirements": [
+   "what are the must do security basics for any AI app"
+  ],
+  "Scope of the AISVS": [
+   "does the AI security checklist also cover regular web security stuff"
+  ]
+ },
+ "owasp-aisvs:1.0/en/0x10-C01-Training-Data-Integrity-and-Traceability.md": {
+  "C1.1 Training Data Origin & Data Security": [
+   "how can I prove where my training data came from and that nobody changed it"
+  ],
+  "C1.2 Data Labeling and Annotation Security": [
+   "how do I protect the labels people add to my training data"
+  ]
+ },
+ "owasp-aisvs:1.0/en/0x10-C02-Input-Validation.md": {
+  "C2.1 Prompt Injection Defenses": [
+   "what checks should I put in front of a model to catch sneaky prompts"
+  ],
+  "C2.2 Content & Policy Screening": [
+   "how do I block harmful requests before they even reach the model"
+  ]
+ },
+ "owasp-aisvs:1.0/en/0x10-C03-Model-Lifecycle-Management.md": {
+  "C3.1 Model Authorization & Integrity": [
+   "how do I keep a tampered model from getting into production"
+  ],
+  "C3.2 Model Validation & Testing": [
+   "what tests should a model pass before I put it live"
+  ],
+  "C3.3 Controlled Deployment & Rollback": [
+   "how do I go back to the old model if the new one acts up"
+  ]
+ },
+ "owasp-aisvs:1.0/en/0x10-C04-Infrastructure.md": {
+  "C4.1 AI Workload Sandboxing & Validation": [
+   "how do I run a model I don't trust without risking my machine"
+  ]
+ },
+ "owasp-aisvs:1.0/en/0x10-C05-Access-Control-and-Identity.md": {
+  "C5.2 AI Resource Authorization & Classification": [
+   "how do I stop my AI search from showing files the user can't normally open"
+  ],
+  "C5.3 Multi-Tenant Isolation": [
+   "can one customer's cached AI answers leak to another customer"
+  ]
+ },
+ "owasp-aisvs:1.0/en/0x10-C06-Supply-Chain.md": {
+  "C6.1 Model Artifact Integrity": [
+   "what should I check before loading a model file from the internet"
+  ],
+  "C6.2 AI BOM & Supply Chain Monitoring": [
+   "is there an ingredients list for AI models like there is for software"
+  ]
+ },
+ "owasp-aisvs:1.0/en/0x10-C07-Model-Behavior.md": {
+  "C7.1 Output Format Enforcement": [
+   "how do I make sure the AI's reply matches the format my code expects"
+  ],
+  "C7.2 Hallucination Detection & Mitigation": [
+   "how can my app notice when the AI is probably making something up"
+  ],
+  "C7.4 Source Attribution & Citation Integrity": [
+   "how do I check that the sources an AI cites really back up what it said"
+  ]
+ },
+ "owasp-aisvs:1.0/en/0x10-C08-Memory-Embeddings-and-Vector-Database.md": {
+  "C8.2 Embedding Sanitization & Validation": [
+   "should I strip private info out of documents before turning them into embeddings"
+  ],
+  "C8.3 Memory Expiry & Revocation": [
+   "how do I make an AI forget old or bad memories"
+  ]
+ },
+ "owasp-aisvs:1.0/en/0x10-C09-Orchestration-and-Agentic-Action.md": {
+  "C9.1 Execution Budgets, Loop Control, and Circuit Breakers": [
+   "how do I stop an agent from looping forever and burning money"
+  ],
+  "C9.2 High-Impact Action Approval and Irreversibility Controls": [
+   "which agent actions should wait for a human to say yes"
+  ],
+  "C9.3 Component Isolation and Tool Authorization": [
+   "how do I box in the tools my agent uses so they can't wreck things"
+  ],
+  "C9.4 Agent and Orchestrator Identity": [
+   "how can I tell which agent did what after the fact"
+  ],
+  "C9.6 Shutdown and Graceful Degradation": [
+   "do I need an emergency off switch for my AI agent"
+  ]
+ },
+ "owasp-aisvs:1.0/en/0x10-C10-MCP-Security.md": {
+  "C10.1 Component Integrity": [
+   "how do I know an MCP server I found online is safe to install"
+  ],
+  "C10.2 Authentication & Authorization": [
+   "does an MCP server need to check the login token on every request"
+  ],
+  "C10.3 Secure Transport": [
+   "is it ok to use stdio for MCP or should I use HTTP"
+  ]
+ },
+ "owasp-aisvs:1.0/en/0x10-C11-Adversarial-Robustness.md": {
+  "C11.2 Membership-Inference and Model-Inversion Mitigation": [
+   "can someone find out if my personal record was used to train a model"
+  ],
+  "C11.3 Model-Extraction Defense": [
+   "how do I notice someone trying to clone my model through the API"
+  ]
+ },
+ "owasp-aisvs:1.0/en/0x10-C12-Monitoring-and-Logging.md": {
+  "C12.1 Request & Response Logging": [
+   "what should I log when people chat with my AI app"
+  ],
+  "C12.3 Model, Data, and Performance Drift Detection": [
+   "how do I notice my model slowly getting worse over time"
+  ]
+ },
+ "owasp-aisvs:1.0/en/0x90-Appendix-A_Glossary.md": {
+  "Appendix A: Glossary": [
+   "where can I look up what all these AI security words mean"
+  ]
+ }
+}

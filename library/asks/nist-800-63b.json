@@ -1,0 +1,63 @@
+{
+ "nist-800-63b:pages.nist.gov_800-63-4_sp800-63b.html": {
+  "Password Verifiers": [
+   "how long should a password have to be according to the US government",
+   "is it still a good idea to make people change passwords every few months",
+   "should my site allow pasting into the password box"
+  ],
+  "Password Authenticators": [
+   "should I force people to use a symbol and a number in passwords"
+  ],
+  "Complexity": [
+   "why do rules like add a capital letter not make passwords much stronger"
+  ],
+  "Length": [
+   "why does a longer password beat a complicated short one"
+  ],
+  "Look-Up Secrets": [
+   "what are those printed backup codes for"
+  ],
+  "Authentication Using the Public Switched Telephone Network": [
+   "are text message login codes still ok to use"
+  ],
+  "Syncable Authenticators": [
+   "can the same passkey be copied to my phone and laptop"
+  ],
+  "Rate Limiting (Throttling)": [
+   "how many wrong password tries should I allow before blocking"
+  ],
+  "Use of Biometrics": [
+   "can a fingerprint alone be used to log in"
+  ],
+  "Phishing Resistance": [
+   "which login methods still work safely if someone lands on a fake site"
+  ],
+  "Authentication Intent": [
+   "why do security keys make you touch them"
+  ],
+  "Authentication Assurance Level 2": [
+   "what counts as two factor login in the official rules"
+  ],
+  "Account Recovery Methods": [
+   "what are good ways to let someone back in after they lose their phone"
+  ],
+  "Binding an Additional Authenticator": [
+   "should people set up a second login method just in case"
+  ],
+  "Loss, Theft, Damage, and Compromise": [
+   "I lost my security key, should I treat it as stolen"
+  ],
+  "Account Notifications": [
+   "which account changes should trigger an email to the user"
+  ],
+  "Browser Cookies": [
+   "how should I set the cookie that keeps someone logged in"
+  ],
+  "Authenticator Threats": [
+   "what are the different ways someone can steal a login"
+  ],
+  "Sharing": [
+   "is it ever ok for a family to share a login"
+  ]
+ }
+}

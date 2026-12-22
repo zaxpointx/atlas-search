@@ -1,0 +1,34 @@
+{
+ "nist-csf:nvlpubs.nist.gov_nistpubs_CSWP_NIST.CSWP.29.pdf": {
+  "Page 6": [
+   "what does the government's cybersecurity framework actually include"
+  ],
+  "Page 9": [
+   "what do protect and detect mean in a security plan"
+  ],
+  "Page 10": [
+   "do I do the security steps one after another or all at once"
+  ],
+  "Page 11": [
+   "how do I describe where our security is now and where we want it"
+  ],
+  "Page 12": [
+   "what steps do I follow to find the gaps in our security"
+  ],
+  "Page 13": [
+   "how can a group rate how mature its security is"
+  ],
+  "Page 18": [
+   "is privacy the same thing as security"
+  ],
+  "Page 25": [
+   "what should a team do about access, training and backups"
+  ],
+  "Page 27": [
+   "what jobs come up once you know you've been hacked"
+  ],
+  "Page 28": [
+   "what should I check before restoring from a backup after an attack"
+  ]
+ }
+}

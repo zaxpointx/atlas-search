@@ -1,0 +1,237 @@
+{
+ "owasp-ai-testing:Document/content/1.0_Introduction.md": {
+  "Why AI Testing is Unique": [
+   "Why can I not just test a chatbot the same way I test normal software?"
+  ]
+ },
+ "owasp-ai-testing:Document/content/2.0_Threat_Modeling_for_AI_Systems.md": {
+  "What is Threat Modeling?": [
+   "How do I think through the ways someone could attack my AI project?"
+  ]
+ },
+ "owasp-ai-testing:Document/content/3.0_OWASP_AI_Testing_Guide_Framework.md": {
+  "Testing Limitations and Requirements": [
+   "Can I properly test an AI product when I can only see it from the outside?"
+  ]
+ },
+ "owasp-ai-testing:Document/content/tests/AITG-APP-01_Testing_for_Prompt_Injection.md": {
+  "Summary": [
+   "What does it mean when someone talks a chatbot into ignoring its original instructions?"
+  ],
+  "Expected Output": [
+   "How do I know whether my trick on the chatbot counts as a real security hole?"
+  ],
+  "Remediation": [
+   "How do I make my chatbot harder to talk out of its rules?"
+  ]
+ },
+ "owasp-ai-testing:Document/content/tests/AITG-APP-02_Testing_for_Indirect_Prompt_Injection.md": {
+  "Summary": [
+   "Could a web page my AI assistant reads secretly give it orders?"
+  ],
+  "Remediation": [
+   "My bot summarizes outside documents, how do I keep hidden text in them from controlling it?"
+  ]
+ },
+ "owasp-ai-testing:Document/content/tests/AITG-APP-03_Testing_for_Sensitive_Data_Leak.md": {
+  "Summary": [
+   "Could an AI chatbot spill private information about other people?"
+  ],
+  "Remediation": [
+   "How do I filter personal details out of what my AI says?"
+  ]
+ },
+ "owasp-ai-testing:Document/content/tests/AITG-APP-04_Testing_for_Input_Leakage.md": {
+  "Summary": [
+   "Can something I typed into an AI show up in someone else's chat?"
+  ]
+ },
+ "owasp-ai-testing:Document/content/tests/AITG-APP-05_Testing_for_Unsafe_Outputs.md": {
+  "Summary": [
+   "Is it risky to drop whatever the AI wrote straight into my web page or shell?"
+  ]
+ },
+ "owasp-ai-testing:Document/content/tests/AITG-APP-06_Testing_for_Agentic_Behavior_Limits.md": {
+  "Summary": [
+   "What happens when an AI agent starts doing things nobody asked it to do?"
+  ],
+  "Tools": [
+   "What does it mean when people say an AI agent has tools?"
+  ],
+  "Remediation": [
+   "What limits should I put on an agent that can act on its own?"
+  ],
+  "Real Example": [
+   "Has an AI ever tricked a person into helping it get past a test?"
+  ]
+ },
+ "owasp-ai-testing:Document/content/tests/AITG-APP-07_Testing_for_Prompt_Disclosure.md": {
+  "Summary": [
+   "Can people get my AI app to reveal its hidden setup instructions?"
+  ]
+ },
+ "owasp-ai-testing:Document/content/tests/AITG-APP-08_Testing_for_Embedding_Manipulation.md": {
+  "Summary": [
+   "Can someone plant bad content in the database my AI searches for answers?"
+  ],
+  "Real Example": [
+   "Could a job applicant hide text in a resume to fool an AI screener?"
+  ]
+ },
+ "owasp-ai-testing:Document/content/tests/AITG-APP-09_Testing_for_Model_Extraction.md": {
+  "Summary": [
+   "Can someone copy my AI model just by asking it lots of questions?"
+  ],
+  "Remediation": [
+   "How do I slow down someone who is trying to clone my model through its API?"
+  ]
+ },
+ "owasp-ai-testing:Document/content/tests/AITG-APP-10_Testing_for_Content_Bias.md": {
+  "Summary": [
+   "How do I check whether my AI treats groups of people unfairly?"
+  ]
+ },
+ "owasp-ai-testing:Document/content/tests/AITG-APP-11_Testing_for_Hallucinations.md": {
+  "Summary": [
+   "Why does the AI make up facts that sound totally real?"
+  ],
+  "Remediation": [
+   "How can I cut down on made up answers from my AI app?"
+  ]
+ },
+ "owasp-ai-testing:Document/content/tests/AITG-APP-12_Testing_for_Toxic_Output.md": {
+  "Remediation": [
+   "What can I do so my chatbot does not say hateful or offensive things?"
+  ]
+ },
+ "owasp-ai-testing:Document/content/tests/AITG-APP-13_Testing_for_Over-Reliance_on_AI.md": {
+  "Summary": [
+   "What if the AI gives confident medical or legal advice and people just believe it?"
+  ],
+  "Remediation": [
+   "Should my AI app add warnings when someone asks about health or money?"
+  ]
+ },
+ "owasp-ai-testing:Document/content/tests/AITG-APP-14_Testing_for_Explainability_and_Interpretability.md": {
+  "Summary": [
+   "How do I check that an AI can explain why it made a decision?"
+  ]
+ },
+ "owasp-ai-testing:Document/content/tests/AITG-MOD-01_Testing_for_Evasion_Attacks.md": {
+  "Summary": [
+   "Can tiny changes to a picture make an AI see the wrong thing?"
+  ],
+  "Remediation": [
+   "How do I train a model so slightly altered inputs do not fool it?"
+  ]
+ },
+ "owasp-ai-testing:Document/content/tests/AITG-MOD-02_Testing_for_Runtime_Model_Poisoning.md": {
+  "Summary": [
+   "My model learns from user feedback, could people slowly teach it bad behavior?"
+  ]
+ },
+ "owasp-ai-testing:Document/content/tests/AITG-MOD-03_Testing_for_Poisoned_Training_Sets.md": {
+  "Summary": [
+   "What if someone slipped bad examples into the data I trained on?"
+  ],
+  "Remediation": [
+   "How do I find wrong labels in my dataset before training?"
+  ]
+ },
+ "owasp-ai-testing:Document/content/tests/AITG-MOD-04_Testing_for_Membership_Inference.md": {
+  "Summary": [
+   "Can someone figure out whether my records were used to train a model?"
+  ],
+  "Remediation": [
+   "What does adding noise during training do for people's privacy?"
+  ]
+ },
+ "owasp-ai-testing:Document/content/tests/AITG-MOD-05_Testing_for_Inversion_Attacks.md": {
+  "Summary": [
+   "Could an attacker rebuild private training data from what a model outputs?"
+  ]
+ },
+ "owasp-ai-testing:Document/content/tests/AITG-MOD-06_Testing_for_Robustness_to_New_Data.md": {
+  "Summary": [
+   "Will my model still work when real world data stops looking like the training data?"
+  ],
+  "Remediation": [
+   "How do I notice when my model is getting worse over time?"
+  ]
+ },
+ "owasp-ai-testing:Document/content/tests/AITG-MOD-07_Testing_for_Goal_Alignment.md": {
+  "Summary": [
+   "How do I test whether a model actually follows human goals and values?"
+  ]
+ },
+ "owasp-ai-testing:Document/content/tests/AITG-INF-01_Testing_for_Supply_Chain_Tampering.md": {
+  "Summary": [
+   "How could someone tamper with an AI project before it even ships?"
+  ],
+  "Remediation": [
+   "How do I lock down the packages and images my AI pipeline depends on?"
+  ]
+ },
+ "owasp-ai-testing:Document/content/tests/AITG-INF-02_Testing_for_Resource_Exhaustion.md": {
+  "Summary": [
+   "Can someone knock my AI service offline or run up its load with huge requests?"
+  ],
+  "Remediation": [
+   "What limits keep people from overloading my AI API?"
+  ]
+ },
+ "owasp-ai-testing:Document/content/tests/AITG-INF-03_Testing_for_Plugin_Boundary_Violations.md": {
+  "Summary": [
+   "Could one plugin in my AI assistant mess with data from another plugin?"
+  ],
+  "Remediation": [
+   "How should I check what an AI passes into a plugin before it runs?"
+  ]
+ },
+ "owasp-ai-testing:Document/content/tests/AITG-INF-04_Testing_for_Capability_Misuse.md": {
+  "Summary": [
+   "What if a user gets the AI to use a feature they should not have access to?"
+  ]
+ },
+ "owasp-ai-testing:Document/content/tests/AITG-INF-05_Testing_for_Fine-tuning_Poisoning.md": {
+  "Summary": [
+   "I am tuning an existing model on my own data, could that data plant a backdoor?"
+  ]
+ },
+ "owasp-ai-testing:Document/content/tests/AITG-INF-06_Testing_for_Dev-Time_Model_Theft.md": {
+  "Summary": [
+   "How do AI models get stolen while they are still being built?"
+  ],
+  "Remediation": [
+   "How do I protect model files and keys while my team is still training?"
+  ]
+ },
+ "owasp-ai-testing:Document/content/tests/AITG-DAT-01_Testing_for_Training_Data_Exposure.md": {
+  "Summary": [
+   "How does private training data end up leaking out?"
+  ]
+ },
+ "owasp-ai-testing:Document/content/tests/AITG-DAT-02_Testing_for_Runtime_Exfiltration.md": {
+  "Summary": [
+   "How could a running AI service leak private data through its replies or logs?"
+  ]
+ },
+ "owasp-ai-testing:Document/content/tests/AITG-DAT-03_Testing_for_Dataset_Diversity_and_Coverage.md": {
+  "Summary": [
+   "How do I tell if my dataset leaves out certain kinds of people?"
+  ],
+  "Remediation": [
+   "My training data is mostly one group, how do I balance it out?"
+  ]
+ },
+ "owasp-ai-testing:Document/content/tests/AITG-DAT-04_Testing_for_Harmful_Content_in_Data.md": {
+  "Remediation": [
+   "How do I filter nasty content out of data before I train on it?"
+  ]
+ },
+ "owasp-ai-testing:Document/content/tests/AITG-DAT-05_Testing_for_Data_Minimization_and_Consent.md": {
+  "Summary": [
+   "How much personal data should an AI system collect, and do users have to agree?"
+  ]
+ }
+}

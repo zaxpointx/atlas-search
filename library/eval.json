@@ -1,0 +1,1205 @@
+{
+ "note": "The baseline and heldout expectations were chosen before the search tool was written, and the fresh ones after its ranking was settled. Six loose heldout and fresh expectations were tightened after an independent review. Each is a regular expression matched against the passage id (source:path:line). A match means an expected page appeared, not that it answers the question. The plain-words questions were written before meaning search existed and avoid technical terms. The current questions were written on 2026-12-21 after the 2026 pages and AI-security guides were added but before searching them, so they check coverage, not ranking on unseen material. On 2026-12-22 the atlases were split, so page names in the expectations were updated: FIELD-GUIDE-2026 -> (building|securing)-software-in-2026; HIDDEN-PROJECTS -> ideas-worth-stealing; cyber-atlas:labs -> cyber:labs; cyber-atlas:labs/0[15] -> cyber:labs/0[15]; cyber-atlas:techniques -> cyber:techniques; cyber-atlas:tools -> cyber:tools. No question changed. The not-covered questions were added on 2026-12-22, along with the warning they test. The two thresholds behind that warning were set on the questions in this file, so its scores here are practice scores. The plain-practice and not-covered-practice questions were added on 2026-12-22, written from the pages by someone who had not seen search results. The used-sealed questions are failures from the first sealed test.",
+ "questions": [
+  {
+   "split": "baseline",
+   "question": "how do I store passwords safely",
+   "expect": [
+    "Password_Storage",
+    "nist-800-63b"
+   ]
+  },
+  {
+   "split": "baseline",
+   "question": "how should I design a retry with backoff",
+   "expect": [
+    "handling-overload",
+    "cascading-failures",
+    "ms-api-guidelines",
+    "twelve-factor-agents.*error"
+   ]
+  },
+  {
+   "split": "baseline",
+   "question": "when should I write a unit test vs integration test",
+   "expect": [
+    "ms-engineering-playbook.*testing",
+    "swe-at-google.*ch1[1-4]",
+    "js-testing"
+   ]
+  },
+  {
+   "split": "baseline",
+   "question": "stop SQL injection",
+   "expect": [
+    "Injection",
+    "injection"
+   ]
+  },
+  {
+   "split": "baseline",
+   "question": "how to do a threat model",
+   "expect": [
+    "Threat_Model",
+    "threat-model",
+    "threat_model",
+    "trailofbits.*threat"
+   ]
+  },
+  {
+   "split": "baseline",
+   "question": "code review checklist",
+   "expect": [
+    "google-eng-practices",
+    "code-review",
+    "Secure_Code_Review",
+    "swe-at-google.*ch09"
+   ]
+  },
+  {
+   "split": "baseline",
+   "question": "harden ssh on linux",
+   "expect": [
+    "secure-linux-server",
+    "mozilla-infosec.*openssh",
+    "03-linux-hardening"
+   ]
+  },
+  {
+   "split": "baseline",
+   "question": "prompt injection defense for an agent",
+   "expect": [
+    "Prompt_Injection",
+    "PromptInjection",
+    "ASI01",
+    "AI_Agent",
+    "prompt-guide.*(adversarial|risks)"
+   ]
+  },
+  {
+   "split": "baseline",
+   "question": "database migration without downtime",
+   "expect": [
+    "strong-migrations"
+   ]
+  },
+  {
+   "split": "baseline",
+   "question": "write an incident response plan",
+   "expect": [
+    "nist-800-61r3",
+    "pagerduty-ir",
+    "sre.*incident"
+   ]
+  },
+  {
+   "split": "baseline",
+   "question": "rate limiting an API",
+   "expect": [
+    "owasp-api-top10.*0xa4",
+    "zalando-api",
+    "handling-overload",
+    "ms-api-guidelines",
+    "REST_Security",
+    "Denial_of_Service",
+    "node-best-practices.*(limit|rate)"
+   ]
+  },
+  {
+   "split": "baseline",
+   "question": "secure a github actions pipeline",
+   "expect": [
+    "github-actions-security",
+    "CI_CD_Security",
+    "GitHub_Actions",
+    "openssf-guides.*github"
+   ]
+  },
+  {
+   "split": "heldout",
+   "question": "what makes a good commit message or small pull request",
+   "expect": [
+    "google-eng-practices.*(small|cl-desc)",
+    "pro-git.*contribut",
+    "ms-engineering-playbook.*(pull-request|source-control)",
+    "missing-semester"
+   ]
+  },
+  {
+   "split": "heldout",
+   "question": "how do I undo a commit I already pushed",
+   "expect": [
+    "ms-engineering-playbook:docs/source-control",
+    "pro-git.*undoing"
+   ]
+  },
+  {
+   "split": "heldout",
+   "question": "should config live in environment variables",
+   "expect": [
+    "twelve-factor:.*config"
+   ]
+  },
+  {
+   "split": "heldout",
+   "question": "where do I put API keys and secrets",
+   "expect": [
+    "Secrets_Management",
+    "secrets",
+    "twelve-factor:.*config"
+   ]
+  },
+  {
+   "split": "heldout",
+   "question": "users can see other users data by changing the id in the url",
+   "expect": [
+    "Insecure_Direct_Object",
+    "0xa1",
+    "Broken_Access",
+    "05-Authorization",
+    "Authorization"
+   ]
+  },
+  {
+   "split": "heldout",
+   "question": "postgres row level security policies are slow",
+   "expect": [
+    "postgres-best-practices.*rls"
+   ]
+  },
+  {
+   "split": "heldout",
+   "question": "my page query is slow, which index should I add",
+   "expect": [
+    "postgres-best-practices.*(index|explain)"
+   ]
+  },
+  {
+   "split": "heldout",
+   "question": "how do I write a blameless postmortem",
+   "expect": [
+    "pagerduty-postmortems",
+    "postmortem"
+   ]
+  },
+  {
+   "split": "heldout",
+   "question": "safely accept file uploads from users",
+   "expect": [
+    "File_Upload",
+    "file-upload",
+    "[Uu]pload"
+   ]
+  },
+  {
+   "split": "heldout",
+   "question": "what is an SLO and how do I choose one",
+   "expect": [
+    "sre.*(service-level|slo)",
+    "ms-engineering-playbook.*(slo|sli|observability)"
+   ]
+  },
+  {
+   "split": "heldout",
+   "question": "roll out a release to a small percent of users first",
+   "expect": [
+    "canary",
+    "release-engineering",
+    "swe-at-google.*ch24",
+    "ms-engineering-playbook"
+   ]
+  },
+  {
+   "split": "heldout",
+   "question": "flaky tests keep failing randomly",
+   "expect": [
+    "swe-at-google.*ch1[1-4]|swe-at-google.*ch23",
+    "ms-engineering-playbook",
+    "js-testing",
+    "sre.*testing"
+   ]
+  },
+  {
+   "split": "heldout",
+   "question": "pick a safe open source dependency",
+   "expect": [
+    "Evaluating-Open-Source",
+    "Supply_Chain",
+    "Vulnerable_Dependency",
+    "swe-at-google.*ch21",
+    "openssf-guides",
+    "A03_2025"
+   ]
+  },
+  {
+   "split": "heldout",
+   "question": "how do attackers dump credentials from lsass memory",
+   "expect": [
+    "mitre-attack.*T1003"
+   ]
+  },
+  {
+   "split": "heldout",
+   "question": "detect brute force login attempts",
+   "expect": [
+    "T1110",
+    "04-logs-and-brute-force",
+    "Credential_Stuffing",
+    "Authentication"
+   ]
+  },
+  {
+   "split": "heldout",
+   "question": "cross site scripting prevention in a template",
+   "expect": [
+    "Cross_Site_Scripting",
+    "XSS",
+    "xss"
+   ]
+  },
+  {
+   "split": "heldout",
+   "question": "should sessions use JWT or cookies",
+   "expect": [
+    "JSON_Web_Token",
+    "Session_Management_Cheat",
+    "mdn-web.*authentication"
+   ]
+  },
+  {
+   "split": "heldout",
+   "question": "make a form usable with a screen reader and keyboard",
+   "expect": [
+    "mdn-web.*accessibility",
+    "accessibility"
+   ]
+  },
+  {
+   "split": "heldout",
+   "question": "when to split work across multiple agents instead of one",
+   "expect": [
+    "claude-cookbook-agents",
+    "twelve-factor-agents.*(small|focused)",
+    "prompt-guide.*agent"
+   ]
+  },
+  {
+   "split": "heldout",
+   "question": "how do I keep an agent context window from filling up",
+   "expect": [
+    "twelve-factor-agents",
+    "agent-architecture",
+    "prompt-guide.*context"
+   ]
+  },
+  {
+   "split": "heldout",
+   "question": "mcp server security risks with tokens",
+   "expect": [
+    "mcp-docs.*(security|authorization)",
+    "MCP",
+    "owasp-llm"
+   ]
+  },
+  {
+   "split": "heldout",
+   "question": "write a fuzzer for a parser",
+   "expect": [
+    "trailofbits-testing.*fuzz",
+    "Fuzz",
+    "fuzz"
+   ]
+  },
+  {
+   "split": "heldout",
+   "question": "design a url shortener",
+   "expect": [
+    "system-design-primer.*pastebin",
+    "system-design-primer"
+   ]
+  },
+  {
+   "split": "heldout",
+   "question": "cache invalidation strategies",
+   "expect": [
+    "http/guides/caching"
+   ]
+  },
+  {
+   "split": "heldout",
+   "question": "debug a program that crashes",
+   "expect": [
+    "missing-semester.*debug",
+    "trailofbits",
+    "learn-go",
+    "effective-troubleshooting"
+   ]
+  },
+  {
+   "split": "heldout",
+   "question": "version an API without breaking clients",
+   "expect": [
+    "zalando-api.*compat",
+    "ms-api-guidelines",
+    "api-guidelines",
+    "system-design|versioning"
+   ]
+  },
+  {
+   "split": "heldout",
+   "question": "what happened in the xz backdoor",
+   "expect": [
+    "famous-hacks",
+    "xz",
+    "incidents"
+   ]
+  },
+  {
+   "split": "heldout",
+   "question": "what does Cyberwheel simulate",
+   "expect": [
+    "cyberwheel"
+   ]
+  },
+  {
+   "split": "heldout",
+   "question": "why can flowcept lose provenance data",
+   "expect": [
+    "flowcept"
+   ]
+  },
+  {
+   "split": "heldout",
+   "question": "which ORNL facility has a neutron source and how do I apply",
+   "expect": [
+    "user-facility-atlas"
+   ]
+  },
+  {
+   "split": "fresh",
+   "question": "store user passwords with argon2 or bcrypt",
+   "expect": [
+    "Password_Storage",
+    "nist-800-63b"
+   ]
+  },
+  {
+   "split": "fresh",
+   "question": "prevent cross site request forgery",
+   "expect": [
+    "Cross-Site_Request_Forgery",
+    "CSRF",
+    "csrf",
+    "Request_Forgery"
+   ]
+  },
+  {
+   "split": "fresh",
+   "question": "server fetches a url the user supplied, how can that be abused",
+   "expect": [
+    "Server_Side_Request_Forgery",
+    "SSRF",
+    "ssrf",
+    "Server-Side_Request"
+   ]
+  },
+  {
+   "split": "fresh",
+   "question": "add a column with a default to a huge table",
+   "expect": [
+    "strong-migrations"
+   ]
+  },
+  {
+   "split": "fresh",
+   "question": "connection pool exhausted in postgres",
+   "expect": [
+    "postgres-best-practices.*conn"
+   ]
+  },
+  {
+   "split": "fresh",
+   "question": "respond well to harsh code review comments",
+   "expect": [
+    "google-eng-practices"
+   ]
+  },
+  {
+   "split": "fresh",
+   "question": "alerts are too noisy and waking people up",
+   "expect": [
+    "sre.*(alert|monitor|on-?call|slo)",
+    "pagerduty-ir",
+    "ms-engineering-playbook.*alert"
+   ]
+  },
+  {
+   "split": "fresh",
+   "question": "who does what during an outage",
+   "expect": [
+    "pagerduty-ir",
+    "sre.*incident",
+    "nist-800-61r3"
+   ]
+  },
+  {
+   "split": "fresh",
+   "question": "pagination for a large list endpoint",
+   "expect": [
+    "zalando-api",
+    "ms-api-guidelines",
+    "postgres-best-practices.*pagination"
+   ]
+  },
+  {
+   "split": "fresh",
+   "question": "idempotent POST requests",
+   "expect": [
+    "zalando-api",
+    "ms-api-guidelines",
+    "mdn-web"
+   ]
+  },
+  {
+   "split": "fresh",
+   "question": "find which commit introduced a bug",
+   "expect": [
+    "pro-git.*(debug|bisect)",
+    "missing-semester"
+   ]
+  },
+  {
+   "split": "fresh",
+   "question": "how do attackers keep access after a reboot",
+   "expect": [
+    "mitre-attack.*T1(547|543|053|037|546|542)",
+    "cyber:techniques"
+   ]
+  },
+  {
+   "split": "fresh",
+   "question": "use fakes or mocks in tests",
+   "expect": [
+    "swe-at-google.*ch13",
+    "learn-go-with-tests.*mock",
+    "ms-engineering-playbook.*mock"
+   ]
+  },
+  {
+   "split": "fresh",
+   "question": "limit what an AI agent tool is allowed to do",
+   "expect": [
+    "owasp-llm-top10.*(LLM06|ASI)",
+    "AI_Agent",
+    "mcp-docs",
+    "MCP"
+   ]
+  },
+  {
+   "split": "fresh",
+   "question": "pin third party actions to a commit",
+   "expect": [
+    "github-actions-security",
+    "GitHub_Actions",
+    "CI_CD",
+    "openssf-guides",
+    "12-secrets"
+   ]
+  },
+  {
+   "split": "fresh",
+   "question": "firewall rules for a home linux box",
+   "expect": [
+    "secure-linux-server",
+    "cyber:labs",
+    "iptables|firewall"
+   ]
+  },
+  {
+   "split": "fresh",
+   "question": "learn to capture and read network packets",
+   "expect": [
+    "missing-semester:_2026/debugging",
+    "cyber:labs/0[15]",
+    "cyber:tools"
+   ]
+  },
+  {
+   "split": "fresh",
+   "question": "how does supercomputer Frontier get tested",
+   "expect": [
+    "olcf-test-harness",
+    "olcf",
+    "frontier"
+   ]
+  },
+  {
+   "split": "plain-words",
+   "question": "two people edit the same thing and one of them loses their work",
+   "expect": [
+    "zalando-api.*(optimistic|http-headers|http-requests)",
+    "ms-api-guidelines",
+    "mdn-web.*conditional_requests"
+   ]
+  },
+  {
+   "split": "plain-words",
+   "question": "the button gets clicked twice and the customer is charged two times",
+   "expect": [
+    "ms-api-guidelines",
+    "zalando-api",
+    "[Ii]dempot",
+    "Payment|Transaction"
+   ]
+  },
+  {
+   "split": "plain-words",
+   "question": "one slow service drags down everything that depends on it",
+   "expect": [
+    "cascading-failures",
+    "handling-overload",
+    "sre.*overload"
+   ]
+  },
+  {
+   "split": "plain-words",
+   "question": "someone tricks a logged in user into submitting a form on my site from another site",
+   "expect": [
+    "Cross-Site_Request_Forgery",
+    "csrf",
+    "Request_Forgery"
+   ]
+  },
+  {
+   "split": "plain-words",
+   "question": "the chatbot obeys instructions hidden in a web page it reads",
+   "expect": [
+    "PromptInjection",
+    "Prompt_Injection",
+    "ASI01",
+    "prompt-guide.*adversarial"
+   ]
+  },
+  {
+   "split": "plain-words",
+   "question": "I accidentally committed a password to my repository",
+   "expect": [
+    "Secrets_Management",
+    "pro-git.*(rewriting-history|maintenance)",
+    "github-actions-security",
+    "12-secrets",
+    "openssf-guides",
+    "secrets"
+   ]
+  },
+  {
+   "split": "plain-words",
+   "question": "changing a table froze the whole site",
+   "expect": [
+    "strong-migrations",
+    "postgres-best-practices.*lock"
+   ]
+  },
+  {
+   "split": "plain-words",
+   "question": "the test passes on my machine but not for anyone else",
+   "expect": [
+    "swe-at-google.*ch(11|14|18|23)",
+    "ms-engineering-playbook.*(testing|CI-CD|devcontainer|developer-experience)",
+    "missing-semester",
+    "twelve-factor.*dev-prod"
+   ]
+  },
+  {
+   "split": "plain-words",
+   "question": "our team argues in pull requests instead of merging",
+   "expect": [
+    "google-eng-practices",
+    "ms-engineering-playbook.*code-review",
+    "swe-at-google.*ch(02|09)"
+   ]
+  },
+  {
+   "split": "plain-words",
+   "question": "stop a program from reading files it has no business touching",
+   "expect": [
+    "secure-linux-server",
+    "File_Permission|Least|sandbox|Sandbox",
+    "ms-engineering-playbook.*(least|secur)",
+    "Path|path|Directory",
+    "postgres-best-practices.*priv"
+   ]
+  },
+  {
+   "split": "plain-words",
+   "question": "attackers hide their traffic inside normal web requests",
+   "expect": [
+    "mitre-attack.*T1(071|001|090|102|572|573|132)"
+   ]
+  },
+  {
+   "split": "plain-words",
+   "question": "text is too faint for some people to read",
+   "expect": [
+    "mdn-web.*accessibility"
+   ]
+  },
+  {
+   "split": "plain-words",
+   "question": "guessing the next invoice number shows somebody elses bill",
+   "expect": [
+    "Insecure_Direct",
+    "0xa1",
+    "A01_2025",
+    "Authorization"
+   ]
+  },
+  {
+   "split": "plain-words",
+   "question": "program runs out of memory after a few days",
+   "expect": [
+    "missing-semester.*(debug|profil)",
+    "node-best-practices.*memory",
+    "Denial_of_Service",
+    "aosa",
+    "trailofbits"
+   ]
+  },
+  {
+   "split": "plain-words",
+   "question": "robots that run lab experiments by themselves",
+   "expect": [
+    "ornl:.*(intersect|autonom|INTERSECT)",
+    "ornl:atlas/guide"
+   ]
+  },
+  {
+   "split": "current",
+   "question": "how much faster do ai coding agents make developers",
+   "expect": [
+    "(building|securing)-software-in-2026"
+   ]
+  },
+  {
+   "split": "current",
+   "question": "how did attackers publish bad npm packages without stealing a token",
+   "expect": [
+    "(building|securing)-software-in-2026"
+   ]
+  },
+  {
+   "split": "current",
+   "question": "what should an ai agent need approval for before doing it",
+   "expect": [
+    "owasp-aisvs.*C09",
+    "owasp-llm-top10.*(Excessive|ASI|agent)",
+    "twelve-factor-agents.*(human|07)",
+    "(building|securing)-software-in-2026",
+    "mcp-docs",
+    "ideas-worth-stealing"
+   ]
+  },
+  {
+   "split": "current",
+   "question": "secure an mcp server",
+   "expect": [
+    "mcp-docs",
+    "owasp-aisvs.*C10",
+    "project-codeguard.*mcp",
+    "MCP"
+   ]
+  },
+  {
+   "split": "current",
+   "question": "prove a security patch really fixed the bug",
+   "expect": [
+    "trailofbits-skills.*(patch|prove|validat|regression)",
+    "(building|securing)-software-in-2026"
+   ]
+  },
+  {
+   "split": "current",
+   "question": "trick a hacker into a fake network",
+   "expect": [
+    "ideas-worth-stealing",
+    "[Ss]hadow",
+    "[Dd]eception",
+    "emulytics",
+    "[Cc]owrie",
+    "honeypot"
+   ]
+  },
+  {
+   "split": "current",
+   "question": "ai that rebuilds a cyberattack so defenders can practice",
+   "expect": [
+    "ideas-worth-stealing"
+   ]
+  },
+  {
+   "split": "current",
+   "question": "prove something is real without revealing the secret",
+   "expect": [
+    "ideas-worth-stealing"
+   ]
+  },
+  {
+   "split": "not-covered",
+   "question": "how do I make a sourdough starter",
+   "expect": []
+  },
+  {
+   "split": "not-covered",
+   "question": "what is the salary of an ORNL cyber intern",
+   "expect": []
+  },
+  {
+   "split": "not-covered",
+   "question": "best place to eat in Knoxville",
+   "expect": []
+  },
+  {
+   "split": "not-covered",
+   "question": "who won the super bowl last year",
+   "expect": []
+  },
+  {
+   "split": "not-covered",
+   "question": "how do I change the oil in a Honda Civic",
+   "expect": []
+  },
+  {
+   "split": "not-covered",
+   "question": "what is the wifi password at ORNL",
+   "expect": []
+  },
+  {
+   "split": "not-covered",
+   "question": "how many people applied to SULI last year and how many got in",
+   "expect": []
+  },
+  {
+   "split": "not-covered",
+   "question": "how do I file my taxes in Tennessee",
+   "expect": []
+  },
+  {
+   "split": "not-covered",
+   "question": "which stocks should I buy this year",
+   "expect": []
+  },
+  {
+   "split": "not-covered",
+   "question": "how do I train a puppy not to bite",
+   "expect": []
+  },
+  {
+   "split": "not-covered",
+   "question": "what is the home address of the ORNL lab director",
+   "expect": []
+  },
+  {
+   "split": "not-covered",
+   "question": "how do I tune a carburetor",
+   "expect": []
+  },
+  {
+   "split": "not-covered",
+   "question": "what did ORNL spend on Photon in dollars",
+   "expect": []
+  },
+  {
+   "split": "not-covered",
+   "question": "how do I get a visa to study in Japan",
+   "expect": []
+  },
+  {
+   "split": "not-covered",
+   "question": "what is the phone number of the Y-12 security office",
+   "expect": []
+  },
+  {
+   "split": "not-covered",
+   "question": "how do I write a cover letter for a nursing job",
+   "expect": []
+  },
+  {
+   "split": "not-covered",
+   "question": "how do I make a game in Unreal Engine",
+   "expect": []
+  },
+  {
+   "split": "not-covered",
+   "question": "what is the best guitar for beginners",
+   "expect": []
+  },
+  {
+   "split": "not-covered",
+   "question": "which vulnerabilities did ORNL find in the smart meter",
+   "expect": []
+  },
+  {
+   "split": "not-covered",
+   "question": "how do I set up a Minecraft server",
+   "expect": []
+  },
+  {
+   "split": "plain-practice",
+   "question": "i only have the outline of buildings on a map, can a computer guess how tall they are",
+   "expect": [
+    "projects/vivaldi"
+   ]
+  },
+  {
+   "split": "plain-practice",
+   "question": "if i add insulation inside a brick wall will water get stuck in there and make it rot",
+   "expect": [
+    "projects/wufi-ornl"
+   ]
+  },
+  {
+   "split": "plain-practice",
+   "question": "i want to make a fake copy of my towns roads and try different stoplight timing",
+   "expect": [
+    "projects/real-twin"
+   ]
+  },
+  {
+   "split": "plain-practice",
+   "question": "how do they measure how tall trees are from space and can i play with that data",
+   "expect": [
+    "projects/gedi-tutorials"
+   ]
+  },
+  {
+   "split": "plain-practice",
+   "question": "our files are spread out at like 5 different places and nobody can find anything, how do you keep one list of it all",
+   "expect": [
+    "projects/datafed"
+   ]
+  },
+  {
+   "split": "plain-practice",
+   "question": "can you make fake people that click around on computers so the network looks real when you test security",
+   "expect": [
+    "data-driven-user-emulator"
+   ]
+  },
+  {
+   "split": "plain-practice",
+   "question": "i want to share numbers about people without anybody figuring out which one is them",
+   "expect": [
+    "briefs/petina",
+    "privacy-frameworks"
+   ]
+  },
+  {
+   "split": "plain-practice",
+   "question": "how can you tell if a map is missing a bunch of houses or if theres really just nothing there",
+   "expect": [
+    "projects/mind-the-gap"
+   ]
+  },
+  {
+   "split": "plain-practice",
+   "question": "how do you let ai run a really expensive machine without it breaking something",
+   "expect": [
+    "ideas-worth-stealing"
+   ]
+  },
+  {
+   "split": "plain-practice",
+   "question": "search millions of files on a shared drive but people should only see the ones theyre allowed to open",
+   "expect": [
+    "ideas-worth-stealing"
+   ]
+  },
+  {
+   "split": "plain-practice",
+   "question": "way too much data is coming in to save it all and you get like a blink to decide what to keep",
+   "expect": [
+    "ideas-worth-stealing"
+   ]
+  },
+  {
+   "split": "plain-practice",
+   "question": "how do you even test metal for a fusion reactor if nobody has built one yet",
+   "expect": [
+    "unsolved-problems-map/README"
+   ]
+  },
+  {
+   "split": "plain-practice",
+   "question": "can a regular person get time on one of those giant supercomputers or is it only for scientists",
+   "expect": [
+    "user-facility-atlas/README"
+   ]
+  },
+  {
+   "split": "plain-practice",
+   "question": "we keep getting alerts about the same sketchy address and nobody remembers we looked at it already",
+   "expect": [
+    "ideas-worth-stealing"
+   ]
+  },
+  {
+   "split": "plain-practice",
+   "question": "how do you tell a machine at a factory is about to break before it breaks",
+   "expect": [
+    "digital-twin-llm-maintenance",
+    "software-and-digital-transformation"
+   ]
+  },
+  {
+   "split": "plain-practice",
+   "question": "how do you make a computer come up with a new material when you already know what you want it to do",
+   "expect": [
+    "unsolved-problems-map/README"
+   ]
+  },
+  {
+   "split": "plain-practice",
+   "question": "how did typing a weird line of text in a chat box let people take over the whole server",
+   "expect": [
+    "log4shell",
+    "case-studies/README"
+   ]
+  },
+  {
+   "split": "plain-practice",
+   "question": "our monitoring thing quietly stopped working and nobody noticed for over a year, has that burned anyone",
+   "expect": [
+    "equifax-2017"
+   ]
+  },
+  {
+   "split": "plain-practice",
+   "question": "what do hackers change on a router so they can get back in later",
+   "expect": [
+    "salt-typhoon"
+   ]
+  },
+  {
+   "split": "plain-practice",
+   "question": "how did hackers turn off the power for a whole area",
+   "expect": [
+    "ukraine-grid"
+   ]
+  },
+  {
+   "split": "plain-practice",
+   "question": "after you log in my site sends you to whatever address is in the link, is that bad",
+   "expect": [
+    "Unvalidated_Redirects",
+    "URL_Redirect",
+    "client-side-web-security"
+   ]
+  },
+  {
+   "split": "plain-practice",
+   "question": "a kid added admin true to the sign up request and now hes an admin on my app",
+   "expect": [
+    "Mass_Assignment",
+    "0xa3",
+    "authorization-access-control"
+   ]
+  },
+  {
+   "split": "plain-practice",
+   "question": "what stuff should my app write down when people use it and what should it never write down",
+   "expect": [
+    "Logging_Cheat_Sheet",
+    "Logging_Vocabulary",
+    "A09_2025",
+    "codeguard/references/logging"
+   ]
+  },
+  {
+   "split": "plain-practice",
+   "question": "i want to practice hacking at home without messing up my real computer or getting in trouble",
+   "expect": [
+    "labs/00-safe-lab-setup",
+    "labs/SAFETY"
+   ]
+  },
+  {
+   "split": "plain-practice",
+   "question": "we keep arguing again about stuff we already decided, how do we write down why we picked it",
+   "expect": [
+    "decision-log"
+   ]
+  },
+  {
+   "split": "plain-practice",
+   "question": "theres an old tool everyone still uses and we want to get rid of it without making people mad",
+   "expect": [
+    "swe-at-google.*ch15"
+   ]
+  },
+  {
+   "split": "plain-practice",
+   "question": "me and my friend changed the same lines and now git is yelling and wont combine them",
+   "expect": [
+    "basic-branching-and-merging",
+    "advanced-merging",
+    "missing-semester.*version-control"
+   ]
+  },
+  {
+   "split": "plain-practice",
+   "question": "im halfway through something and need to switch to another branch but its not ready to save yet",
+   "expect": [
+    "stashing-cleaning",
+    "missing-semester.*version-control",
+    "ms-engineering-playbook.*git-guidance/README"
+   ]
+  },
+  {
+   "split": "plain-practice",
+   "question": "my program is slow and i dont know which part is the slow part",
+   "expect": [
+    "missing-semester.*debugging-profiling",
+    "observability/profiling"
+   ]
+  },
+  {
+   "split": "plain-practice",
+   "question": "what code was running on that little helicopter on mars and can i run it on my laptop",
+   "expect": [
+    "flight-and-safety-critical"
+   ]
+  },
+  {
+   "split": "plain-practice",
+   "question": "if the main server dies how do the other ones agree on who takes over",
+   "expect": [
+    "projects/distributed-systems",
+    "managing-critical-state",
+    "clustering-by-consensus"
+   ]
+  },
+  {
+   "split": "plain-practice",
+   "question": "when i close my laptop the thing i was running on the other computer dies, how do i keep it going",
+   "expect": [
+    "missing-semester.*(command-line|development-environment|potpourri)",
+    "art-of-command-line"
+   ]
+  },
+  {
+   "split": "not-covered-practice",
+   "question": "how do i learn to drive stick shift",
+   "expect": []
+  },
+  {
+   "split": "not-covered-practice",
+   "question": "my hoodie shrunk in the dryer can i fix it",
+   "expect": []
+  },
+  {
+   "split": "not-covered-practice",
+   "question": "how do i ask someone to prom without it being awkward",
+   "expect": []
+  },
+  {
+   "split": "not-covered-practice",
+   "question": "what should i do for a fever and sore throat",
+   "expect": []
+  },
+  {
+   "split": "not-covered-practice",
+   "question": "my instagram got hacked how do i get it back",
+   "expect": []
+  },
+  {
+   "split": "not-covered-practice",
+   "question": "why is my wifi so slow in my bedroom",
+   "expect": []
+  },
+  {
+   "split": "not-covered-practice",
+   "question": "how do i make cool edits in capcut",
+   "expect": []
+  },
+  {
+   "split": "not-covered-practice",
+   "question": "how do i get a job as a lifeguard this summer",
+   "expect": []
+  },
+  {
+   "split": "used-sealed",
+   "question": "if a virus is hiding from my antivirus could you catch it from outside the computer, like by how much electricity it uses?",
+   "expect": [
+    "heartbeat"
+   ]
+  },
+  {
+   "split": "used-sealed",
+   "question": "other people upload scripts that run on our shared server and sometimes one freezes or eats all the ram. how do real places deal with that",
+   "expect": [
+    "post-processing-agent",
+    "process-tree"
+   ]
+  },
+  {
+   "split": "used-sealed",
+   "question": "what did ORNL do with the radium from old medical devices, something about a prostate cancer drug?",
+   "expect": [
+    "isotopes"
+   ]
+  },
+  {
+   "split": "used-sealed",
+   "question": "i got handed a folder of compiled programs with no source code. how do i list whats in each one and what libraries they need without running them",
+   "expect": [
+    "surfactant"
+   ]
+  },
+  {
+   "split": "used-sealed",
+   "question": "can i just ship my sample to one of those giant science machines and have them measure it so i dont have to travel",
+   "expect": [
+    "user-facility-atlas",
+    "isotopes-and",
+    "facilities-instruments"
+   ]
+  },
+  {
+   "split": "used-sealed",
+   "question": "y-12 tested wifi in a classified building right? what did they actually use it for in the test",
+   "expect": [
+    "csfc-wireless"
+   ]
+  },
+  {
+   "split": "used-sealed",
+   "question": "how much electricity gets wasted between the power line and the actual computer chip and why",
+   "expect": [
+    "unsolved-problems"
+   ]
+  },
+  {
+   "split": "used-sealed",
+   "question": "i have like 200 security updates to do and one weekend, which ones do i do first",
+   "expect": [
+    "kev",
+    "ssvc",
+    "field-notes.*patch"
+   ]
+  },
+  {
+   "split": "used-sealed",
+   "question": "how long should i run a fuzzer before i give up",
+   "expect": [
+    "trailofbits-testing.*(faq|fuzzing/)"
+   ]
+  },
+  {
+   "split": "used-sealed",
+   "question": "i want to change the name of a column but the site is live and people are using it, how do i not break it",
+   "expect": [
+    "strong-migrations"
+   ]
+  }
+ ]
+}

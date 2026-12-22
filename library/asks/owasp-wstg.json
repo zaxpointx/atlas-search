@@ -1,0 +1,578 @@
+{
+ "owasp-wstg:document/03-The_OWASP_Testing_Framework/1-Bug_Bounty_Programs.md": {
+  "Overview": [
+   "Why do companies pay strangers to hack them?"
+  ],
+  "How This Differs from Traditional Penetration Testing": [
+   "Is hiring testers for two weeks better than paying for each bug found?"
+  ],
+  "Reporting Under a Bounty Program": [
+   "What do I need to include when I report a bug I found for a reward?"
+  ],
+  "Designing a Program: Scope and Disclosure": [
+   "I want people to report holes in my app, what rules should I publish first?"
+  ]
+ },
+ "owasp-wstg:document/03-The_OWASP_Testing_Framework/2-Human-AI_Collaborative_Testing.md": {
+  "Where AI Assists Today": [
+   "Which parts of hacking your own site can AI actually help with?"
+  ],
+  "The Human's Role": [
+   "If AI can find bugs, what is left for the person to do?"
+  ],
+  "Risks and Limitations": [
+   "Can I trust a security hole that an AI tool says it found?"
+  ]
+ },
+ "owasp-wstg:document/05-Information_Gathering/01-Conduct_Search_Engine_Reconnaissance_for_Information_Leakage.md": {
+  "Summary": [
+   "Could private stuff from my site be sitting in Google results?"
+  ],
+  "Google Hacking or Dorking": [
+   "How do people use special Google searches to find exposed files?"
+  ],
+  "Internet Archive Wayback Machine": [
+   "Can old versions of my site reveal things I already deleted?"
+  ],
+  "Remediation": [
+   "Should I go back and recheck setup details I already posted online?"
+  ]
+ },
+ "owasp-wstg:document/05-Information_Gathering/03-Review_Webserver_Metafiles_for_Information_Leakage.md": {
+  "Robots": [
+   "How do crawlers know which parts of a site they are asked to stay out of?"
+  ],
+  "AI Crawlers": [
+   "Do AI companies' bots respect my robots.txt, and what can I do if not?"
+  ],
+  "Security TXT": [
+   "Where can I put contact info so people can tell me about a security problem?"
+  ]
+ },
+ "owasp-wstg:document/05-Information_Gathering/05-Review_Web_Page_Content_for_Information_Leakage.md": {
+  "Review Web Page Comments and Metadata": [
+   "Can visitors read the notes I leave in my HTML?"
+  ],
+  "Identifying JavaScript Code and Gathering JavaScript Files": [
+   "I put an API key in my front end code, can people find it?"
+  ],
+  "Identifying Source Map Files": [
+   "Can people get my original source code from the .map files on my site?"
+  ],
+  "Review Generated Files for Metadata Leakage": [
+   "Do the PDFs my site makes give away what software I use?"
+  ]
+ },
+ "owasp-wstg:document/06-Configuration_and_Deployment_Management/03-Review_Old_Backup_and_Unreferenced_Files_for_Sensitive_Information.md": {
+  "Summary": [
+   "I left a config.old file on my server, is that a big deal?"
+  ],
+  "Remediation": [
+   "How do I avoid leaving forgotten copies and backups where anyone can download them?"
+  ]
+ },
+ "owasp-wstg:document/06-Configuration_and_Deployment_Management/04-Enumerate_Infrastructure_and_Application_Admin_Interfaces.md": {
+  "Kubernetes and Container Orchestration Dashboards": [
+   "Is it dangerous if my cluster dashboard can be reached from the internet?"
+  ],
+  "Black-Box Testing": [
+   "How would someone find the hidden admin page on my site?"
+  ]
+ },
+ "owasp-wstg:document/06-Configuration_and_Deployment_Management/08-Subdomain_Takeover.md": {
+  "Summary": [
+   "How can a stranger end up controlling one of my web addresses?"
+  ],
+  "Expired Domain": [
+   "What happens if my site points at another domain and I forget to renew it?"
+  ],
+  "Broken Link Hijacking": [
+   "Could someone buy a dead domain that my page still links to?"
+  ]
+ },
+ "owasp-wstg:document/06-Configuration_and_Deployment_Management/09-Cloud_Storage.md": {
+  "Summary": [
+   "How do storage buckets end up open to the whole internet?"
+  ],
+  "Amazon S3": [
+   "How do I check whether strangers can list or read my S3 bucket?"
+  ],
+  "Signed/Presigned URL Weaknesses": [
+   "I share private files with temporary links, what can go wrong with those?"
+  ]
+ },
+ "owasp-wstg:document/06-Configuration_and_Deployment_Management/13-Feature_Flag_Security_Bypass.md": {
+  "Summary": [
+   "Can users turn on hidden features that I only switched off with a flag?"
+  ],
+  "Test for Client-Side Flag Manipulation": [
+   "What if someone edits the on and off settings my app keeps in the browser?"
+  ],
+  "Remediation": [
+   "How do I use feature switches without opening a security hole?"
+  ]
+ },
+ "owasp-wstg:document/06-Configuration_and_Deployment_Management/14-Web_Cache_Poisoning.md": {
+  "Summary": [
+   "Can an attacker get a CDN to serve a bad page to everyone?"
+  ],
+  "4. Authenticated and Personalized Content": [
+   "Could my cache hand one user's private page to another user?"
+  ]
+ },
+ "owasp-wstg:document/07-Identity_Management/02-User_Registration_Process.md": {
+  "How to Test": [
+   "What should I check about how strangers sign up for my app?"
+  ]
+ },
+ "owasp-wstg:document/07-Identity_Management/04-Account_Enumeration_and_Guessable_User_Account.md": {
+  "Summary": [
+   "Can someone work out which usernames exist on my site?"
+  ],
+  "Analyzing Response Times": [
+   "Could my login page being slower for real users give them away?"
+  ],
+  "Analyzing a Message Received from a Recovery Facility": [
+   "Should my forgot password page say that an email is not registered?"
+  ],
+  "Staff Impersonation": [
+   "Should I stop people from signing up with the username admin?"
+  ]
+ },
+ "owasp-wstg:document/08-Authentication/01-Default_Credentials.md": {
+  "Summary": [
+   "Why is leaving the password that came with a device or app so risky?"
+  ],
+  "Organization Default Passwords": [
+   "We give every new person the same starter password, is that a problem?"
+  ]
+ },
+ "owasp-wstg:document/08-Authentication/02-Weak_Lock_Out_Mechanism.md": {
+  "Summary": [
+   "What stops someone from guessing passwords all day on my login page?"
+  ],
+  "Credential Stuffing and Distributed Brute Force": [
+   "How do hackers use passwords leaked from other sites against mine?"
+  ],
+  "Unlock Mechanism": [
+   "After too many wrong passwords, what is a safe way to let someone back in?"
+  ]
+ },
+ "owasp-wstg:document/08-Authentication/04-Vulnerable_Remember_Password.md": {
+  "Remediation": [
+   "How should a remember me checkbox work without storing the password?"
+  ]
+ },
+ "owasp-wstg:document/08-Authentication/05-Browser_Cache_Weaknesses.md": {
+  "Browser History": [
+   "After logging out on a shared computer, can someone press Back and see my data?"
+  ]
+ },
+ "owasp-wstg:document/08-Authentication/07-Weak_Security_Question_Answer.md": {
+  "Current Guidance": [
+   "Are questions like your first pet's name still okay for account recovery?"
+  ],
+  "Pre-generated Questions": [
+   "Why are mother's maiden name questions so easy to beat?"
+  ]
+ },
+ "owasp-wstg:document/08-Authentication/08-Weak_Password_Change_or_Reset_Functionalities.md": {
+  "Email - Link Sent": [
+   "What makes a reset link in an email safe or unsafe?"
+  ],
+  "Email - New Password Sent": [
+   "Is it bad to email people a brand new password when they forget theirs?"
+  ],
+  "Remediation": [
+   "What rules should my password reset follow so it is not the weak spot?"
+  ]
+ },
+ "owasp-wstg:document/08-Authentication/10-Multi-Factor_Authentication.md": {
+  "Types of MFA": [
+   "What counts as a second factor, and does a password plus a PIN count?"
+  ],
+  "Check for MFA Bypasses": [
+   "How do people get around the second login step?"
+  ],
+  "Recovery Codes": [
+   "How should backup login codes work so they are not a weakness?"
+  ],
+  "Mobile Apps and Push Notifications": [
+   "Can spamming someone with approve prompts get an attacker in?"
+  ]
+ },
+ "owasp-wstg:document/08-Authentication/12-Passkeys_and_WebAuthn.md": {
+  "Test Fallback and Recovery Paths": [
+   "I added passkeys but kept passwords, does that cancel out the benefit?"
+  ],
+  "Remediation": [
+   "What does my server have to check when someone logs in with a passkey?"
+  ]
+ },
+ "owasp-wstg:document/09-Authorization/01-Directory_Traversal_File_Include.md": {
+  "Summary": [
+   "How can someone read files on my server by putting ../ in the address?"
+  ]
+ },
+ "owasp-wstg:document/09-Authorization/03-Privilege_Escalation.md": {
+  "Summary": [
+   "How do I check that a normal user cannot turn themselves into an admin?"
+  ],
+  "Manipulation of User Profile": [
+   "What if someone changes a hidden form field that says what kind of user they are?"
+  ]
+ },
+ "owasp-wstg:document/09-Authorization/04-Insecure_Direct_Object_References.md": {
+  "The Value of a Parameter Is Used Directly to Retrieve a Database Record": [
+   "My page loads an invoice by the number in the link, how do I test that?"
+  ]
+ },
+ "owasp-wstg:document/10-Session_Management/02-Cookies_Attributes.md": {
+  "HttpOnly Attribute": [
+   "Which cookie setting stops page scripts from grabbing it?"
+  ],
+  "Lax Value": [
+   "What is the difference between the middle and strictest cross site cookie settings?"
+  ],
+  "Third-Party Cookie Restrictions": [
+   "Do Chrome, Firefox and Safari treat cookies from other sites differently?"
+  ],
+  "Host Prefix": [
+   "Why do some cookie names start with __Host-?"
+  ]
+ },
+ "owasp-wstg:document/10-Session_Management/03-Session_Fixation.md": {
+  "Remediation": [
+   "Should a user get a new session ID the moment they log in?"
+  ]
+ },
+ "owasp-wstg:document/10-Session_Management/06-Logout_Functionality.md": {
+  "Server-Side Session Termination": [
+   "How do I test that logging out really kills the session on the server?"
+  ],
+  "Session Termination in Single Sign-On Environments (Single Sign-Off)": [
+   "If I log out of one app, am I logged out of the others too?"
+  ]
+ },
+ "owasp-wstg:document/10-Session_Management/07-Session_Timeout.md": {
+  "Idle Timeout": [
+   "How do I test whether my app logs people out when they walk away?"
+  ],
+  "Client-Side and Server-Side Enforcement": [
+   "Is it enough if only the browser enforces the automatic logout?"
+  ]
+ },
+ "owasp-wstg:document/10-Session_Management/10-JSON_Web_Tokens.md": {
+  "Overview": [
+   "What are the three parts of that long token with dots in it?"
+  ],
+  "Payload": [
+   "Can anyone read what is inside my login token?"
+  ],
+  "The None Algorithm": [
+   "Can someone fake a login token by saying it has no signature?"
+  ],
+  "Weak HMAC Keys": [
+   "What happens if the secret I sign my tokens with is easy to guess?"
+  ],
+  "Remediation": [
+   "What should I check to make sure I am using JWTs safely?"
+  ]
+ },
+ "owasp-wstg:document/10-Session_Management/11-Concurrent_Sessions.md": {
+  "Remediation": [
+   "Should I limit how many devices one account can be logged in on?"
+  ]
+ },
+ "owasp-wstg:document/11-Injection/01-SQL_Injection.md": {
+  "Classic SQL Injection": [
+   "How does typing a quote mark into a login box let someone in without a password?"
+  ],
+  "Time Delay Exploitation Technique": [
+   "How can someone pull data out when the page never shows any database output?"
+  ],
+  "Second-Order SQL Injection": [
+   "I save user input safely, can it still attack my database later?"
+  ],
+  "AI-Generated SQL Queries (Text-to-SQL)": [
+   "My app lets an AI write database queries from plain English, what could go wrong?"
+  ]
+ },
+ "owasp-wstg:document/11-Injection/06-Command_Injection.md": {
+  "Summary": [
+   "My site runs a system command with user input in it, how could that be abused?"
+  ],
+  "AI-Generated Commands and Tool Arguments": [
+   "What if the AI helper in my dashboard builds shell commands from what users type?"
+  ],
+  "Blind Command Injection": [
+   "How do I tell if my injected command ran when the page shows nothing?"
+  ]
+ },
+ "owasp-wstg:document/11-Injection/12-CSV_Injection.md": {
+  "Summary": [
+   "Can exporting user data to a spreadsheet be dangerous for whoever opens it?"
+  ],
+  "Formula-Triggering Prefixes": [
+   "Which starting characters make Excel treat a cell as a formula?"
+  ]
+ },
+ "owasp-wstg:document/11-Injection/16-Mass_Assignment.md": {
+  "Summary": [
+   "Could a user add an extra field to a form and make themselves admin?"
+  ],
+  "Remediation": [
+   "How do I control which fields my framework fills in from a request?"
+  ]
+ },
+ "owasp-wstg:document/11-Injection/17-Unicode_Normalization_and_Case_Mapping.md": {
+  "Summary": [
+   "Can weird lookalike letters sneak past my input filter?"
+  ],
+  "Remediation": [
+   "Should I clean up odd characters before or after I check the input?"
+  ]
+ },
+ "owasp-wstg:document/11-Injection/20-HTTP_Request_Smuggling.md": {
+  "Summary": [
+   "What goes wrong when my proxy and my server disagree on where a request ends?"
+  ]
+ },
+ "owasp-wstg:document/11-Injection/21-Host_Header_Injection.md": {
+  "Password Reset Poisoning": [
+   "How could a faked Host header send someone's reset link to an attacker?"
+  ]
+ },
+ "owasp-wstg:document/11-Injection/24-Server-side_URL_Redirect.md": {
+  "Remediation": [
+   "My login page sends people to whatever address is in the link, how do I make that safe?"
+  ]
+ },
+ "owasp-wstg:document/11-Injection/25-Regular_Expression_Denial_of_Service.md": {
+  "Summary": [
+   "Can one weird input make my text pattern check freeze the server?"
+  ],
+  "Remediation": [
+   "How do I keep a slow regex from being used to take my site down?"
+  ]
+ },
+ "owasp-wstg:document/12-Error_Handling/01-Improper_Error_Handling.md": {
+  "Summary": [
+   "Why is it bad to show users the full crash message?"
+  ],
+  "Debug Modes and Framework Error Pages": [
+   "I left debug mode on in production, what can people see?"
+  ]
+ },
+ "owasp-wstg:document/14-Business_Logic/05-Number_of_Times_a_Function_Can_Be_Used_Limits.md": {
+  "Summary": [
+   "How do I stop someone from using the same coupon over and over?"
+  ]
+ },
+ "owasp-wstg:document/14-Business_Logic/06-Circumvention_of_Work_Flows.md": {
+  "Summary": [
+   "What if a user skips a step in my checkout by going straight to the last page?"
+  ],
+  "Method 4: Bypassing Workflows Through AI Assistants and Tool Calls": [
+   "Could a support chatbot be talked into giving a refund that skips the normal checks?"
+  ]
+ },
+ "owasp-wstg:document/14-Business_Logic/08-Upload_of_Unexpected_File_Types.md": {
+  "Example": [
+   "People upload pictures to my site, what if one is really a web page with a script?"
+  ],
+  "Remediation": [
+   "How do I make sure only the file types I want get uploaded?"
+  ]
+ },
+ "owasp-wstg:document/14-Business_Logic/09-Upload_of_Malicious_Files.md": {
+  "Web Shells": [
+   "Can uploading one file let a hacker run commands on my server?"
+  ],
+  "ZIP Bombs": [
+   "What is a tiny zip that unpacks into something enormous?"
+  ],
+  "Archive Directory Traversal": [
+   "My app unzips user files, could one write outside the folder?"
+  ],
+  "Files Processed by AI Pipelines": [
+   "A file passed my virus scan, could it still trick the AI that reads it?"
+  ]
+ },
+ "owasp-wstg:document/14-Business_Logic/10-Payment_Functionality.md": {
+  "On the Application": [
+   "Could a shopper change the price in the request before paying?"
+  ],
+  "Discount Codes": [
+   "What should I test about promo codes in my store?"
+  ],
+  "Race Conditions": [
+   "What happens if someone hits pay twice at the exact same moment?"
+  ],
+  "Test Payment Cards": [
+   "Could people buy things on my live shop with fake test card numbers?"
+  ],
+  "Refunds and Partial Captures": [
+   "How could someone get back more money than they paid?"
+  ]
+ },
+ "owasp-wstg:document/14-Business_Logic/11-Denial_of_Inventory.md": {
+  "Summary": [
+   "Bots keep holding all the tickets without buying, what is that attack?"
+  ],
+  "Remediation": [
+   "How do I stop people from reserving everything and never paying?"
+  ]
+ },
+ "owasp-wstg:document/15-Client-side/01-Cross_Site_Scripting.md": {
+  "Remediation": [
+   "What is the general fix for scripts sneaking in through user text?"
+  ]
+ },
+ "owasp-wstg:document/15-Client-side/01.1-Reflected_Cross_Site_Scripting.md": {
+  "Summary": [
+   "How can just clicking a link run an attacker's script on a site I trust?"
+  ]
+ },
+ "owasp-wstg:document/15-Client-side/01.2-Stored_Cross_Site_Scripting.md": {
+  "Summary": [
+   "Why is a script saved in a comment worse than one hidden in a link?"
+  ],
+  "Blind Cross-site Scripting": [
+   "Could something typed in a contact form run later on the admin's screen?"
+  ]
+ },
+ "owasp-wstg:document/15-Client-side/01.3-DOM-based_Cross_Site_Scripting.md": {
+  "Client-Side Rendering of AI-Generated Responses": [
+   "My chat widget shows AI replies as HTML, is that a hole?"
+  ]
+ },
+ "owasp-wstg:document/15-Client-side/07-Cross_Origin_Resource_Sharing.md": {
+  "CORS Misconfiguration": [
+   "I set my API to allow every site, when is that a mistake?"
+  ]
+ },
+ "owasp-wstg:document/15-Client-side/08-Clickjacking.md": {
+  "Clickjacking Without Frames": [
+   "I blocked framing, can people still be tricked into clicking the wrong thing?"
+  ]
+ },
+ "owasp-wstg:document/15-Client-side/09-WebSockets.md": {
+  "Origin": [
+   "Can another website open a live connection to my app as my logged in user?"
+  ],
+  "Per-Message Authorization": [
+   "In my chat app, could one user read messages from a room they are not in?"
+  ]
+ },
+ "owasp-wstg:document/15-Client-side/10-Web_Messaging.md": {
+  "Examine Origin Security": [
+   "My page gets messages from an iframe, how do I check who sent them?"
+  ]
+ },
+ "owasp-wstg:document/15-Client-side/11-Browser_Storage.md": {
+  "LocalStorage": [
+   "Does data I save in the browser stay there after closing it, and can I look at it?"
+  ],
+  "Security Implications": [
+   "Is it okay to keep login tokens in local storage?"
+  ]
+ },
+ "owasp-wstg:document/15-Client-side/13-Reverse_Tabnabbing.md": {
+  "Summary": [
+   "Can a page I opened in a new tab change the tab I came from?"
+  ],
+  "Remediation": [
+   "What should I add to links that open in a new tab to keep users safe?"
+  ]
+ },
+ "owasp-wstg:document/15-Client-side/15-DOM_Clobbering.md": {
+  "Summary": [
+   "How can harmless looking HTML with an id break my JavaScript?"
+  ]
+ },
+ "owasp-wstg:document/15-Client-side/18-Service_Workers.md": {
+  "Summary": [
+   "What is that background script that sits between my site and the network?"
+  ],
+  "Test Persistence": [
+   "Does the background script stick around after the user logs out?"
+  ]
+ },
+ "owasp-wstg:document/15-Client-side/19-DNS_Rebinding.md": {
+  "Summary": [
+   "Can a random website talk to something running on my own computer?"
+  ],
+  "Remediation": [
+   "I run a local dev server, how do I keep web pages from poking at it?"
+  ]
+ },
+ "owasp-wstg:document/16-API_Testing/01-Reconnaissance.md": {
+  "Look Back, Way Back": [
+   "Do I need to worry about old versions of my API that are still running?"
+  ],
+  "The Client-Side Application": [
+   "How do people find API addresses that are not documented anywhere?"
+  ]
+ },
+ "owasp-wstg:document/16-API_Testing/03-Excessive_Data_Exposure.md": {
+  "Summary": [
+   "My API sends the whole user record but the page only shows the name, is that bad?"
+  ],
+  "Compare API Responses Against Displayed Data": [
+   "How do I check if my API is sending more than the screen shows?"
+  ],
+  "Remediation": [
+   "How do I make sure my API only returns the fields it should?"
+  ]
+ },
+ "owasp-wstg:document/16-API_Testing/06-Rate_Limiting_and_Resource_Consumption.md": {
+  "Summary": [
+   "What can happen if my API has no cap on how many requests people send?"
+  ],
+  "Bypass Rate Limits via Header Spoofing": [
+   "Can someone dodge my request limit by faking their IP address?"
+  ],
+  "Test Per-Account Usage Limits on AI Endpoints": [
+   "How do I stop one user from burning through my AI budget?"
+  ]
+ },
+ "owasp-wstg:document/16-API_Testing/08-GraphQL.md": {
+  "Introspection Queries": [
+   "Can anyone ask my GraphQL server to list everything it can do?"
+  ],
+  "Denial of Service (DoS) Queries": [
+   "Could a deeply nested query bring my API to its knees?"
+  ],
+  "Remediation": [
+   "What should I switch off on a GraphQL server before going live?"
+  ]
+ },
+ "owasp-wstg:document/16-API_Testing/09-Inbound_Webhooks.md": {
+  "Sender Authentication": [
+   "How do I know a payment notice really came from the payment company?"
+  ],
+  "Replay and Idempotency": [
+   "What if the same webhook event gets sent to me twice?"
+  ],
+  "Remediation": [
+   "What should my code check on every incoming webhook?"
+  ]
+ },
+ "owasp-wstg:document/18-Reporting/01-Reporting_Structure.md": {
+  "2. Executive Summary": [
+   "How do I explain test results to a boss who is not technical?"
+  ],
+  "3. Findings": [
+   "What should I write down for each security problem I found?"
+  ]
+ },
+ "owasp-wstg:document/17-WebAssembly_Testing/00-WebAssembly_Testing_Overview.md": {
+  "WebAssembly Introduction": [
+   "What are those .wasm files some websites load?"
+  ],
+  "Linear Memory": [
+   "Where does a WebAssembly program keep its data, and can JavaScript see it?"
+  ]
+ }
+}

@@ -1,0 +1,3531 @@
+{
+ "ornl:atlas/cyber/README.md": {
+  "The short answer": [
+   "what kinds of computer security does the Oak Ridge lab actually work on",
+   "which part of the lab's hacking research is busiest right now, cars, power or AI",
+   "did the lab ever release its older tools for security analysts for free"
+  ],
+  "How the cyber side of ORNL is organized (from public pages)": [
+   "who inside Oak Ridge does cyber stuff, which division or group"
+  ],
+  "Vehicles and transport": [
+   "list of the lab's projects about hacking cars and trucks"
+  ],
+  "Power grid and critical infrastructure": [
+   "what has the lab built to keep the electric grid from being tampered with"
+  ],
+  "AI security": [
+   "which tools did they make for finding weak spots in AI models"
+  ],
+  "Analyst tools, detection and forensics": [
+   "tools the lab made for people who watch networks for break ins"
+  ],
+  "Scope limits kept in this atlas": [
+   "do these notes ever poke at real lab servers or only read public stuff"
+  ]
+ },
+ "ornl:atlas/cyber/briefs/ai-ml-cyber-range.md": {
+  "Walkthrough (plain language)": [
+   "how can a buyer tell if a security product that brags about AI really catches threats",
+   "is there a fair way to compare antivirus products against the same malware",
+   "where did the Navy test AI security tools before picking a winner",
+   "what gets thrown at security products when they are tested head to head"
+  ],
+  "How it works": [
+   "how do you make sure every product gets exactly the same test"
+  ],
+  "What stands out (interpretation)": [
+   "why does running the same scripted attack every time matter when testing defenses"
+  ]
+ },
+ "ornl:atlas/cyber/briefs/ai-phyx.md": {
+  "Walkthrough (plain language)": [
+   "solar panels and car chargers are all online now, who is protecting them from hackers",
+   "could one shared pool of data help spot attacks on home energy gear",
+   "is the lab using machine learning to guard the power grid"
+  ],
+  "What stands out (interpretation)": [
+   "which government office pays for AI that protects the grid"
+  ]
+ },
+ "ornl:atlas/cyber/briefs/amigo.md": {
+  "Walkthrough (plain language)": [
+   "can you change a virus file so antivirus misses it but it still runs",
+   "how do antivirus makers get practice samples of viruses that dodge detection",
+   "tool that makes disguised malware so defenders can train on it"
+  ],
+  "AMIGO (Adversarial Malware Input Generator)": [
+   "is the lab's malware generator open source or was it sold to a company"
+  ],
+  "What stands out (interpretation)": [
+   "did an intern ever write something at a national lab that became a real product"
+  ]
+ },
+ "ornl:atlas/cyber/briefs/avud.md": {
+  "Walkthrough (plain language)": [
+   "how do you check a smart meter for hidden backdoors without running it",
+   "can you find security holes in a program when you only have the compiled file",
+   "why is testing a device not enough to prove nobody planted something bad"
+  ],
+  "AVUD (Automated Vulnerability Detection for compiled smart grid software)": [
+   "what happened to the smart meter checking software, did it get a new name"
+  ]
+ },
+ "ornl:atlas/cyber/briefs/beholder.md": {
+  "Walkthrough (plain language)": [
+   "malware is hiding itself from the system, can you catch it by how slow things get",
+   "how do you find a virus that lies to the operating system about being there",
+   "is there a way to spot hidden infections by timing normal system functions"
+  ],
+  "How it works": [
+   "does the hidden malware timing tool work on both Windows and Linux",
+   "does a timing based malware detector have to learn what normal looks like first"
+  ]
+ },
+ "ornl:atlas/cyber/briefs/can-intermittent-fault.md": {
+  "Walkthrough (plain language)": [
+   "a car sensor glitches only sometimes, how do you catch a fault that comes and goes",
+   "which kinds of models were compared for finding on and off faults in car data"
+  ],
+  "What stands out (interpretation)": [
+   "good example of a student machine learning project with fair testing"
+  ],
+  "CAN intermittent fault detection benchmark": [
+   "is the car glitch detection code and data free to use"
+  ]
+ },
+ "ornl:atlas/cyber/briefs/canrate.md": {
+  "Walkthrough (plain language)": [
+   "how fast can a car's internal network go before messages get lost",
+   "tool to measure the speed limit of the wiring that connects car computers",
+   "what do I need to run a car network speed test on Linux"
+  ],
+  "How it works": [
+   "how does the tool home in on the quickest message rate that still works",
+   "how do I know if messages on a car network got skipped or changed"
+  ],
+  "What stands out (interpretation)": [
+   "can I try a real national lab car tool with two Raspberry Pis"
+  ]
+ },
+ "ornl:atlas/cyber/briefs/cyber-grid-guard.md": {
+  "Walkthrough (plain language)": [
+   "someone could change a breaker setting at a power station, how would anyone notice",
+   "is anyone using blockchain for something useful like protecting the power grid",
+   "what if the readings from grid equipment are fake"
+  ],
+  "How it works": [
+   "how many records per second could the grid tamper checker handle",
+   "did they test the grid tamper detector with real attacks or only in a lab",
+   "which blockchain software was used for the substation project"
+  ],
+  "What stands out (interpretation)": [
+   "can I build a simple tamper proof log without a blockchain"
+  ]
+ },
+ "ornl:atlas/cyber/briefs/cytrics-ornl.md": {
+  "Walkthrough (plain language)": [
+   "who checks if the parts inside power grid equipment are safe",
+   "how do you find out what is really inside a device made from parts all over the world",
+   "does the government take apart energy gadgets to look for security holes"
+  ],
+  "How it works": [
+   "are phone apps for home batteries secure",
+   "how do they decide which energy devices to take apart first",
+   "do a lot of home battery apps share the same code inside"
+  ],
+  "What stands out (interpretation)": [
+   "where could someone who likes taking apart hardware work at the lab"
+  ]
+ },
+ "ornl:atlas/cyber/briefs/data-diode.md": {
+  "Walkthrough (plain language)": [
+   "an intruder got into our server, how can we stop them from copying files out",
+   "let people work with secret data on screen but not download it"
+  ],
+  "How it works": [
+   "how can remote desktop still work if files are blocked from leaving",
+   "data can come in but never go out, how does a setup like that work"
+  ],
+  "What stands out (interpretation)": [
+   "did spy agencies pay for any of the lab's older security software"
+  ]
+ },
+ "ornl:atlas/cyber/briefs/data-driven-user-emulator.md": {
+  "Walkthrough (plain language)": [
+   "how do I make fake computer users that click around like real people",
+   "my network test traffic looks robotic, does that ruin the results",
+   "testing an intrusion alarm needs normal activity, where does that come from"
+  ],
+  "How it works": [
+   "how can software learn what apps people open and in what order"
+  ],
+  "What stands out (interpretation)": [
+   "why does boring everyday traffic matter so much in security experiments"
+  ],
+  "Data Driven User Emulator": [
+   "does the lab have a patent on software that imitates office workers"
+  ]
+ },
+ "ornl:atlas/cyber/briefs/eldsentry.md": {
+  "Walkthrough (plain language)": [
+   "truckers must have a box that logs driving hours, can hackers get in through it",
+   "small gadget that blocks wireless attacks on a truck through its plug",
+   "could someone remotely mess with a semi truck through its logging device"
+  ],
+  "How it works": [
+   "what parts do I need to build a filter for a truck's diagnostic port",
+   "which messages does the truck protection box let through"
+  ],
+  "What stands out (interpretation)": [
+   "which vehicle security project from the lab is easiest to build myself"
+  ]
+ },
+ "ornl:atlas/cyber/briefs/lantern.md": {
+  "Walkthrough (plain language)": [
+   "a tool with buttons that lets non experts try to trick an AI",
+   "how do I craft one specific attack on an image model instead of testing thousands"
+  ],
+  "How it works": [
+   "what open source libraries are behind the lab's AI attack workbench",
+   "how can a web form fill itself in from a function's settings"
+  ],
+  "What stands out (interpretation)": [
+   "how is hand made AI hacking different from letting a supercomputer do it"
+  ]
+ },
+ "ornl:atlas/cyber/briefs/nessus-visualization.md": {
+  "Walkthrough (plain language)": [
+   "security scan gave me hundreds of pages of results, how do I see what matters",
+   "turn a long vulnerability report into charts I can click"
+  ],
+  "How it works": [
+   "does the scan chart tool run in the browser and what file does it need"
+  ],
+  "What stands out (interpretation)": [
+   "small easy to read JavaScript project about security"
+  ]
+ },
+ "ornl:atlas/cyber/briefs/orca.md": {
+  "Walkthrough (plain language)": [
+   "how can you catch a brand new attack nobody has written a rule for yet",
+   "why do normal intrusion alarms miss attacks that are slightly changed"
+  ],
+  "How it works": [
+   "how do you turn raw recorded network traffic into something a model can learn from",
+   "which tools need to be installed before mixing attack traffic into normal traffic"
+  ],
+  "What stands out (interpretation)": [
+   "does the lab release the detector itself or just the data prep script"
+  ]
+ },
+ "ornl:atlas/cyber/briefs/oscar.md": {
+  "Walkthrough (plain language)": [
+   "who gets the alarm when a truck with radioactive stuff drives through a checkpoint",
+   "software for watching radiation detectors at border lanes"
+  ],
+  "How it works": [
+   "how do I keep my database hidden and only open the secure web port",
+   "how is the checkpoint alarm software tested when things break on purpose"
+  ],
+  "What stands out (interpretation)": [
+   "real project to read if I want to learn locking down Docker setups"
+  ],
+  "OSCAR (Open Source Central Alarm and Response) and its zero-trust hub": [
+   "is the radiation alarm station software still being updated"
+  ]
+ },
+ "ornl:atlas/cyber/briefs/petina.md": {
+  "Walkthrough (plain language)": [
+   "how can I share survey results without anyone figuring out who said what",
+   "can a trained model leak information about the people in its data",
+   "python library that adds noise to protect people's privacy"
+  ],
+  "How it works": [
+   "how do I start using the lab's privacy noise package"
+  ],
+  "What stands out (interpretation)": [
+   "do security teams at the lab also care about privacy"
+  ]
+ },
+ "ornl:atlas/cyber/briefs/photon.md": {
+  "Walkthrough (plain language)": [
+   "can a supercomputer hunt for ways to break a chatbot by itself",
+   "trying jailbreaks by hand is slow, is there an automatic way"
+  ],
+  "How it works": [
+   "how do lots of attack programs share what works without a boss program",
+   "when does an automatic AI attacker decide to stop"
+  ],
+  "What stands out (interpretation)": [
+   "can I try the supercomputer AI attack idea on my laptop",
+   "how did a tool for tuning neural networks turn into one that attacks them"
+  ]
+ },
+ "ornl:atlas/cyber/briefs/qkd-grid-authentication.md": {
+  "Walkthrough (plain language)": [
+   "how do grid devices know a command really came from the control center",
+   "is quantum security used on any real network or is it just hype",
+   "can light particles be used to make secret keys for power companies"
+  ],
+  "How it works": [
+   "how far apart were the two quantum key boxes in the Chattanooga test",
+   "how long did the quantum signal stay up without a problem on real fiber"
+  ],
+  "What stands out (interpretation)": [
+   "easy to read paper that shows quantum security without the hype"
+  ]
+ },
+ "ornl:atlas/cyber/briefs/road-can-dataset.md": {
+  "Walkthrough (plain language)": [
+   "where can I get real recordings of a car being attacked",
+   "was the car attack data recorded on a real road or on rollers",
+   "why was a public car hacking dataset needed at all"
+  ],
+  "ROAD (Real ORNL Automotive Dynamometer) CAN intrusion dataset": [
+   "can I use the car attack recordings in my own project legally",
+   "how many people have downloaded the car hacking dataset"
+  ],
+  "How it works": [
+   "what file formats are the car network recordings in"
+  ]
+ },
+ "ornl:atlas/cyber/briefs/shield-can.md": {
+  "Walkthrough (plain language)": [
+   "trucks carrying radioactive material stop at rest areas, how do you know nobody tampered",
+   "alarm inside a truck that notices strange messages on its network"
+  ],
+  "How it works": [
+   "does the truck tamper monitor connect to other tracking systems"
+  ],
+  "What stands out (interpretation)": [
+   "simple way to think about the three ways to spot a bad message"
+  ]
+ },
+ "ornl:atlas/cyber/briefs/stucco.md": {
+  "Walkthrough (plain language)": [
+   "an alert popped up, how do I find everything related to it in one place",
+   "analysts waste hours searching blogs and logs, can software connect the dots"
+  ],
+  "How it works": [
+   "which databases did the security knowledge project try before settling on one",
+   "how do you pull product names and attackers out of plain news text"
+  ],
+  "What stands out (interpretation)": [
+   "where can I find labeled text for teaching a program to spot software names"
+  ]
+ },
+ "ornl:atlas/cyber/briefs/systemd-snapshot.md": {
+  "Walkthrough (plain language)": [
+   "linux machine won't boot, how do I see what was supposed to start",
+   "find out what programs a hacked server launches at startup from its disk"
+  ],
+  "How it works": [
+   "how do I compare what starts on a linux box before and after a change",
+   "what commands do I run to graph everything linux starts at boot"
+  ],
+  "What stands out (interpretation)": [
+   "best small lab project for a linux fan who wants to do security"
+  ],
+  "Systemd Snapshot": [
+   "the repo has no license file, can I still use the linux snapshot tool"
+  ]
+ },
+ "ornl:atlas/cyber/briefs/vaaf.md": {
+  "Walkthrough (plain language)": [
+   "I want to test attacks on a car but don't know how to write them",
+   "what does a car do when someone sends bad messages on its network",
+   "web app for trying out car hacks safely"
+  ],
+  "How it works": [
+   "does the car attack web app work for big trucks too"
+  ],
+  "VAAF (Vehicle Attack Analysis Framework)": [
+   "can I download the vehicle attack framework or do you have to buy it"
+  ]
+ },
+ "ornl:atlas/cyber/deep-dives/ai-security.md": {
+  "The short version": [
+   "does the lab break AI on purpose and also use AI for defense"
+  ],
+  "The center: CAISER": [
+   "when did Oak Ridge open its center for AI security and who are its partners",
+   "what topics did the AI security center start with"
+  ],
+  "How the pieces fit": [
+   "how do the lab's AI attack and AI defense projects connect to each other"
+  ],
+  "What the outside tells us": [
+   "is the lab's AI cyber defense simulator still being worked on"
+  ],
+  "Claim boundary": [
+   "who checked the claim about tens of thousands of attack prompts an hour"
+  ]
+ },
+ "ornl:atlas/cyber/deep-dives/analyst-tools-lineage.md": {
+  "The short version": [
+   "what did the lab build for security operations teams in the 2010s"
+  ],
+  "The tools as one workflow": [
+   "how would scan charts, anomaly alarms and before and after snapshots work together"
+  ],
+  "What the outside tells us": [
+   "why did the lab stop making tools for security analysts",
+   "who paid for the lab's older security analyst tools"
+  ],
+  "Claim boundary": [
+   "were all those older analyst tools ever actually used together"
+  ]
+ },
+ "ornl:atlas/cyber/deep-dives/grid-and-quantum-security.md": {
+  "The short version": [
+   "how can you trust the numbers coming from power equipment, four different ways"
+  ],
+  "Who pays for what (public records only)": [
+   "who funds each of the lab's grid security projects"
+  ],
+  "How the pieces fit": [
+   "picture of how device teardown, tamper checks and quantum keys fit together for the grid"
+  ],
+  "What the outside tells us": [
+   "which city power company keeps showing up in the lab's grid experiments",
+   "do grid security inventions end up as products from companies"
+  ],
+  "Claim boundary": [
+   "was the grid tamper detector ever used by a real power company"
+  ]
+ },
+ "ornl:atlas/cyber/deep-dives/vehicle-cyber.md": {
+  "The short version": [
+   "does the lab do everything with car networks, from measuring to attacking to blocking"
+  ],
+  "Why ORNL cares about trucks": [
+   "why would a nuclear lab care about hacking trucks"
+  ],
+  "Key terms": [
+   "how do the computers in a car talk to each other",
+   "does a car check who sent a message before obeying it",
+   "why do car companies keep the meaning of their network data secret"
+  ],
+  "How the pieces fit": [
+   "how do all the lab's car security tools connect, from raw logs to alerts"
+  ],
+  "What the outside tells us": [
+   "is the lab focusing more on big trucks lately"
+  ],
+  "Claim boundary": [
+   "did they say which cars or fleets have security holes"
+  ],
+  "Build it at home (safe, legal, your own gear)": [
+   "can I practice car hacking at home without breaking the law"
+  ]
+ },
+ "ornl:atlas/cyber/learn-and-build.md": {
+  "The short answer": [
+   "how can a student practice national lab style security work at home",
+   "do I need the lab's private code to learn what they do"
+  ],
+  "What ORNL's own job posts ask for (public posts, November 2026)": [
+   "what skills do lab security job ads mention",
+   "do you need a clearance to get an AI security job at the lab"
+  ],
+  "1. Linux persistence hunt with Systemd Snapshot (a weekend)": [
+   "weekend project to learn how sneaky programs survive a linux reboot"
+  ],
+  "2. CAN bus intrusion detector on real data (one to two weeks)": [
+   "how do I write my own detector for fake car messages using timing",
+   "project idea using real car attack recordings in python"
+  ],
+  "3. Authenticated MQTT messages with replay protection (a weekend)": [
+   "how do I stop someone from resending an old message to my smart device",
+   "make two Raspberry Pis reject messages that were edited or replayed"
+  ],
+  "4. Tamper-evident settings log (one week)": [
+   "build a log where changing any old entry gets noticed",
+   "do I need a blockchain to prove nobody edited my settings"
+  ],
+  "5. Run and extend Cyberwheel (ongoing)": [
+   "how could I extend an AI cyber defense simulator for a school project"
+  ],
+  "6. Labeled traffic for your own home lab (one week)": [
+   "how do I make labeled good and bad traffic from my own home network",
+   "test if my intrusion alarm notices a port scan I ran"
+  ],
+  "7. Mini \"Photon\" against your own toy model (one to two weeks)": [
+   "smallest change to an input that makes my classifier give the wrong answer",
+   "how do I make my own small model harder to trick"
+  ],
+  "8. Pull CVEs and product names out of advisories (one week)": [
+   "write a program that finds bug ID numbers and product names in security notices"
+  ],
+  "A note on where this happens": [
+   "where in Tennessee could I hear lab researchers talk about cyber work"
+  ]
+ },
+ "ornl:atlas/cyber/signals.md": {
+  "What the outside tells us that the inside doesn't": [
+   "how much of the lab's security code is actually public",
+   "do the big security systems get sold while the small helpers get given away"
+  ],
+  "Code activity (GitHub API, 2026-11-21)": [
+   "which of the lab's security repos has had the most code changes"
+  ],
+  "Usage counters": [
+   "how popular are the lab's security downloads"
+  ],
+  "Funding sponsors on records (OSTI / DOE CODE / stories)": [
+   "who pays for which cyber project, energy office, homeland security or the military"
+  ],
+  "Job posts (official board only, jobs.ornl.gov, searched 2026-11-21)": [
+   "what kinds of cyber jobs was the lab hiring for in late 2026"
+  ],
+  "Wayback Machine (capture lists only)": [
+   "did the lab redo its website recently and break old links"
+  ],
+  "Namesakes checked": [
+   "is the lab's Photon the same as other software called Photon"
+  ]
+ },
+ "ornl:atlas/guide/README.md": {
+  "Research rule": [
+   "can I say something is in use just because it shows up in a job title",
+   "what counts as good enough proof before calling a lab project deployed"
+  ]
+ },
+ "ornl:atlas/guide/agent-entrypoint.md": {
+  "Retrieve a bounded context packet": [
+   "command to pull a small bundle of facts about one topic for an AI agent"
+  ],
+  "Read in this order": [
+   "what should an AI helper read first before answering questions about the lab"
+  ],
+  "Continue discovery without losing evidence": [
+   "how do you keep researching with AI without losing track of the sources"
+  ]
+ },
+ "ornl:atlas/guide/ornl-public-research-guide.md": {
+  "What this is": [
+   "what layers of evidence is the big lab guide built from"
+  ],
+  "Executive finding": [
+   "in one idea, what is Oak Ridge really building with AI and science"
+  ],
+  "1.1 INTERSECT is the connective architecture": [
+   "what is the plan to link lab robots, instruments and computers into one system",
+   "what are smart labs of the future made of"
+  ],
+  "1.2 The architecture is applied to real facility chains": [
+   "how can a printed metal part go through three different lab buildings and learn from each"
+  ],
+  "1.3 Operations is part of the research system": [
+   "do electricians and technicians matter in a lab run by robots"
+  ],
+  "2.1 Autonomous science and smart laboratories": [
+   "which self running lab projects does Oak Ridge talk about publicly"
+  ],
+  "2.2 Agentic HPC and advanced-manufacturing workflows": [
+   "can AI agents pick and run engineering simulations for factories"
+  ],
+  "2.3 Cross-facility AI-agent architecture": [
+   "could a chatbot plan an experiment across several lab buildings"
+  ],
+  "2.4 Autonomous neutron experiment steering": [
+   "can AI look at images during an experiment and decide what to measure next"
+  ],
+  "2.5 chatHPC and AI for scientific software": [
+   "did the lab build its own chatbot on its supercomputers and how fast was it"
+  ],
+  "2.6 Science-aware network operations": [
+   "can AI predict when a science network will get overloaded"
+  ],
+  "3.1 Public facility map": [
+   "what are the main big machines and buildings at Oak Ridge"
+  ],
+  "3.2 Data types that repeatedly appear": [
+   "what kinds of data do lab instruments and workflows produce"
+  ],
+  "4.1 The public software surface": [
+   "which free programs does the lab list in its software catalog"
+  ],
+  "4.2 Software-release boundaries": [
+   "what is not allowed in the lab's public code repos",
+   "what has to be in a repo before the lab lets it go public"
+  ],
+  "5.1 Workflow and ecosystem services": [
+   "what does a job building AI agents for science involve"
+  ],
+  "5.2 Workflow systems and AI-ready data": [
+   "job that prepares messy experiment data so AI can use it"
+  ],
+  "5.3 Facilities and operations workforce": [
+   "which workers keep a self driving laboratory running day to day"
+  ],
+  "Connection A: autonomous science requires provenance": [
+   "if a machine makes the decisions, how do you check later what it did"
+  ],
+  "Connection B: facilities are becoming composable services": [
+   "are lab buildings turning into services that software can call"
+  ],
+  "Connection C: operations knowledge is a data asset": [
+   "how do you save what experienced workers know before they retire"
+  ],
+  "Connection D: the public software catalog mirrors the architecture": [
+   "do the lab's data, tracking and task tools line up with its big plan"
+  ],
+  "Connection E: digital twins are used as both product and test boundary": [
+   "why test on a virtual copy before touching the real machine"
+  ],
+  "7.1 Quantum networking for utilities": [
+   "did they really send quantum signals through a city's internet cables"
+  ],
+  "7.2 Nuclear batteries and isotope supply": [
+   "what can power a device in deep space for years without charging",
+   "can you learn anything from an old retired space battery"
+  ],
+  "7.3 Biology for materials reuse": [
+   "can enzymes eat nylon so the plastic can be used again"
+  ],
+  "7.4 Grid resilience and wildfire detection": [
+   "can you spot a power line problem before it starts a wildfire"
+  ],
+  "7.5 AI security and cyber resilience": [
+   "which parts of an AI system can be attacked besides the model"
+  ],
+  "Connection F: ORNL tests advanced ideas in real operating environments": [
+   "does the lab test ideas in the real world or only on a bench"
+  ],
+  "Connection G: the same public data loop appears in science and infrastructure": [
+   "what do robot labs, power grids and security alarms have in common"
+  ],
+  "Connection H: technology transfer is part of the research path": [
+   "how does an invention leave a national lab and reach companies"
+  ],
+  "Connection I: aging and failure are research inputs": [
+   "why study things that are old, failing or drifting"
+  ],
+  "10.1 INTERSECT is a real program with several working demonstrations": [
+   "has the smart lab program shown real robots doing real chemistry"
+  ],
+  "10.2 The data layer is not optional support work": [
+   "how can many labs share data but each keep control of its own storage"
+  ],
+  "10.3 Facilities are public resources with a formal access boundary": [
+   "how does an outside scientist get time on the lab's big machines"
+  ],
+  "10.4 ORNL's history explains the repeated pattern": [
+   "short history of Oak Ridge from the 1940s to the exascale computer"
+  ],
+  "Track 1: provenance-aware workflow notebook": [
+   "project to record every step, retry and approval of a fake experiment"
+  ],
+  "Track 2: simulated facility chain": [
+   "how could I model three lab buildings passing a part along with failures added"
+  ],
+  "Track 3: neutron-image steering toy system": [
+   "toy project where a program looks at images and suggests the next step"
+  ],
+  "Track 4: software-catalog study": [
+   "what should I check before installing some random science software"
+  ],
+  "Track 5: network digital twin": [
+   "simulate a network that breaks and see how it delays experiments"
+  ],
+  "12. Unknowns and research gaps": [
+   "what can't we find out about the lab from public sources"
+  ]
+ },
+ "ornl:atlas/guide/project-dossiers/agentic-workflows-and-provenance.md": {
+  "What the public evidence establishes": [
+   "who keeps the record of what an AI agent did on a supercomputer"
+  ],
+  "Actual job family": [
+   "is working on AI agents for science the same as being a prompt writer"
+  ],
+  "Control-plane interpretation": [
+   "what steps should an AI go through between a goal and a finished run"
+  ],
+  "Software layer": [
+   "do the lab's tracking, data and task programs work as one product"
+  ],
+  "Safe study path": [
+   "how can I practice building a careful AI agent with fake tools and approvals"
+  ]
+ },
+ "ornl:atlas/guide/project-dossiers/ai-security-and-cyber-resilience.md": {
+  "Plain-language summary": [
+   "why does a science lab care about making AI harder to fool"
+  ],
+  "What the public record shows": [
+   "does the lab look for weak spots in the whole AI chain or just the model"
+  ],
+  "Why it connects to the atlas": [
+   "what else can go wrong with AI besides the model getting tricked"
+  ],
+  "Safe study path": [
+   "how do I test if my model survives poisoned data and broken sensors"
+  ]
+ },
+ "ornl:atlas/guide/project-dossiers/grid-resilience-and-wildfire-detection.md": {
+  "Plain-language summary": [
+   "tiny flickers in electricity as an early warning of fires"
+  ],
+  "What the public record shows": [
+   "how many kinds of power line faults can the AI recognize",
+   "which power company's data was used to check the wildfire warning system"
+  ],
+  "Why it connects to the atlas": [
+   "what happens between a weird electrical signal and a person acting on it"
+  ],
+  "Safe study path": [
+   "how could I practice spotting electrical glitches with made up signals"
+  ]
+ },
+ "ornl:atlas/guide/project-dossiers/intersect-and-smart-labs.md": {
+  "What ORNL publicly says": [
+   "what does Oak Ridge mean by smart labs of the future"
+  ],
+  "Cross-layer system map": [
+   "follow a question all the way from idea to instrument to supercomputer and back"
+  ],
+  "Software layer": [
+   "which open programs might fit inside the smart lab system"
+  ],
+  "Facilities and data": [
+   "what does each building add in the self correcting metal printing project"
+  ],
+  "Job families implied by the public record": [
+   "what kinds of people do you need to run an automated lab"
+  ],
+  "Safe study path": [
+   "how can I copy the smart lab idea at home without any robots"
+  ]
+ },
+ "ornl:atlas/guide/project-dossiers/intersect-project-portfolio.md": {
+  "Autonomous chemistry lab": [
+   "a chemistry lab that runs all night by itself, what does it make"
+  ],
+  "AutoFlowS": [
+   "robot that dreams up a chemical recipe and then tries it in flowing tubes"
+  ],
+  "Automated microscopy and 4D STEM": [
+   "connect an electron microscope straight to a supercomputer"
+  ],
+  "ITAQPRO quantum edge node": [
+   "plugging a quantum computer into a network of lab machines"
+  ],
+  "Autonomous additive manufacturing": [
+   "metal printer that adjusts itself using measurements and simulation"
+  ],
+  "AGILE grid laboratory": [
+   "practice running a fake power grid with real chargers and solar gear"
+  ],
+  "SMART Plant field systems": [
+   "robot that drives around outside collecting dirt samples from trees",
+   "can a self running lab work in a field instead of indoors"
+  ],
+  "Open federated architecture": [
+   "how do you design one blueprint so robots and instruments all plug together"
+  ],
+  "Integration project": [
+   "pretend versions of microscopes and robots for testing software safely"
+  ],
+  "Software Development Environment": [
+   "place where scientists from different fields reuse the same software parts"
+  ],
+  "Software deployment at facilities": [
+   "how do you get science software to install reliably at big labs"
+  ],
+  "What the portfolio shows": [
+   "is the smart lab program one robot or many different projects"
+  ]
+ },
+ "ornl:atlas/guide/project-dossiers/neutron-workflows-and-facilities.md": {
+  "Facility context": [
+   "does it cost money to use the neutron machines at Oak Ridge",
+   "how do they pick which scientists get to use the neutron source"
+  ],
+  "Autonomous workflow": [
+   "AI that labels crystal images live while the experiment is still running",
+   "how does the model keep learning from new images during an experiment"
+  ],
+  "Why this matters": [
+   "do humans still decide things in the AI neutron experiment"
+  ],
+  "Public data objects": [
+   "what kinds of data come out of a neutron experiment"
+  ],
+  "Safe study path": [
+   "practice project for labeling images with a confidence score and human review"
+  ],
+  "Job families": [
+   "who works at a neutron facility besides physicists"
+  ]
+ },
+ "ornl:atlas/guide/project-dossiers/nuclear-batteries-and-isotope-supply.md": {
+  "Plain-language summary": [
+   "battery that lasts for years where nobody can change it"
+  ],
+  "What the public record shows": [
+   "how long should the radioactive stuff in a long life battery last",
+   "what is hard about making a nuclear powered battery better"
+  ],
+  "Facilities and work layers": [
+   "what steps does it take from making the radioactive material to a finished power source"
+  ],
+  "Why it connects to the atlas": [
+   "why would anyone study a worn out space generator"
+  ],
+  "Safe study path": [
+   "how do I write software that survives low power and long gaps offline"
+  ]
+ },
+ "ornl:atlas/guide/project-dossiers/polymer-enzymes-and-biomanufacturing.md": {
+  "Plain-language summary": [
+   "can living things help recycle old nylon"
+  ],
+  "What the public record shows": [
+   "how many enzymes did they try for breaking down nylon and how many worked",
+   "is recycling nylon with enzymes better than the old way"
+  ],
+  "Why it connects to the atlas": [
+   "how do computers and biology team up on a recycling problem"
+  ],
+  "Safe study path": [
+   "safe computer only project about ranking enzymes"
+  ]
+ },
+ "ornl:atlas/guide/project-dossiers/quantum-networking-and-grid-security.md": {
+  "Plain-language summary": [
+   "can quantum signals travel through the same cables a power company uses"
+  ],
+  "What the public record shows": [
+   "what messes up a quantum signal in a cable outside and how did they fix it",
+   "how long did the quantum network in Chattanooga run without stopping"
+  ],
+  "Facilities and data": [
+   "what details about the city quantum network are kept private"
+  ],
+  "Why it connects to the atlas": [
+   "why test on a real town's network instead of in a lab"
+  ],
+  "Safe study path": [
+   "how can I simulate sharing secret keys between three power stations"
+  ]
+ },
+ "ornl:atlas/guide/project-dossiers/workflow-software-and-local-reconstruction.md": {
+  "What these systems do": [
+   "what separate jobs does software need to do to run a big experiment"
+  ],
+  "A concrete system reconstruction": [
+   "how do you test microscope software when the microscope is busy",
+   "who decides an experiment is finished, the instrument code or something else"
+  ],
+  "The connection that is actually supported": [
+   "do the lab's task runner and its history recorder really work together today"
+  ],
+  "What Atlas implements locally": [
+   "small example of a workflow that checks evidence and asks approval before running"
+  ],
+  "Reproduction and next investigations": [
+   "what would be the next thing to test with the workflow recorder"
+  ]
+ },
+ "ornl:atlas/guide/public-researchers-and-teams.md": {
+  "How to interpret this map": [
+   "does being named on a paper mean someone runs that whole field"
+  ],
+  "Cross-facility and autonomous science": [
+   "what kinds of workers are part of the self running lab effort"
+  ]
+ },
+ "ornl:atlas/guide/research-plan.md": {
+  "Deliverable shape": [
+   "what will the finished public guide to the lab contain"
+  ],
+  "Pass order": [
+   "in what order should you research a huge organization from the outside"
+  ],
+  "Promotion rules": [
+   "when can two sources turn a guess into something confirmed",
+   "does a job ad prove the project is finished"
+  ],
+  "Acceptance criteria for the complete guide": [
+   "how do you know when a research guide is complete enough"
+  ]
+ },
+ "ornl:atlas/labs/can-online-benchmark-road/README.md": {
+  "In plain English": [
+   "do car hacking detectors also go off during normal driving",
+   "is a good score fake if clean recordings score the same"
+  ],
+  "Questions": [
+   "what exactly did they test when they reran the car detector study"
+  ],
+  "Result in brief": [
+   "could anyone get the same numbers as the published car detector paper",
+   "which training recording made the results match exactly"
+  ],
+  "Prediction ordering": [
+   "how do you prove you wrote your prediction before seeing the results"
+  ],
+  "Resource caps": [
+   "how do I cap memory on a mac when the usual limit does nothing"
+  ],
+  "Setup and reproduce": [
+   "what versions of python and packages do I need to rerun the car clustering test"
+  ],
+  "Q1: null band from length-matched benign crops (results_null.csv)": [
+   "how do you make a fair no attack comparison for an attack detector"
+  ],
+  "Q2: pre-injection segments (results_null.csv columns q2_, results.json q2_preinj_)": [
+   "does the detector score high even before the attack starts"
+  ],
+  "Q3: correlation detector (reduced grid, 20 null replicates, same crops)": [
+   "was any attack type clearly above what random clean driving gives"
+  ],
+  "Observations vs predictions": [
+   "how many of the guesses about the rerun turned out wrong"
+  ],
+  "Limits": [
+   "does this rerun prove the car detector is useless or just the scores unclear"
+  ],
+  "Next question": [
+   "what test would show if the detector is just noticing frozen values"
+  ]
+ },
+ "ornl:atlas/labs/can-signal-clustering-rebuild/README.md": {
+  "Signal-clustering-similarity CAN masquerade detector: independent rebuild on ROAD": [
+   "is this the lab's own detector or somebody's rebuild from the paper"
+  ],
+  "Result in brief": [
+   "tried to rebuild a published detector and it didn't work, what went wrong",
+   "why would attack recordings look more normal than normal ones"
+  ],
+  "Deviations from the pre-registered choices": [
+   "what changed from the plan once they looked at the real car data"
+  ],
+  "Data checks": [
+   "are some files in the car dataset exact copies of each other"
+  ],
+  "R0: Table II and Table III do not reproduce": [
+   "none of the paper's results came back when rebuilt, how far off were they"
+  ],
+  "Q1: per-file masquerade detection (raw/q1.json, results_q1.csv)": [
+   "how many of the thirteen disguised attacks did the rebuilt detector catch"
+  ],
+  "Q2: confound (raw/q2_global.json, raw/q2_pairwise_.json, results_q2_q3.csv)": [
+   "does just the part before the attack already look different"
+  ],
+  "Q3: targeted signals (raw/r0.json primary.target_survival, raw/q3_global.json, raw/q3_pairwise.json)": [
+   "a filter for unchanging signals threw away the ones being attacked"
+  ],
+  "Limits": [
+   "if I can't reproduce a paper does that mean the paper is wrong"
+  ],
+  "Next": [
+   "what should be tried next to match the car clustering paper"
+  ]
+ },
+ "ornl:atlas/labs/can-time-ids-road/README.md": {
+  "Question": [
+   "can detectors that only watch message timing notice a disguised attacker"
+  ],
+  "R0: reproduction": [
+   "what would count as failing to reproduce the timing detector"
+  ],
+  "Q1: masquerade": [
+   "why would timing stay the same when an attacker replaces the real sender"
+  ],
+  "Q2: sufficiency-rule swap": [
+   "three alarms in a row versus three out of six, does the rule matter"
+  ],
+  "Q3: payload relabeling": [
+   "what if you only count the actual fake messages as attacks"
+  ],
+  "Equivalence (raw/equivalence.json)": [
+   "how do you prove your rewritten code does the same thing as the original"
+  ],
+  "R0: reproduced exactly": [
+   "did the car timing detectors get exactly the published score when rerun"
+  ],
+  "Q1: Mean and Binning are blind to masquerade (raw/q1.json)": [
+   "attacker silenced the real computer and copied its rhythm, did any detector notice",
+   "detector had a near perfect score but caught zero of a different attack"
+  ],
+  "Q2: the sufficiency rule drives most of the Gaussian gap, by a different mechanism than predicted (raw/q2.json, raw/diag_gauss_max_speedometer_attack_1.json)": [
+   "one detector did badly, was it the math or the alarm rule"
+  ],
+  "Q3: half of the published positives are legitimate frames (raw/q3.json)": [
+   "half of the messages marked as attacks were actually fine"
+  ],
+  "Limits": [
+   "do these car results count for other cars or live driving"
+  ],
+  "Next": [
+   "could a detector for messages arriving too slowly catch disguised attacks"
+  ]
+ },
+ "ornl:atlas/labs/cross-layer-pilot/README.md": {
+  "Local provenance workflow experiment": [
+   "tiny workflow in plain python that records where every result came from"
+  ],
+  "Run from the repository root": [
+   "how do I run the workflow demo and make it fail on purpose"
+  ],
+  "Evidence and lineage": [
+   "stop a program from running if its sources were never verified"
+  ],
+  "Checked behavior": [
+   "how do you test that a tampered log gets rejected"
+  ]
+ },
+ "ornl:atlas/labs/flowcept-failure-study/README.md": {
+  "Flowcept failure-provenance study": [
+   "when a program crashes does the history recorder save anything"
+  ],
+  "Result 1: raised errors are captured well": [
+   "what gets saved when a step throws an error and is retried"
+  ],
+  "Result 2: abnormal termination loses everything": [
+   "my process got killed and all the records vanished",
+   "does finishing two hundred steps mean they are saved to disk"
+  ],
+  "Result 4: workflow marked FINISHED even when it raised": [
+   "run says finished but it actually crashed"
+  ],
+  "Result 3: Zambeze's hook works only with Flowcept ≤ v0.3.11": [
+   "import error after upgrading, an old plugin needs an older version"
+  ],
+  "Limits": [
+   "was the crash recording test done on a real science job"
+  ],
+  "Next": [
+   "how do you turn a lab finding into a bug fix for the real project"
+  ]
+ },
+ "ornl:atlas/projects/autonomous-science.md": {
+  "Reconstruction hypothesis": [
+   "what matters more in a robot lab, the smart model or the coordination"
+  ],
+  "Local experiment": [
+   "home experiment where AI agents design, build and check a small test"
+  ]
+ },
+ "ornl:atlas/projects/codex-hpc.md": {
+  "Why it is unusual": [
+   "can a coding AI write supercomputer code or just finish my lines"
+  ],
+  "Local experiment": [
+   "how do I fairly compare AI written fast code with hand written code"
+  ]
+ },
+ "ornl:atlas/projects/neutron-imaging.md": {
+  "Why it is surprising": [
+   "what does AI add to a brand new neutron camera"
+  ],
+  "Local translation": [
+   "use the science instrument idea to spot patterns in my own project logs"
+  ]
+ },
+ "ornl:atlas/projects/nuclear-batteries.md": {
+  "Local translation": [
+   "lessons from space batteries for software that must run unattended"
+  ]
+ },
+ "ornl:atlas/projects/polymer-enzymes.md": {
+  "Why it matters": [
+   "why did the plastic eating enzyme project need so many different experts"
+  ],
+  "Local translation": [
+   "how should a team of AI agents share findings without just giving opinions"
+  ]
+ },
+ "ornl:atlas/projects/quantum-networking.md": {
+  "Reconstruction hypothesis": [
+   "is quantum networking about teleporting or about keeping power on"
+  ],
+  "Local experiment": [
+   "simulate a critical network that changes keys and recovers from failures"
+  ]
+ },
+ "ornl:atlas/projects/synesthesia-encryption.md": {
+  "Why it is unusual": [
+   "weird idea of hiding machine commands by changing how they are represented"
+  ],
+  "Local translation": [
+   "stuck on a security problem, would showing the data another way help"
+  ]
+ },
+ "ornl:atlas/projects/wildfire-grid.md": {
+  "Local translation": [
+   "get warned that my project is drifting before it fails"
+  ]
+ },
+ "ornl:cards/bardi-health-ai.json": {
+  "BARDI passes tables and reusable artifacts between preprocessing steps": [
+   "how do I turn messy text into model inputs the same way every time",
+   "pass tables and extra files between cleanup steps in a data pipeline"
+  ]
+ },
+ "ornl:cards/can-online-benchmark-null-band.json": {
+  "Windowed CAN masquerade AUCs reproduce exactly, and clean driving scores about the same": [
+   "published detector scores match but normal driving gets the same score"
+  ]
+ },
+ "ornl:cards/can-signal-clustering-not-reproduced.json": {
+  "A published signal-clustering CAN masquerade detector did not reproduce from its description, and capture length looks like a confound": [
+   "could the length of a recording fool a detector study",
+   "paper with closed code, someone rebuilt it and got different results"
+  ]
+ },
+ "ornl:cards/can-time-ids-masquerade-blindspot.json": {
+  "Timing-only CAN detectors miss masquerades, and their labels hide half the truth": [
+   "what do timing alarms miss when someone fakes messages in a car"
+  ]
+ },
+ "ornl:cards/certified-triage.json": {
+  "certified (mTLS scopes and Biscuit delegation for web APIs): Python web-API auth with mutual TLS": [
+   "how can a web service know which company a request came from",
+   "let one AI agent hand limited permission to another"
+  ]
+ },
+ "ornl:cards/compounded-size-reduction-robustness.json": {
+  "Shrinking a model generally makes it easier to fool": [
+   "does making a model smaller make it easier to trick"
+  ]
+ },
+ "ornl:cards/cyberwheel-simulation-to-emulation.json": {
+  "Separate simulated defender learning from emulated validation": [
+   "AI defender wins in a simple simulator, will it work on real machines"
+  ]
+ },
+ "ornl:cards/ddntool-v2-triage.json": {
+  "DDNTool_v2 DDN SFA controller monitor: Polls many DDN SFA disk controllers at once through DDN's client library": [
+   "watch lots of storage controllers at once and save their stats to a database"
+  ]
+ },
+ "ornl:cards/ebpf-communityid-triage.json": {
+  "eBPF Community ID Calculation: Go Community ID flow hashing without the libpcap dependency": [
+   "match what a server saw with what the network recorded"
+  ]
+ },
+ "ornl:cards/federated-tinyml-ids.json": {
+  "Federated TinyML splits intrusion detection across device, edge and cloud": [
+   "can tiny smart home gadgets detect attacks without sending all their data away"
+  ]
+ },
+ "ornl:cards/flowcept-offline-buffer-loss.json": {
+  "Buffered provenance can disappear with the workflow": [
+   "why would a crash erase the notes about what already finished"
+  ]
+ },
+ "ornl:cards/fresco-health-ai.json": {
+  "FrESCO lets a multitask classifier abstain by task": [
+   "let a classifier say I don't know for just one of its questions",
+   "sorting cancer reports into categories automatically"
+  ]
+ },
+ "ornl:cards/greggd-triage.json": {
+  "greggd eBPF gathering daemon: Compiles": [
+   "stream kernel level measurements into my monitoring without much coding"
+  ]
+ },
+ "ornl:cards/mcr-container-tools-triage.json": {
+  "MCR Container Tools: CentOS 7 Docker image for MATLAB Compiler Runtime binaries plus scripts that work out the undocumented shared-object de": [
+   "container breaks because a MATLAB program is missing libraries"
+  ]
+ },
+ "ornl:cards/nv-triage.json": {
+  "nv Nessus vulnerability visualization: Browser treemap of Nessus scan results with a drag-to-reorder hierarchy": [
+   "see a whole network's scan results as colored boxes"
+  ]
+ },
+ "ornl:cards/oidc-utils-triage.json": {
+  "OIDC Utils (PAM module and run-as-user): PAM keyboard-interactive module that accepts an OIDC JWT split across several prompts to fit PAM_MA": [
+   "log in to a server over SSH with a web login token instead of a password",
+   "login token is too long for the password prompt"
+  ]
+ },
+ "ornl:cards/pathrephan-health-ai.json": {
+  "PathRepHAN weighs words and sentences in document classification": [
+   "how can a program weigh important words and sentences in a long document"
+  ]
+ },
+ "ornl:cards/petina-triage.json": {
+  "PETINA privacy preservation algorithms: General differential-privacy toolkit (Laplace": [
+   "one toolkit for adding privacy noise to numbers, categories and training updates"
+  ]
+ },
+ "ornl:cards/pkpass-triage.json": {
+  "PKPass PKI password manager: Encrypts each shared secret separately to every recipient's x509/PIV certificate": [
+   "how can an on call team share passwords without one shared master password",
+   "store encrypted passwords in git for a group using ID cards"
+  ]
+ },
+ "ornl:cards/post-processing-process-tree-limits.json": {
+  "Supervise the whole job process tree": [
+   "job started extra processes that ate all the memory on a shared computer"
+  ]
+ },
+ "ornl:cards/presto-triage.json": {
+  "PRESTO privacy recommendation and security optimization: Runs Bayesian optimization over differential-privacy mechanisms": [
+   "I don't know how much noise to add for privacy, can something recommend it"
+  ]
+ },
+ "ornl:cards/privacy-algorithms-streaming-triage.json": {
+  "Privacy Algorithms for Streaming Data: Notebook collection of local differential privacy for chunked streams (RAPPOR": [
+   "hide what a household does while still sharing smart meter readings"
+  ]
+ },
+ "ornl:cards/rogue-ai-monitoring.json": {
+  "Warning indicators for rogue AI borrowed from security monitoring": [
+   "what warning signs would show an AI is starting to work against its owners"
+  ]
+ },
+ "ornl:cards/route-sanitizer-triage.json": {
+  "Route Sanitizer connected-vehicle de-identification: Redacts privacy-sensitive segments of connected-vehicle trajectories by record suppress": [
+   "publish car trip data without giving away where people live"
+  ]
+ },
+ "ornl:cards/s3m-cli-triage.json": {
+  "s3m-cli (OLCF Secure Scientific Service Mesh client): Walks a protobuf descriptor set at startup": [
+   "make command line tools automatically from an API description",
+   "let an AI agent use a supercomputer's services without hand written clients"
+  ]
+ },
+ "ornl:cards/semantic-stealth-caiser.json": {
+  "Semantic Stealth hides text attacks in fluent sentences": [
+   "fool a review classifier with sentences that still sound normal"
+  ]
+ },
+ "ornl:cards/streamtoxwatch-scaffold.json": {
+  "StreamToxWatch names three poisoning monitors but implements none": [
+   "keep an eye on a model that learns from live data in case someone poisons it"
+  ]
+ },
+ "ornl:cards/systemd-snapshot-triage.json": {
+  "Systemd Snapshot: Parses the unit files in systemd's default system unit paths of a live or mounted root filesystem into a dependency multigraph (units": [
+   "check what starts at boot from a dead disk or unpacked firmware"
+  ]
+ },
+ "ornl:cards/velocity-triage.json": {
+  "Velocity container build manager: Templates container build scripts once (VTMP plus specs.yaml)": [
+   "same container for many systems without copying the build script each time"
+  ]
+ },
+ "ornl:connections/lab-tree-crosslinks.md": {
+  "Named units (only those a source names)": [
+   "which division or group made each lab program"
+  ],
+  "Facility: OLCF (Frontier, Summit, Constellation DOIs)": [
+   "which programs are tied to the big supercomputer center"
+  ],
+  "Program: ECP": [
+   "which codes got their money from the exascale project"
+  ],
+  "Projects and tools": [
+   "which lab codes use each other as building blocks"
+  ],
+  "Quantum": [
+   "how do the lab's quantum programs plug into each other"
+  ],
+  "Facilities: SNS and HFIR (NScD)": [
+   "which programs run at the neutron sources"
+  ],
+  "Nuclear and fusion": [
+   "how are the reactor and fusion codes related"
+  ],
+  "Grid and energy": [
+   "do the lab's power grid programs share any code"
+  ],
+  "Cyber": [
+   "what outside tool does the AI defense simulator depend on"
+  ],
+  "Buildings, transport, geospatial": [
+   "how do the building, traffic and map projects feed each other"
+  ],
+  "Earth and climate (ORNL DAAC)": [
+   "which earth science datasets pull from each other"
+  ]
+ },
+ "ornl:connections/map.md": {
+  "Overview": [
+   "how many lab projects are connected and how many links were found"
+  ],
+  "Links": [
+   "if two projects share a developer does that make them the same team"
+  ],
+  "Batch 02 links": [
+   "which 3D printing tools does the workflow program drive"
+  ],
+  "Pass 3 links (briefs + OSTI, 2026-10-24)": [
+   "where do the central servers for the data sharing service live"
+  ],
+  "Pass 7 links (discovery-pass batch-05 lookups; 2026-10-24; source: batches/discovery-notes/batch-05.md)": [
+   "is there a free computer model of every building in the country"
+  ],
+  "Pass 12 links (Flowcept; brief projects/flowcept.md, unverified; 2026-10-24)": [
+   "which message queues and databases can the run recorder use"
+  ],
+  "Pass 30 links (related-projects tables for briefs group 1, Heartbeat and Situ; 2026-10-24)": [
+   "did one company license two of the lab's security tools together"
+  ],
+  "Pass 31 links (nuclear reactor software deep dive; related-projects tables for OLM and Thermochimica; 2026-10-29)": [
+   "which reactor program has other lab codes bundled inside it"
+  ],
+  "Pass 32 links (related-projects tables for group three short briefs; 2026-10-29)": [
+   "will the city infrastructure tool be added to the government's outage map"
+  ],
+  "Pass 33 links (batch 13: ADIOS2, Celeritas, DEDFoam, ChatHPC, MATEY; two sweeps; 2026-11-11)": [
+   "does the climate model use the lab's file writing library"
+  ],
+  "Themes": [
+   "what groups do the lab's projects fall into"
+  ],
+  "Outside sites": [
+   "is Y-12 part of Oak Ridge lab or a separate place"
+  ]
+ },
+ "ornl:deep-dives/additive-manufacturing-connections.md": {
+  "Plain-language picture": [
+   "which programs estimate heat in metal printing and how do they differ"
+  ],
+  "Diagram": [
+   "diagram of how the printing heat programs feed the grain growth program"
+  ],
+  "Who actually uses it": [
+   "does anyone outside the lab use its 3D printing software"
+  ]
+ },
+ "ornl:deep-dives/additive-manufacturing-timing.md": {
+  "Commits per year (default branch)": [
+   "which 3D printing simulator has been around the longest"
+  ],
+  "Software records and who pays": [
+   "who paid for the 3D printing software"
+  ],
+  "What the timing suggests": [
+   "did work slow down when a big government computing program ended"
+  ]
+ },
+ "ornl:deep-dives/additive-manufacturing.md": {
+  "Research update: what happened when the predictions met a real sample?": [
+   "did the computer predictions match a real printed metal part",
+   "how do researchers check simulated metal grains against a real sample"
+  ],
+  "The short version": [
+   "why does how fast metal cools change how strong a printed part is",
+   "how can you predict the inside structure of a printed part"
+  ],
+  "Key terms": [
+   "what is the little puddle under the laser called and why does it matter",
+   "beginner words I need for metal 3D printing"
+  ],
+  "How the pieces fit, step by step": [
+   "what order do the printing simulations run in from build data to grains"
+  ],
+  "One concrete example": [
+   "walk me through predicting the grain in one spot of one part"
+  ],
+  "Where humans act": [
+   "what does a person still have to choose in a printing simulation"
+  ],
+  "What it is not": [
+   "can these programs control a real 3D printer"
+  ],
+  "History: the Transformational Challenge Reactor (history only)": [
+   "did anyone try to 3D print a nuclear reactor"
+  ],
+  "Life story and who pays (from the timing notes)": [
+   "when did each metal printing tool start and which ones went quiet"
+  ],
+  "Who uses it (from the connections notes)": [
+   "do other scientists cite the lab's metal printing work"
+  ],
+  "What it teaches about how ORNL works": [
+   "why keep both a fast rough model and a slow detailed one"
+  ],
+  "Student angle": [
+   "which 3D printing project should a python student look at first"
+  ],
+  "Claim boundary": [
+   "what shouldn't I claim about who owns the grain growth code"
+  ]
+ },
+ "ornl:deep-dives/can-online-benchmark/reconstruction.md": {
+  "Bottom line": [
+   "code was missing a file, how did they figure out what it did"
+  ],
+  "1.1 Entry points and shared skeleton": [
+   "why won't the published car detector scripts run on my computer"
+  ],
+  "1.2 Shared preprocessing inside helpers.py (after the missing module)": [
+   "how are raw car signals cleaned before the detector sees them"
+  ],
+  "1.3 AHC detector (paper name \"Moriano22\")": [
+   "how does the clustering detector compare a time window to normal driving"
+  ],
+  "1.4 The other three detectors (for completeness; run only if time allows)": [
+   "what other detectors were in the car benchmark besides clustering"
+  ],
+  "2.3 Reader check: the inferred rule reproduces ORNL's printed outputs from ROAD's released files": [
+   "how do you check your replacement code gives the same numbers as the original"
+  ],
+  "2.4 What the paper says about preprocessing (vs the code)": [
+   "paper says one way of filling gaps but the code does another"
+  ],
+  "4. The two controls in this code's framing": [
+   "does the car study ever score recordings with no attack"
+  ],
+  "(a) Pre-injection segments of the attack files": [
+   "use only the seconds before the attack as a control, how"
+  ],
+  "(b) Length-matched benign crops from ambient captures": [
+   "cut normal recordings to match the attack ones in length"
+  ],
+  "Reading the controls": [
+   "how do I decide if a published score beats random clean data"
+  ],
+  "5. Environment": [
+   "will newer package versions change the car detector results"
+  ],
+  "6. Compute estimate for one full AHC run on ROAD": [
+   "how long would it take to rerun the whole car benchmark"
+  ]
+ },
+ "ornl:deep-dives/can-signal-clustering/artifact-study.md": {
+  "What it is, in one paragraph": [
+   "does the clustering car detector work live or only on a finished recording"
+  ],
+  "Lineage: how the three ORNL artifacts relate": [
+   "how are the three car detector papers from the lab connected"
+  ],
+  "The clustering": [
+   "how do you group car signals that move together"
+  ],
+  "The CluSim similarity": [
+   "how do you score whether two family trees of signals look alike"
+  ],
+  "Baseline distributions, scoring and the decision": [
+   "how does the detector decide a whole recording contains an attack"
+  ],
+  "Table II, Mann-Whitney p-values (p.5), benign 66 pairs vs attack-vs-benign": [
+   "which way of grouping signals caught all five attack types in the paper"
+  ],
+  "Table III, classification with Ward (p.6), in percent": [
+   "how often did the car clustering detector raise false alarms"
+  ],
+  "ROAD signal_extractions/ layout vs what the paper needs": [
+   "what is inside the car dataset folder with decoded signals"
+  ],
+  "Build spec for an independent rebuild (all [INFERRED] unless marked)": [
+   "steps to rebuild a detector when only the paper is available"
+  ],
+  "Ambiguities and recommended choices": [
+   "paper left out details, how do you choose reasonable defaults"
+  ],
+  "What stands out (interpretation, kept apart from the facts)": [
+   "short attack recordings versus long normal ones, is that a fair comparison"
+  ]
+ },
+ "ornl:deep-dives/can-time-ids/reconstruction.md": {
+  "What it is, in one paragraph": [
+   "what does the car timing detector project contain"
+  ],
+  "Data flow": [
+   "how does the timing code read and clean car logs"
+  ],
+  "The four detectors, exactly as coded": [
+   "how do the four timing detectors decide a message came too soon"
+  ],
+  "Paper claims vs what the code computes": [
+   "paper and code disagree by one message, which is right"
+  ],
+  "Hard-coded values and hazards": [
+   "hidden fixed numbers and folder paths that could trip me up in that notebook"
+  ],
+  "ROAD layout as the code expects it": [
+   "which folders and files does the timing notebook expect"
+  ],
+  "Experiment design (for the experimenter)": [
+   "has anyone tested timing detectors on disguised attacks before"
+  ],
+  "Smallest reproducing run": [
+   "quickest way to confirm the car timing results"
+  ],
+  "Failure-boundary questions (each with a falsifiable prediction)": [
+   "how do you write a prediction that could be proven wrong"
+  ]
+ },
+ "ornl:deep-dives/cyberwheel/claim-boundary.md": {
+  "How to read this": [
+   "how do I talk about a project without overstating what the sources say"
+  ],
+  "Ledger": [
+   "can I say the lab uses its AI defense simulator on its own network"
+  ],
+  "Where the boundary is most likely to slip": [
+   "lots of papers cite it, does that mean lots of people use it",
+   "no updates for a year, is the project dead"
+  ],
+  "Would more public research move the boundary?": [
+   "would digging through more papers change what we know"
+  ]
+ },
+ "ornl:deep-dives/cyberwheel/lineage.md": {
+  "Plain-language walkthrough": [
+   "practice network where AI attackers and defenders learn by trial and error",
+   "how do you check an AI defender on something closer to real computers"
+  ],
+  "1. FIREWHEEL (upstream, external)": [
+   "who made the tool that launches whole fake networks of virtual machines"
+  ],
+  "2. How Cyberwheel uses FIREWHEEL": [
+   "how does the AI defense simulator switch to real virtual machines"
+  ],
+  "3. LDRD project 11049": [
+   "what internal project paid for the AI defense simulator"
+  ],
+  "4. Upstream / downstream": [
+   "two files list different package versions, which one do I trust"
+  ]
+ },
+ "ornl:deep-dives/cyberwheel/missing-artifacts.md": {
+  "Cyberwheel deep dive: missing artifacts": [
+   "what couldn't be found about the AI defense simulator"
+  ]
+ },
+ "ornl:deep-dives/cyberwheel/people-roles.md": {
+  "What we can and can't say": [
+   "can you tell who led a project from the order of names"
+  ]
+ },
+ "ornl:deep-dives/cyberwheel/synthesis.md": {
+  "The answer in one paragraph": [
+   "quick explanation of the lab's game where AI learns to protect a network"
+  ],
+  "Well understood": [
+   "what do we know for sure about the AI network defender project"
+  ],
+  "Inferred": [
+   "why did updates to the cyber defense simulator probably stop"
+  ],
+  "Outside use (the connections-pass question, checked 2026-10-24)": [
+   "does anybody outside the lab run the AI cyber defense simulator"
+  ],
+  "Dependency files (the connections-pass question)": [
+   "poetry install or requirements file for the cyber simulator"
+  ],
+  "Maturity words, as written by the sources (rule 10)": [
+   "was the AI defender ever put into real use"
+  ]
+ },
+ "ornl:deep-dives/cyberwheel/system-flow.md": {
+  "Step by step": [
+   "what happens in one round between the attacker and defender agents"
+  ],
+  "Where humans act": [
+   "what does a person do when training an AI network defender"
+  ],
+  "What it is not": [
+   "could I plug the AI defender into my real network"
+  ],
+  "Results the sources report (keep these words)": [
+   "did the attacker fall for the fake server",
+   "does the cyber simulator slow down with lots of computers"
+  ]
+ },
+ "ornl:deep-dives/cyberwheel/timeline.md": {
+  "Cyberwheel deep dive: timeline by stage": [
+   "when was the cyber simulator started and when were its versions released"
+  ]
+ },
+ "ornl:deep-dives/cyberwheel/verification-report.md": {
+  "Result": [
+   "were the facts about the AI defense simulator double checked"
+  ],
+  "Wording to keep": [
+   "which words should I avoid when describing a research prototype"
+  ]
+ },
+ "ornl:deep-dives/grid-tools-connections.md": {
+  "Plain-language picture": [
+   "what grid programs does the lab have and how are they linked"
+  ],
+  "Links (map.md numbers)": [
+   "is the fast math library turned on by default in the grid simulator"
+  ],
+  "Who actually uses it": [
+   "who actually uses the lab's power grid software"
+  ]
+ },
+ "ornl:deep-dives/grid-tools-timing.md": {
+  "Commits per year (all branches unless noted)": [
+   "which years were busiest for the grid software"
+  ],
+  "Software records and who pays": [
+   "who sponsors the lab's grid programs"
+  ],
+  "What the timing suggests": [
+   "grid code almost stopped and then came back, why"
+  ]
+ },
+ "ornl:deep-dives/grid-tools.md": {
+  "The short version": [
+   "what's the cheapest safe way to run a power grid and will it stay stable",
+   "which program tells if the lights stay on when something breaks"
+  ],
+  "Key terms": [
+   "what is a bus in a power grid",
+   "what does it mean to plan the grid for a line going down"
+  ],
+  "How the pieces fit, step by step": [
+   "how do the grid optimizer and the stability simulator work step by step"
+  ],
+  "One concrete example": [
+   "example of testing whether generators recover after a short circuit"
+  ],
+  "Where humans act": [
+   "does an engineer still make the decisions in grid software"
+  ],
+  "What it is not": [
+   "is this software connected to the real power grid"
+  ],
+  "Life story and who pays (from the timing notes)": [
+   "how did a grid program move from one national lab to another"
+  ],
+  "Who uses it (from the connections notes)": [
+   "do people outside the national labs use these grid codes"
+  ],
+  "What it teaches about how ORNL works": [
+   "what do labs share more, whole programs or the math underneath"
+  ],
+  "Student angle": [
+   "where should a student start reading power grid code"
+  ],
+  "Claim boundary": [
+   "what would be wrong to claim about the grid programs"
+  ]
+ },
+ "ornl:deep-dives/nuclear-reactor-software-connections.md": {
+  "Plain-language picture": [
+   "which reactor programs are locked and which ones can anyone read"
+  ],
+  "Distribution status": [
+   "can I just download the lab's nuclear safety software or do I need permission"
+  ],
+  "Who actually uses it": [
+   "do people outside Oak Ridge use its reactor programs"
+  ],
+  "What's open to build and run": [
+   "which nuclear programs could I actually build and run on a Mac"
+  ]
+ },
+ "ornl:deep-dives/nuclear-reactor-software.md": {
+  "Current public reactor projects (discovery pass)": [
+   "why is the lab's research reactor running at less than full power",
+   "what reactor projects is Oak Ridge working on right now"
+  ],
+  "History: the Molten Salt Reactor Experiment (discovery pass)": [
+   "was there ever a reactor that ran on melted salt"
+  ],
+  "Walkthroughs of the open codes (reading pass)": [
+   "how do you make sure stored nuclear fuel can't start a chain reaction by accident"
+  ],
+  "Connections (connections pass)": [
+   "how do the open and locked reactor programs connect to each other"
+  ],
+  "Out of scope, logged": [
+   "which nuclear software did these notes leave alone and why"
+  ],
+  "What Cayden can build and run himself": [
+   "easiest nuclear program for a beginner to compile at home"
+  ]
+ },
+ "ornl:deep-dives/olcf-test-harness-connections.md": {
+  "Plain-language picture": [
+   "what schedulers can the supercomputer testing tool talk to"
+  ],
+  "Who actually uses it": [
+   "do other supercomputer centers use Oak Ridge's test tool"
+  ]
+ },
+ "ornl:deep-dives/olcf-test-harness-timing.md": {
+  "OLCF test harness: does activity line up with new machine launches? (discovery pass, accessed 2026-10-24)": [
+   "does work on the testing software pick up whenever a new supercomputer arrives"
+  ],
+  "Machine timeline (public sources)": [
+   "when did Summit shut down and when did Frontier open",
+   "what comes after the Frontier supercomputer"
+  ],
+  "What the commits show (dates and subject lines only, all branches)": [
+   "which years had the most work on the supercomputer test tool"
+  ]
+ },
+ "ornl:deep-dives/olcf-test-harness.md": {
+  "The short version": [
+   "how do you know a brand new supercomputer actually works right",
+   "a robot that builds, runs and checks science apps over and over"
+  ],
+  "Key terms": [
+   "what is the program that decides whose job runs next on a big computer"
+  ],
+  "One test, step by step": [
+   "what happens to one test from the list until it says pass or fail"
+  ],
+  "Where humans act": [
+   "who decides what counts as fast enough on a supercomputer test"
+  ],
+  "What it is not": [
+   "does the supercomputer test tool come with its own benchmark programs"
+  ],
+  "Life story (from the timing notes)": [
+   "why was the testing tool so quiet the year Summit opened"
+  ],
+  "What it teaches about how ORNL works": [
+   "what does testing a supercomputer teach about how labs work"
+  ],
+  "Student angle": [
+   "can I learn supercomputer operations without having a supercomputer"
+  ]
+ },
+ "ornl:deep-dives/sns-neutron-pipeline-connections.md": {
+  "Plain-language picture": [
+   "what messages get passed around after a neutron measurement finishes"
+  ],
+  "Who actually uses it": [
+   "which neutron data program do outside scientists actually use"
+  ]
+ },
+ "ornl:deep-dives/sns-neutron-pipeline-timing.md": {
+  "SNS neutron pipeline: does the revival line up with facility events? (discovery pass, accessed 2026-10-24)": [
+   "did a big machine upgrade cause the burst of neutron software work"
+  ],
+  "Facility timeline (public sources)": [
+   "how long was the neutron beam off for the power upgrade"
+  ],
+  "What the commits show (commit subjects and dates only, read from the public repos)": [
+   "what did the neutron software team modernize around 2020"
+  ]
+ },
+ "ornl:deep-dives/sns-neutron-pipeline.md": {
+  "The short version": [
+   "what happens to the data automatically once a neutron experiment ends"
+  ],
+  "Key terms": [
+   "what is event data and why are neutron files so big"
+  ],
+  "A neutron's data, step by step": [
+   "follow neutron hits from the detector all the way to a plot on a website"
+  ],
+  "Where humans act": [
+   "where do scientists still step in when data processing is automatic"
+  ],
+  "What it is not": [
+   "can anybody download the experiment data from the neutron lab"
+  ],
+  "Life story (summary)": [
+   "how old is the software behind the neutron experiments"
+  ],
+  "Who pays": [
+   "who pays for the neutron analysis software"
+  ],
+  "What it teaches about how ORNL works": [
+   "is most software at a big science facility just plumbing"
+  ],
+  "Student angle": [
+   "best part of the lab's code to study for servers and operations"
+  ],
+  "Claim boundary": [
+   "does every neutron instrument go through every step of the pipeline"
+  ]
+ },
+ "ornl:docs/autonomous-science.md": {
+  "Why a feedback loop matters": [
+   "what is the difference between an automatic experiment and one that learns as it goes"
+  ],
+  "One material, a published finding": [
+   "microscope that picks where to look next based on what it's unsure about"
+  ],
+  "A microscope twin, a real computer, and a boundary": [
+   "was the self driving microscope demo done on a real microscope or a virtual one"
+  ],
+  "Chemistry: preliminary results versus the larger ambition": [
+   "how much faster is a robot chemistry lab, does anyone really know"
+  ],
+  "What remains unknown": [
+   "do any labs run without scientists yet"
+  ]
+ },
+ "ornl:docs/facilities-instruments-roles.md": {
+  "Where work happens": [
+   "where at Oak Ridge do they work on new ways of manufacturing"
+  ],
+  "Instruments and the research questions they answer": [
+   "how can neutrons show stress hidden inside a metal part",
+   "which instrument watches metal change while it's being heated or bent"
+  ]
+ },
+ "ornl:docs/intersect-additive-story.md": {
+  "The question": [
+   "can a printer use its own temperature readings to leave less stress in the metal"
+  ],
+  "A related neutron result, without inventing the link": [
+   "have they really used neutrons to watch steel while it was being printed"
+  ],
+  "A software test with a simulated printer": [
+   "did the software demo use a real 3D printer or a pretend one"
+  ],
+  "What can a reader do safely?": [
+   "how do I tell a plan, a measurement and a simulation apart in science news"
+  ]
+ },
+ "ornl:docs/isotopes-and-hot-cells.md": {
+  "Why a neutron facility and a hot cell belong in the same story": [
+   "what is a shielded room for handling radioactive stuff used for"
+  ],
+  "Story 1: old medical material, a new medical supply": [
+   "old radium from hospitals gets turned into a new cancer medicine",
+   "what is an isotope good for"
+  ],
+  "Story 2: connecting reactor measurements, modeling and isotope research": [
+   "how do they check that isotope predictions match real reactor runs"
+  ],
+  "Story 3: heat for spacecraft is a different application": [
+   "where does the fuel for space probes come from",
+   "how does a spacecraft get electricity from something that just stays hot"
+  ],
+  "Stable isotopes and future facilities": [
+   "does Oak Ridge make gas used for lung scans",
+   "when will the new stable isotope building open"
+  ],
+  "Remaining questions and safe learning": [
+   "what don't we know about how much isotope material is being made now"
+  ]
+ },
+ "ornl:docs/public-research-guide.md": {
+  "The eight directorates: a starting map, not an organization chart": [
+   "what are the eight big science areas at Oak Ridge"
+  ],
+  "Connected story 1: can a print learn from measurement?": [
+   "can a 3D printer learn from measurements of its own parts"
+  ],
+  "Connected story 2: from neutron measurements to usable data": [
+   "who turns raw neutron measurements into something scientists can study"
+  ],
+  "Connected story 3: Cyberwheel is a research environment": [
+   "is the AI cyber defender protecting the lab's real network"
+  ],
+  "Connected story 4: autonomy still needs scientists": [
+   "does letting an algorithm choose the measurement replace the scientist"
+  ],
+  "Connected story 5: a reactor, isotopes and shielded processing": [
+   "material goes to the reactor and comes back to be purified, how does that work"
+  ],
+  "Safe optional ways to learn": [
+   "safe ways to learn about lab research without touching their systems"
+  ]
+ },
+ "ornl:docs/research-relationships.md": {
+  "How to use this index": [
+   "how should I read a table of links between research projects marked unknown"
+  ]
+ },
+ "ornl:lessons/engineering-patterns.md": {
+  "A1. Choreography through named queues, with a lane per tenant": [
+   "one busy customer keeps blocking everyone else in my job queue",
+   "how can programs hand work to each other without calling each other directly"
+  ],
+  "A2. Workers that police their own jobs": [
+   "users upload scripts to my server and some hang or eat all the memory",
+   "kill a runaway job and all the processes it started"
+  ],
+  "A3. A typed component chain with swappable tools (the \"fidelity ladder\")": [
+   "swap one tool for another without rewriting my whole pipeline",
+   "let me choose between a quick rough answer and a slow exact one"
+  ],
+  "A4. Capture provenance where the work already happens": [
+   "record what my program did without rewriting all of it",
+   "does logging every loop step slow things down too much"
+  ],
+  "B1. Acceptance testing as a loop with an exit-code contract": [
+   "script should tell me failed, wrong answer or too slow, not just error",
+   "how do you test something again and again until you trust it",
+   "do the special exit numbers for wrong answer and too slow really get treated differently"
+  ],
+  "B2. Pin the shared engine through a facility channel, then fence it with a facade": [
+   "upgrading one shared library broke several of our apps",
+   "keep a big messy library hidden behind one simple layer of my own"
+  ],
+  "C1. Factor once on the CPU, refactor many times on the GPU": [
+   "solving nearly the same big equations thousands of times, how to go faster",
+   "do the hard setup once on the CPU then repeat on the graphics card"
+  ],
+  "C2. One data layout knob for CPUs and GPUs (array-of-structs-of-arrays)": [
+   "how should I arrange particles in memory so both CPU and GPU are fast"
+  ],
+  "D1. Extend a mature solver, and add acceleration at the linear-algebra seam": [
+   "start from existing solver code instead of writing physics from scratch"
+  ],
+  "D2. A surrogate model that refuses to extrapolate": [
+   "my model gives confident nonsense on inputs it has never seen",
+   "make the program stop when an input is outside what the model learned"
+  ],
+  "D3. Small model plus curated expert data, and the evaluation trap": [
+   "can a small model trained on expert examples beat a big general one for coding",
+   "my chatbot test looks great, could the test questions be too easy"
+  ],
+  "D4. Spend compute where the signal is (adaptive tokenization)": [
+   "spend more effort only on the detailed parts of an image or field"
+  ],
+  "D5. One I/O API, transport chosen at run time": [
+   "switch between saving to a file and streaming live without changing code"
+  ],
+  "D6. Turn the loop inside out for the GPU (steps outer, tracks inner)": [
+   "code full of if statements runs badly on a graphics card, how to restructure it"
+  ],
+  "D7. Accelerate inside the incumbent framework instead of replacing it": [
+   "nobody will switch to my faster tool, how do I fit it into theirs"
+  ],
+  "D8. One geometry engine, shared across scientific fields": [
+   "one shape and geometry library used in totally different sciences"
+  ],
+  "Cross-cutting observations": [
+   "where do programmers write down why they built it that way"
+  ],
+  "Lookup: if you are building...": [
+   "I'm building a job queue, which real code should I read first"
+  ]
+ },
+ "ornl:lessons/how-ornl-works.md": {
+  "Lesson 1. Facility testing code wakes up with each new machine": [
+   "why does some code only get worked on when new hardware shows up"
+  ],
+  "Lesson 2. Quiet repos can still be widely used or cited": [
+   "if a code project looks abandoned could lots of people still use it"
+  ],
+  "Lesson 3. Big outside reach usually means shared, multi-institution ownership": [
+   "are the most popular lab tools made by just one lab"
+  ],
+  "Lesson 4. Code is handed down and reused across projects": [
+   "do lab projects start from scratch or build on older ones"
+  ],
+  "Lesson 5. Shared facilities act as hubs": [
+   "why do so many unrelated projects meet at the same buildings"
+  ],
+  "Lesson 6. Facility pipelines get rebuilt together": [
+   "all the neutron tools went quiet and came back together"
+  ],
+  "Lesson 7. Many projects rest on one or two people": [
+   "what happens to a project if only one person writes the code"
+  ],
+  "Lesson 8. Funding programs leave readable traces, and they line up with domains": [
+   "can you tell who paid for software by looking at public records"
+  ],
+  "Lesson 9. How code is released varies, and openness is not universal": [
+   "is all national lab code open source or is some of it locked"
+  ],
+  "Lesson 10. Good to learn from, harder to join (draft)": [
+   "can a beginner contribute to a national lab's open source project"
+  ]
+ },
+ "ornl:lessons/internship-plan.md": {
+  "The short answer": [
+   "how does a Tennessee student get an internship at Oak Ridge",
+   "what should I learn first if I want to work at a national lab"
+  ],
+  "Which door is open to you": [
+   "is there a paid summer program at the lab for high school kids",
+   "what grades do I need for a community college internship at the lab",
+   "when is the deadline for next summer's lab internships"
+  ],
+  "What ORNL asks for, counted": [
+   "what skills show up most in the lab's computer job ads"
+  ],
+  "The plan: six skills, one project each": [
+   "give me projects in order to get ready for a lab internship",
+   "how do I know when my linux practice project is done"
+  ],
+  "The application": [
+   "is it okay to email a researcher after applying"
+  ],
+  "Practice that counts elsewhere": [
+   "can high schoolers enter the energy department's hacking contest"
+  ],
+  "What we couldn't settle": [
+   "what are my odds of getting picked for the internship"
+  ]
+ },
+ "ornl:projects/3dthesis.md": {
+  "3DThesis (3D THErmal Simulation Software)": [
+   "is the fast laser heat calculator free to use and where is it"
+  ],
+  "Plain-language walkthrough": [
+   "how hot does the metal get as the laser moves during printing",
+   "fast way to estimate heat in a printed part without simulating every tiny cell"
+  ],
+  "How it works": [
+   "can the quick heat calculator run on several machines at once"
+  ],
+  "How the project is organized": [
+   "what example cases come with the fast heat program"
+  ],
+  "Who uses it / why it matters": [
+   "did anybody use the quick heat model on real printed parts"
+  ]
+ },
+ "ornl:projects/adamantine.md": {
+  "Plain-language walkthrough": [
+   "why do 3D printed parts warp as they cool",
+   "simulate the heat and the bending of a part while it prints"
+  ],
+  "How it works": [
+   "can a print simulation correct itself with live sensor readings"
+  ],
+  "How the project is organized": [
+   "what is in the source folders of the print warping simulator"
+  ],
+  "Who uses it / why it matters": [
+   "what kinds of 3D printing does the warping simulator work for"
+  ]
+ },
+ "ornl:projects/additivefoam.md": {
+  "Plain-language walkthrough": [
+   "how does liquid metal swirl around under a printing laser",
+   "simulate the melted puddle using a free fluid flow toolkit"
+  ],
+  "How it works": [
+   "what changed in version two of the melt pool simulator"
+  ],
+  "How the project is organized": [
+   "what languages is the melt pool simulator written in"
+  ],
+  "Who uses it / why it matters": [
+   "did the simulated metal grains match the real printed steel"
+  ]
+ },
+ "ornl:projects/adios2.md": {
+  "Walkthrough (plain language)": [
+   "my simulation spends all its time saving files",
+   "send data straight from one running program into another without files"
+  ],
+  "What it is (plain English, 2-4 sentences)": [
+   "one library that can save, stream or compress science data"
+  ],
+  "How it works (plain English, no jargon without definition)": [
+   "how does each process say which piece of a big array it owns"
+  ],
+  "Who uses it / why it matters": [
+   "which well known programs use this data writing library"
+  ],
+  "What stands out": [
+   "change where the data goes at run time without a code rewrite"
+  ],
+  "Reusable ideas [INFERRED]": [
+   "what should a program do when an optional plugin was not compiled in",
+   "missing file makes a parallel job hang, how do you make them all fail together"
+  ],
+  "Ten questions (GOAL.md)": [
+   "who funds the supercomputer data writing library and who is it for"
+  ],
+  "Study notes (moved from the software engineering atlas, 2026-12-22)": [
+   "can I try the lab's big data writing library on my own laptop"
+  ]
+ },
+ "ornl:projects/akatosh.md": {
+  "Walkthrough": [
+   "security alarm goes off thousands of times a day, which ones are real",
+   "compare a computer before and after an alarm to see what changed"
+  ],
+  "What it is (plain English, 2-4 sentences)": [
+   "can you go back and look at how a computer was at an earlier moment"
+  ],
+  "How it works (plain English, no jargon without definition)": [
+   "what steps happen between a break in alarm and a report for the admin"
+  ],
+  "Who uses it / why it matters": [
+   "why are false alarms such a headache for security teams"
+  ],
+  "What stands out": [
+   "easy security idea for students, snapshot then compare"
+  ]
+ },
+ "ornl:projects/autobem.md": {
+  "Plain-language walkthrough": [
+   "which buildings in a city would save the most energy if we fixed them up",
+   "energy model for every building in the whole country"
+  ],
+  "What it is": [
+   "what does a digital twin of a building tell you"
+  ],
+  "How it works": [
+   "how can you guess a building's energy use from just a map",
+   "how do they simulate a million buildings so quickly"
+  ],
+  "Who uses it / why it matters": [
+   "has anyone mapped pollution from every building in Phoenix"
+  ]
+ },
+ "ornl:projects/cabana.md": {
+  "Plain-language walkthrough": [
+   "toolkit for simulating millions of moving particles on any graphics card"
+  ],
+  "How it works": [
+   "how do you store lots of particles so memory access stays fast"
+  ],
+  "How the project is organized": [
+   "does the particle library have step by step tutorials"
+  ],
+  "Who uses it / why it matters": [
+   "why shouldn't every lab team write its own particle code"
+  ]
+ },
+ "ornl:projects/can-d.md": {
+  "Walkthrough": [
+   "how do I figure out what the secret codes in my car's data mean",
+   "find speed and engine numbers in raw car messages without the maker's help",
+   "what does CAN-D output and can I get the code"
+  ],
+  "What it is (plain English, 2-4 sentences)": [
+   "how many ways could one car message be split up",
+   "did the car decoder work on many different cars"
+  ],
+  "How it works (plain English, no jargon without definition)": [
+   "how does it guess where each number starts and ends in a car message"
+  ],
+  "Who uses it / why it matters": [
+   "why do you have to decode car data before you can protect it"
+  ],
+  "What stands out": [
+   "free tools to try decoding my own car's messages"
+  ]
+ },
+ "ornl:projects/can-online-ids-benchmark.md": {
+  "Walkthrough": [
+   "spot an attacker copying a car computer's rhythm while data is still streaming"
+  ],
+  "How the project is organized": [
+   "what is missing from the public code of the live car detector study"
+  ],
+  "What we measured": [
+   "does the live car detector score just as well when nothing is wrong"
+  ]
+ },
+ "ornl:projects/can-signal-clustering-masquerade.md": {
+  "Walkthrough": [
+   "how can you tell from a whole recording that someone faked the speed signal"
+  ],
+  "What it is (plain English, 2-4 sentences)": [
+   "look at how a car's signals move together instead of when they arrive"
+  ],
+  "What stands out": [
+   "someone rebuilt the signal similarity detector, did it work"
+  ]
+ },
+ "ornl:projects/can-time-ids-benchmark.md": {
+  "Walkthrough": [
+   "catch extra fake messages in a car because the rhythm is off"
+  ],
+  "How the project is organized": [
+   "does the car timing study have tests or fixed package versions"
+  ],
+  "What we measured": [
+   "what do simple timing alarms catch and what do they totally miss"
+  ]
+ },
+ "ornl:projects/celeritas.md": {
+  "Walkthrough (plain language)": [
+   "simulate particles flying through a detector much faster",
+   "physics labs will have way more collisions soon, how will computers keep up"
+  ],
+  "What it is (plain English, 2-4 sentences)": [
+   "can a graphics card take over part of an old particle simulation"
+  ],
+  "How it works (plain English, no jargon without definition)": [
+   "what are the layers inside the GPU particle simulator"
+  ],
+  "Who uses it / why it matters": [
+   "which physics experiments are the GPU particle code aimed at"
+  ],
+  "What stands out": [
+   "do the online tests really run on graphics cards or just compile"
+  ],
+  "Reusable ideas [INFERRED]": [
+   "restructure a loop so every item does the same step at once",
+   "let users slot their own steps into an ordered pipeline"
+  ],
+  "Ten questions (GOAL.md)": [
+   "who pays for faster particle physics simulation"
+  ]
+ },
+ "ornl:projects/chathpc.md": {
+  "Walkthrough (plain language)": [
+   "big chatbots give wrong answers about rare coding libraries, what can I do",
+   "train a small model to be an expert on one library"
+  ],
+  "What it is (plain English, 2-4 sentences)": [
+   "which parts of the coding assistant research are public"
+  ],
+  "How it works (plain English, no jargon without definition)": [
+   "what are the steps for fine tuning a code model from a config file"
+  ],
+  "How the project is organized": [
+   "where are the training scripts and tests in the coding assistant repo"
+  ],
+  "Who uses it / why it matters": [
+   "can I pip install the lab's coding assistant builder"
+  ],
+  "What stands out": [
+   "how many test questions were behind the coding assistant's score"
+  ],
+  "Reusable ideas [INFERRED]": [
+   "how should I compare my fine tuned model fairly with the original"
+  ],
+  "Ten questions (GOAL.md)": [
+   "who is the lab's narrow coding assistant for"
+  ]
+ },
+ "ornl:projects/cyberwheel.md": {
+  "What it is (plain English, 2-4 sentences)": [
+   "AI hacker and AI guard play against each other over and over"
+  ],
+  "How it works (plain English, no jargon without definition)": [
+   "what are fake computers that lure attackers for",
+   "how do I describe a pretend network for the AI to defend"
+  ],
+  "How the project is organized (repo structure, languages, build, maintainers/org unit, release cadence)": [
+   "which python version does the AI defense game need"
+  ],
+  "Who uses it / why it matters": [
+   "fun project to learn attack and defense and machine learning together"
+  ],
+  "Cyberwheel": [
+   "can I copy and change the AI cyber defense game, what is its license"
+  ]
+ },
+ "ornl:projects/data-workflow.md": {
+  "What it is (plain English, 2-4 sentences)": [
+   "where do scientists check if their neutron run finished processing"
+  ],
+  "How it works (plain English, no jargon without definition)": [
+   "how do the parts of the neutron workflow talk without calling each other"
+  ],
+  "How the project is organized (repo structure, languages, build, maintainers/org unit, release cadence)": [
+   "what web framework and languages run the neutron status website"
+  ],
+  "Who uses it / why it matters": [
+   "real example of message queues and a monitoring website for a student"
+  ]
+ },
+ "ornl:projects/datafed.md": {
+  "What it is (plain English, 2-4 sentences)": [
+   "my team's data is scattered over many sites and nobody can find anything",
+   "one catalog for files stored at different labs"
+  ],
+  "How it works (plain English, no jargon without definition)": [
+   "does the data catalog hold the real files or just descriptions",
+   "how do huge files get moved between labs"
+  ],
+  "How the project is organized (repo structure, languages, build, maintainers/org unit, release cadence)": [
+   "what is the scientific data catalog written in"
+  ],
+  "Who uses it / why it matters": [
+   "who needs to track data across experiments and simulations in different places"
+  ]
+ },
+ "ornl:projects/daymet.md": {
+  "What it is (plain English, 2-4 sentences)": [
+   "what was the weather on a day in 1985 at a place with no weather station",
+   "daily temperature and rain for every square kilometer of North America"
+  ],
+  "How it works (plain English, no jargon without definition)": [
+   "how do you estimate weather between stations"
+  ],
+  "How the project is organized (repo structure, languages, build, maintainers/org unit, release cadence)": [
+   "script to download daily weather for a list of coordinates"
+  ],
+  "Who uses it / why it matters": [
+   "who uses past daily weather estimates"
+  ]
+ },
+ "ornl:projects/dedfoam.md": {
+  "Walkthrough (plain language)": [
+   "printing metal by blowing powder into a laser, how much powder sticks"
+  ],
+  "What it is (plain English, 2-4 sentences)": [
+   "simulate powder flying into a melted metal spot"
+  ],
+  "How it works (plain English, no jargon without definition)": [
+   "how does the blown powder simulator treat each step of the process"
+  ],
+  "Who uses it / why it matters": [
+   "has anyone outside the lab cited the blown powder simulator"
+  ],
+  "What stands out": [
+   "code appeared all at once with only two commits, what does that mean"
+  ],
+  "Reusable ideas [INFERRED]": [
+   "easiest first step to move an old simulation onto a graphics card"
+  ]
+ },
+ "ornl:projects/django-remote-submission.md": {
+  "Walkthrough (plain language)": [
+   "start a long job on another computer from my website and watch the log live",
+   "website freezes while a slow script runs on a server"
+  ],
+  "What it is (plain English, 2-4 sentences)": [
+   "small Django package to run a script on a server and save the results"
+  ],
+  "How it works (plain English, no jargon without definition)": [
+   "how can a web app set up passwordless login on a remote machine"
+  ],
+  "Who uses it / why it matters": [
+   "which instrument used the run it from a web page tool"
+  ],
+  "What stands out": [
+   "good code to study for how a website handles passwords and keys"
+  ]
+ },
+ "ornl:projects/e3sm-elm.md": {
+  "What it is (plain English, 2-4 sentences)": [
+   "which climate model does the energy department make",
+   "what happens to water, plants and carbon in soil in a climate model"
+  ],
+  "What exactly is ORNL's part?": [
+   "what does Oak Ridge actually contribute to the big climate model"
+  ],
+  "How it works (plain English, no jargon without definition)": [
+   "how does a climate model handle a square that is half forest and half city"
+  ],
+  "How the project is organized (repo structure, languages, build, maintainers/org unit, release cadence)": [
+   "is the climate land model written in Fortran"
+  ],
+  "Who uses it / why it matters": [
+   "why does the ground matter so much for predicting climate"
+  ]
+ },
+ "ornl:projects/energyplus.md": {
+  "Plain-language walkthrough": [
+   "how much heating and cooling will a building need before it's built"
+  ],
+  "What it is": [
+   "will adding insulation or a heat pump lower my power bill, simulate it"
+  ],
+  "How it works": [
+   "what files do I need to simulate a building's energy use"
+  ],
+  "How the project is organized": [
+   "how often does the building energy program get a new version"
+  ],
+  "Who uses it / why it matters": [
+   "where can I ask questions about building energy simulation"
+  ]
+ },
+ "ornl:projects/exago.md": {
+  "Plain-language walkthrough": [
+   "how do power companies decide which plants to turn up at the lowest cost",
+   "how do you plan so one broken line doesn't cause a blackout"
+  ],
+  "How it works": [
+   "which tool handles uncertain wind or outages when planning the grid"
+  ],
+  "How the project is organized": [
+   "where are the example grids and notebooks in the grid optimizer"
+  ],
+  "Who uses it / why it matters": [
+   "why would planning a power grid need a supercomputer"
+  ]
+ },
+ "ornl:projects/exatn.md": {
+  "Plain-language walkthrough": [
+   "array is way too big to store, break it into small connected pieces",
+   "what is a tensor network in simple words"
+  ],
+  "How it works": [
+   "how does the big tensor library plan and run its calculations"
+  ],
+  "Who uses it / why it matters": [
+   "how do normal supercomputers pretend to be quantum computers"
+  ]
+ },
+ "ornl:projects/far3d.md": {
+  "Walkthrough": [
+   "will fast particles make the plasma in a fusion reactor wobble"
+  ],
+  "What it is (plain English, 2-4 sentences)": [
+   "quick code to check if waves in fusion plasma will grow"
+  ],
+  "How it works (plain English, no jargon without definition)": [
+   "what inputs does the plasma stability code need before running"
+  ],
+  "Who uses it / why it matters": [
+   "which fusion machines have been studied with the fast particle code"
+  ],
+  "What stands out": [
+   "license says one thing in the manual and another in the code"
+  ]
+ },
+ "ornl:projects/finch.md": {
+  "Plain-language walkthrough": [
+   "split a metal part into little cubes and update the temperature of each"
+  ],
+  "How it works": [
+   "one heat program that runs on both CPUs and different graphics cards"
+  ],
+  "How the project is organized": [
+   "what do I need installed to build the grid heat simulator"
+  ],
+  "Who uses it / why it matters": [
+   "which grain growth study used the fast grid heat model"
+  ]
+ },
+ "ornl:projects/fixs.md": {
+  "Plain-language walkthrough": [
+   "test a self driving car controller in fake traffic before the real road"
+  ],
+  "What it is": [
+   "mix a real car or controller board with a simulated world"
+  ],
+  "How it works": [
+   "which driving simulators can be connected together in one test"
+  ],
+  "Who uses it / why it matters": [
+   "could hackers mess with a test that mixes real cars and simulators"
+  ]
+ },
+ "ornl:projects/flowcept.md": {
+  "Plain-language walkthrough": [
+   "keep a history of what my AI job ran, with what data and how long it took",
+   "can't remember which settings made which result"
+  ],
+  "How it works": [
+   "how does the run recorder avoid slowing down my job"
+  ],
+  "How the project is organized": [
+   "which databases and brokers can I start with docker for the run recorder"
+  ],
+  "Who uses it / why it matters": [
+   "has the run history tool been used in a real science demo"
+  ]
+ },
+ "ornl:projects/gauntlet.md": {
+  "Plain-language walkthrough": [
+   "tell houses from warehouses using only their outline on a map"
+  ],
+  "What it is": [
+   "how can a building's shape and neighbors be turned into numbers"
+  ],
+  "How it works": [
+   "score how round or odd a building shape is"
+  ],
+  "Who uses it / why it matters": [
+   "estimate which buildings are homes when planning for a hurricane"
+  ]
+ },
+ "ornl:projects/gedi-tutorials.md": {
+  "Plain-language walkthrough": [
+   "how do I download and use NASA forest height data from the space station",
+   "beginner notebooks for satellite laser data about trees"
+  ],
+  "How it works": [
+   "notebook that combines space laser tree data with another satellite and field measurements"
+  ],
+  "Who uses it / why it matters": [
+   "who learns from the space laser forest notebooks"
+  ],
+  "What stands out": [
+   "why would a set of lessons get more stars than real software"
+  ]
+ },
+ "ornl:projects/gitr.md": {
+  "Plain-language walkthrough": [
+   "where do atoms go after hot plasma knocks them off a reactor wall"
+  ],
+  "What it is": [
+   "how long will the walls of a fusion reactor last"
+  ],
+  "How it works": [
+   "how can you simulate a few stray atoms without simulating all the plasma"
+  ],
+  "How the project is organized": [
+   "is it easier to install the reactor wall simulator with containers"
+  ]
+ },
+ "ornl:projects/gridkit.md": {
+  "Plain-language walkthrough": [
+   "what happens to the power grid in the seconds after a line is hit"
+  ],
+  "How it works": [
+   "simulate generators, solar inverters and small microgrids in one toolkit"
+  ],
+  "How the project is organized": [
+   "where are example cases in the grid simulator repo"
+  ],
+  "Who uses it / why it matters": [
+   "does more solar and wind make the grid less stable"
+  ]
+ },
+ "ornl:projects/heartbeat-malware.md": {
+  "Walkthrough": [
+   "can you catch a virus by watching how much electricity the computer uses",
+   "malware can lie to antivirus but can it lie to a power meter"
+  ],
+  "What it is (plain English, 2-4 sentences)": [
+   "clues a computer leaks without meaning to, like power or heat"
+  ],
+  "How it works (plain English, no jargon without definition)": [
+   "how do you make a power use baseline to compare a computer against"
+  ],
+  "Who uses it / why it matters": [
+   "why check a computer from the outside if the system is infected"
+  ],
+  "Ten questions (GOAL.md)": [
+   "who funded the malware by power draw research"
+  ]
+ },
+ "ornl:projects/hecbench.md": {
+  "Plain-language walkthrough": [
+   "same small program written for NVIDIA, AMD and Intel graphics cards"
+  ],
+  "How it works": [
+   "how many different benchmarks are in the GPU collection"
+  ],
+  "How the project is organized": [
+   "is there a command line tool to run the GPU benchmark collection"
+  ],
+  "Who uses it / why it matters": [
+   "how do labs check a new graphics card before trusting it with science"
+  ]
+ },
+ "ornl:projects/hydragnn.md": {
+  "What it is (plain English, 2-4 sentences)": [
+   "AI that predicts what a molecule will do from its atoms and bonds"
+  ],
+  "How it works (plain English, no jargon without definition)": [
+   "how is a chemistry dataset turned into dots and lines for AI"
+  ],
+  "How the project is organized (repo structure, languages, build, maintainers/org unit, release cadence)": [
+   "does the molecule AI toolkit come with ready made dataset examples"
+  ],
+  "Who uses it / why it matters": [
+   "skip slow lab simulations when looking for new battery materials"
+  ]
+ },
+ "ornl:projects/hydrofleetintel.md": {
+  "Walkthrough (plain language)": [
+   "how old are the parts in a dam and which ones keep breaking"
+  ],
+  "What it is (plain English, 2-4 sentences)": [
+   "try a hydropower dashboard with fake data"
+  ],
+  "How it works (plain English, no jargon without definition)": [
+   "example of a python backend and a web frontend started with docker"
+  ],
+  "What stands out": [
+   "how can I share a tool when the real data is private",
+   "where is a breakdown of all the parts in a hydropower plant"
+  ]
+ },
+ "ornl:projects/hyperion.md": {
+  "Walkthrough": [
+   "what does this exe file really do if I don't have the source code"
+  ],
+  "What it is (plain English, 2-4 sentences)": [
+   "understand a program's behavior from only the compiled version"
+  ],
+  "How it works (plain English, no jargon without definition)": [
+   "what are the steps from a compiled program to a list of its behaviors"
+  ],
+  "What stands out": [
+   "why is there so little public info about the lab's program analyzer"
+  ]
+ },
+ "ornl:projects/iris.md": {
+  "Plain-language walkthrough": [
+   "computer has several kinds of chips, who decides which one does the work"
+  ],
+  "How it works": [
+   "split a program into tasks that wait for each other's data",
+   "what types of processors can the mixed chip scheduler talk to"
+  ],
+  "Who uses it / why it matters": [
+   "is it risky for a program to load outside libraries while it is running"
+  ]
+ },
+ "ornl:projects/korc.md": {
+  "Plain-language walkthrough": [
+   "super fast electrons escape inside a fusion machine, how do you track them"
+  ],
+  "How it works": [
+   "how is a big Fortran physics code split into modules"
+  ],
+  "Who uses it / why it matters": [
+   "why are runaway electrons dangerous for a fusion reactor"
+  ]
+ },
+ "ornl:projects/landscan.md": {
+  "LandScan": [
+   "does the world population map come with code I can download"
+  ],
+  "Plain-language walkthrough": [
+   "how many people are really in an area during a disaster, not just who lives there"
+  ],
+  "What it is": [
+   "map of the world showing how many people are in each small square"
+  ],
+  "How it works": [
+   "why count where people are during the day instead of where they sleep"
+  ],
+  "Who uses it / why it matters": [
+   "can students use the global population map for free"
+  ]
+ },
+ "ornl:projects/live-data-server.md": {
+  "Plain-language walkthrough": [
+   "let scientists see plots from their experiment in a browser while it runs"
+  ],
+  "How it works": [
+   "small Django app that stores plots, what tables does it need"
+  ],
+  "Who uses it / why it matters": [
+   "simple real web service to study for safe uploads and logins"
+  ]
+ },
+ "ornl:projects/mantid.md": {
+  "What it is (plain English, 2-4 sentences)": [
+   "turn raw neutron detector counts into something a scientist can use"
+  ],
+  "How it works (plain English, no jargon without definition)": [
+   "chain small named processing steps together to clean up experiment data"
+  ],
+  "Who uses it / why it matters": [
+   "do different neutron labs around the world share the same software"
+  ],
+  "Mantid": [
+   "is the main neutron analysis program free and open source"
+  ]
+ },
+ "ornl:projects/matey.md": {
+  "Walkthrough (plain language)": [
+   "train one AI on many physics simulations and then tune it for a new one",
+   "AI that predicts how a swirling fluid will change over time"
+  ],
+  "What it is (plain English, 2-4 sentences)": [
+   "what model types come in the lab's physics prediction codebase"
+  ],
+  "How it works (plain English, no jargon without definition)": [
+   "how does one training run mix many different simulation datasets"
+  ],
+  "Who uses it / why it matters": [
+   "has anyone outside the lab used the physics foundation model code"
+  ],
+  "What stands out": [
+   "did summer interns help build the lab's physics AI"
+  ],
+  "Reusable ideas [INFERRED]": [
+   "cheap trick to give an AI more tokens where the picture is busy",
+   "register many weird data formats behind one common interface"
+  ]
+ },
+ "ornl:projects/matris.md": {
+  "Plain-language walkthrough": [
+   "matrix math library that picks the CPU or graphics card while running"
+  ],
+  "How it works": [
+   "how do pieces of a big matrix get assigned to different chips"
+  ],
+  "Who uses it / why it matters": [
+   "why let a program choose between NVIDIA and AMD math libraries for each task"
+  ]
+ },
+ "ornl:projects/mind-the-gap.md": {
+  "Walkthrough (plain language)": [
+   "find places where buildings are missing from a map, not from the ground"
+  ],
+  "What it is (plain English, 2-4 sentences)": [
+   "building map has rectangular blank spots, what caused them"
+  ],
+  "How it works (plain English, no jargon without definition)": [
+   "python packages for working with building outlines and map data"
+  ],
+  "Who uses it / why it matters": [
+   "who would need to check a building map for holes"
+  ],
+  "What stands out": [
+   "do agencies outside the energy department pay the lab for map tools"
+  ]
+ },
+ "ornl:projects/molten-salt-database.md": {
+  "Walkthrough": [
+   "where do I find melting points and thickness of melted salts for reactors"
+  ],
+  "What it is (plain English, 2-4 sentences)": [
+   "who supports the reference data on reactor salts"
+  ],
+  "How it works (plain English, no jargon without definition)": [
+   "how do I get access to the molten salt data files"
+  ],
+  "Who uses it / why it matters": [
+   "why did four chemistry tests fail when I built the program myself"
+  ],
+  "What stands out": [
+   "if something says public use can I just download it"
+  ]
+ },
+ "ornl:projects/myna.md": {
+  "What it is (plain English, 2-4 sentences)": [
+   "connect records from a real 3D print to a simulation of that same print"
+  ],
+  "How it works (plain English, no jargon without definition)": [
+   "write one config file and have all the print simulations set up and run"
+  ],
+  "Who uses it / why it matters": [
+   "did the automated print simulations agree with measured metal grains"
+  ]
+ },
+ "ornl:projects/olcf-test-harness.md": {
+  "OLCF Test Harness (OTH)": [
+   "where are sample tests for the lab's supercomputer checker"
+  ],
+  "What it is (plain English, 2-4 sentences)": [
+   "automatically build science programs, run them and check the answers on a supercomputer"
+  ],
+  "How it works (plain English, no jargon without definition)": [
+   "what three scripts does each supercomputer test need",
+   "how do I keep a test running again and again until I stop it"
+  ],
+  "Who uses it / why it matters": [
+   "catch broken hardware after an upgrade before users notice"
+  ]
+ },
+ "ornl:projects/olcf-user-docs.md": {
+  "Plain-language walkthrough": [
+   "where does the public manual for the Frontier supercomputer come from"
+  ],
+  "How it works": [
+   "which topics and machines are covered in the supercomputer user guides"
+  ],
+  "Who uses it / why it matters": [
+   "who reads the supercomputer manual and why do so many people copy it"
+  ],
+  "What stands out": [
+   "docs have no license file, am I allowed to reuse them"
+  ],
+  "Study notes (moved from the software engineering atlas, 2026-12-22)": [
+   "free reading to learn how people run jobs on a real supercomputer"
+  ]
+ },
+ "ornl:projects/olm.md": {
+  "Walkthrough (plain language)": [
+   "tool that builds and checks data tables for used nuclear fuel calculations"
+  ],
+  "What it is (plain English, 2-4 sentences)": [
+   "is there any open code around the lab's licensed nuclear software"
+  ],
+  "Getting it running on a Mac (focus asked by the lead)": [
+   "which Python version should I use for the nuclear library helper on a Mac"
+  ],
+  "Who uses it / why it matters": [
+   "who needs custom data libraries for storing or shipping used fuel"
+  ],
+  "What stands out": [
+   "package installs but is missing dependencies, could that be my first contribution"
+  ]
+ },
+ "ornl:projects/oncat.md": {
+  "ONCat (ORNL Neutron Catalog)": [
+   "is the neutron data catalog's own code public"
+  ],
+  "Plain-language walkthrough": [
+   "how do scientists search for old neutron experiment data"
+  ],
+  "How it works (public client only)": [
+   "is there a Python client for the neutron catalog and what can it look up"
+  ],
+  "Who uses it / why it matters": [
+   "service with a public front door but private data, where should I stop looking"
+  ]
+ },
+ "ornl:projects/post-processing-agent.md": {
+  "Plain-language walkthrough": [
+   "clean up experiment files automatically every time a measurement ends"
+  ],
+  "What it is": [
+   "is there an older version of the automatic neutron data processor"
+  ],
+  "How it works": [
+   "program that waits for messages in a queue and starts the right job"
+  ],
+  "Who uses it / why it matters": [
+   "real world example of an event driven system for a student to study"
+  ]
+ },
+ "ornl:projects/profugus.md": {
+  "Walkthrough": [
+   "open copy of the math inside an export controlled reactor code"
+  ],
+  "What it is (plain English, 2-4 sentences)": [
+   "what is a mini app and why do labs make them"
+  ],
+  "How it works (plain English, no jargon without definition)": [
+   "what do I have to install before building the open reactor mini app"
+  ],
+  "Who uses it / why it matters": [
+   "what research projects used the open reactor test bed"
+  ],
+  "How it relates to Shift (public sources only)": [
+   "how is the open mini app related to the big locked particle code"
+  ],
+  "What stands out": [
+   "how can a lab share algorithms when the full program can't be released"
+  ]
+ },
+ "ornl:projects/pyrs.md": {
+  "Plain-language walkthrough": [
+   "map the hidden stress locked inside a welded metal part"
+  ],
+  "How it works": [
+   "which parts of the stress mapping program handle calibration and peak fitting"
+  ],
+  "Who uses it / why it matters": [
+   "why do people care about leftover stress in welded or 3D printed parts"
+  ]
+ },
+ "ornl:projects/qiree.md": {
+  "QIR-EE (QIR Execution Engine)": [
+   "does the quantum program runner have finished documentation"
+  ],
+  "Plain-language walkthrough": [
+   "run the same quantum program on a simulator or a real quantum computer"
+  ],
+  "How it works": [
+   "which simulators and quantum machines can the quantum runner use"
+  ],
+  "Who uses it / why it matters": [
+   "why is it hard to run one quantum program on different companies' machines"
+  ]
+ },
+ "ornl:projects/real-twin.md": {
+  "Plain-language walkthrough": [
+   "make a simulated copy of real roads without building it all by hand"
+  ],
+  "What it is": [
+   "test self driving cars on a virtual copy of real streets"
+  ],
+  "How it works": [
+   "traffic simulation that follows every single car and its lane changes"
+  ],
+  "Who uses it / why it matters": [
+   "same traffic test in three simulators, how do I know which to believe"
+  ]
+ },
+ "ornl:projects/resolve.md": {
+  "Plain-language walkthrough": [
+   "solve giant sets of equations without moving data off the graphics card"
+  ],
+  "How it works": [
+   "which direct and iterative solvers are in the GPU equation library"
+  ],
+  "Who uses it / why it matters": [
+   "why is copying data back and forth a problem on GPU supercomputers"
+  ]
+ },
+ "ornl:projects/roof-savings-calculator.md": {
+  "Plain-language walkthrough": [
+   "will a white roof or more attic insulation save me money"
+  ],
+  "What it is": [
+   "what is a cool roof and what else can lower attic heat"
+  ],
+  "How it works": [
+   "what details about my house does the roof calculator ask for"
+  ],
+  "Who uses it / why it matters": [
+   "could a reflective roof raise my heating bill in a cold place"
+  ]
+ },
+ "ornl:projects/scale.md": {
+  "SCALE": [
+   "is the lab's nuclear safety software open source"
+  ],
+  "Plain-language walkthrough": [
+   "how do engineers prove a fuel container is safe before using it"
+  ],
+  "What it is": [
+   "who pays for the software used to check nuclear safety"
+  ],
+  "How it works": [
+   "what four kinds of nuclear problems does the safety software handle"
+  ],
+  "Who uses it / why it matters": [
+   "do regulators and companies use the lab's nuclear safety program"
+  ]
+ },
+ "ornl:projects/shift-exnihilo.md": {
+  "Plain-language walkthrough": [
+   "follow huge numbers of random neutrons on a supercomputer"
+  ],
+  "What it is": [
+   "can the same neutron tracking code run on a laptop and a supercomputer"
+  ],
+  "How it works": [
+   "why does simulating more random particles give a less noisy answer"
+  ],
+  "Who uses it / why it matters": [
+   "is the newer neutron code faster than the old one on many cores"
+  ]
+ },
+ "ornl:projects/situ.md": {
+  "Plain-language walkthrough": [
+   "score security events by how weird they are and say why"
+  ],
+  "What it is": [
+   "tool that tells an analyst why some network activity looks strange"
+  ],
+  "How it works": [
+   "catch a brand new attack that antivirus has no pattern for"
+  ],
+  "Who uses it / why it matters": [
+   "was the weird event detector ever used for real"
+  ]
+ },
+ "ornl:projects/snapred.md": {
+  "Plain-language walkthrough": [
+   "desktop app that turns raw neutron detector data into clean patterns"
+  ],
+  "How it works": [
+   "code that names its parts after recipes, groceries and a sous chef"
+  ],
+  "Who uses it / why it matters": [
+   "scientists only get a few days on the machine, how do they get results fast"
+  ]
+ },
+ "ornl:projects/stor4build.md": {
+  "Walkthrough": [
+   "make ice at night to cool a building in the afternoon"
+  ],
+  "What it is (plain English, 2-4 sentences)": [
+   "who made the package for testing heat and cold storage in buildings"
+  ],
+  "How it works (plain English, no jargon without definition)": [
+   "steps to add ice storage to a standard building model and simulate it"
+  ],
+  "Who uses it / why it matters": [
+   "is storing cold a cheap way to cut a building's peak power"
+  ],
+  "What stands out": [
+   "what does a well tested research package look like compared to a code dump"
+  ]
+ },
+ "ornl:projects/tasmanian.md": {
+  "Plain-language walkthrough": [
+   "my simulation takes hours, can I build a quick stand in for it",
+   "which input settings best explain the data I measured"
+  ],
+  "How it works": [
+   "what kinds of grids can I pick when approximating a function"
+  ],
+  "Who uses it / why it matters": [
+   "how do people put a plus or minus on a simulation result"
+  ]
+ },
+ "ornl:projects/tasqc.md": {
+  "Walkthrough": [
+   "someone fakes the GPS time that power grid sensors rely on",
+   "use quantum physics to protect the power grid's clocks"
+  ],
+  "What it is (plain English, 2-4 sentences)": [
+   "small server that hands out secret keys to other programs over the web"
+  ],
+  "How it works (plain English, no jargon without definition)": [
+   "how does the quantum key server load and queue its keys"
+  ],
+  "Who uses it / why it matters": [
+   "did anything come after the lab's early quantum key code"
+  ],
+  "What stands out": [
+   "what security shortcuts make a demo unsafe for real use"
+  ]
+ },
+ "ornl:projects/tesvis-modis.md": {
+  "What it is (plain English, 2-4 sentences)": [
+   "get satellite data for just one small field instead of a giant file"
+  ],
+  "How it works (plain English, no jargon without definition)": [
+   "which satellites and measurements can I pull for a single spot"
+  ],
+  "Who uses it / why it matters": [
+   "free science web API I can practice calling without logging in"
+  ]
+ },
+ "ornl:projects/thermochimica.md": {
+  "Walkthrough (plain language)": [
+   "predict what a hot mix of chemicals turns into"
+  ],
+  "What it is (plain English, 2-4 sentences)": [
+   "if I heat an alloy to a certain temperature will it melt or change form"
+  ],
+  "How it works (plain English, no jargon without definition)": [
+   "how do I give the chemistry library my elements, temperature and pressure"
+  ],
+  "Running it on a Mac": [
+   "build a Fortran chemistry program on a Mac mini"
+  ],
+  "Who uses it / why it matters": [
+   "what bigger nuclear programs use the free chemistry library"
+  ],
+  "What stands out": [
+   "which lab code is realistic for a student to build at home"
+  ]
+ },
+ "ornl:projects/tnqvm.md": {
+  "Plain-language walkthrough": [
+   "run a quantum program on a normal computer by simulating it"
+  ],
+  "How it works": [
+   "how does the quantum simulator plug in different math back ends"
+  ],
+  "Who uses it / why it matters": [
+   "how do the lab's three quantum software projects fit together"
+  ]
+ },
+ "ornl:projects/transform-library.md": {
+  "TRANSFORM (TRANsient Simulation Framework of Reconfigurable Models)": [
+   "did the power plant modeling library move to a new home"
+  ],
+  "Walkthrough": [
+   "what happens to temperatures in a power plant when a pump trips"
+  ],
+  "What it is (plain English, 2-4 sentences)": [
+   "ready made models of small, molten salt and sodium reactors"
+  ],
+  "How it works (plain English, no jargon without definition)": [
+   "snap together pipes, pumps and controls into a plant model"
+  ],
+  "Who uses it / why it matters": [
+   "why simulate a whole new reactor design before building it"
+  ],
+  "What stands out": [
+   "can I run the power plant library with free software now"
+  ]
+ },
+ "ornl:projects/urban-net-toolkit.md": {
+  "Walkthrough": [
+   "a storm knocks out gas and then the power goes out too, how does that spread"
+  ],
+  "What it is (plain English, 2-4 sentences)": [
+   "tool that finds where one failure would knock out other city services"
+  ],
+  "How it works (plain English, no jargon without definition)": [
+   "combine power, water and phone systems into one network of dependencies"
+  ],
+  "Who uses it / why it matters": [
+   "which agencies were supposed to use the failure spreading tool"
+  ],
+  "What stands out": [
+   "how long does a lab idea take to reach a government system"
+  ]
+ },
+ "ornl:projects/vera.md": {
+  "VERA (Virtual Environment for Reactor Applications)": [
+   "are any parts of the full reactor core simulator public"
+  ],
+  "Plain-language walkthrough": [
+   "simulate an entire reactor core down to each fuel rod"
+  ],
+  "What it is": [
+   "where did the lab's virtual reactor come from"
+  ],
+  "How it works": [
+   "why do reactor simulators solve heat, water and neutrons together"
+  ],
+  "Who uses it / why it matters": [
+   "how is the virtual reactor used to study losing coolant"
+  ]
+ },
+ "ornl:projects/vivaldi.md": {
+  "Walkthrough": [
+   "guess how tall a building is from its outline on a map"
+  ],
+  "What it is (plain English, 2-4 sentences)": [
+   "lots of small decision trees fixing each other's mistakes to predict height"
+  ],
+  "How it works (plain English, no jargon without definition)": [
+   "how do I check my model beats just guessing the middle value"
+  ],
+  "Who uses it / why it matters": [
+   "why would energy models need building heights"
+  ],
+  "What stands out": [
+   "is the building height code a finished tool or a one day upload"
+  ]
+ },
+ "ornl:projects/wufi-ornl.md": {
+  "Walkthrough": [
+   "will my wall dry out after rain or will it grow mold"
+  ],
+  "What it is (plain English, 2-4 sentences)": [
+   "free program for checking moisture inside house walls"
+  ],
+  "How it works (plain English, no jargon without definition)": [
+   "how does water move through a wall as vapor and as liquid"
+  ],
+  "Who uses it / why it matters": [
+   "who can use the free wall moisture program"
+  ],
+  "What stands out": [
+   "does the lab ever help with another company's closed program"
+  ]
+ },
+ "ornl:projects/xacc.md": {
+  "Plain-language walkthrough": [
+   "write one program that mixes normal code with quantum code"
+  ],
+  "How it works": [
+   "how can I add a new quantum computer without changing the core code"
+  ],
+  "Who uses it / why it matters": [
+   "why would supercomputer centers want to attach quantum machines"
+  ]
+ },
+ "ornl:projects/xolotl.md": {
+  "Xolotl": [
+   "where are the instructions for the metal wall damage simulator"
+  ],
+  "Plain-language walkthrough": [
+   "what happens inside a metal wall when particles keep hitting it"
+  ],
+  "How it works": [
+   "what does the wall damage simulator use to solve its equations"
+  ],
+  "Who uses it / why it matters": [
+   "test fusion wall materials on a computer before building anything"
+  ]
+ },
+ "ornl:projects/zambeze.md": {
+  "Zambeze": [
+   "the project's docs website won't load, where else are the docs"
+  ],
+  "Plain-language walkthrough": [
+   "run a chain of steps across different computers and lab instruments"
+  ],
+  "How it works": [
+   "how do agents on different machines send each other messages"
+  ],
+  "Who uses it / why it matters": [
+   "connecting science instruments directly to supercomputers, who tried it"
+  ],
+  "Batch 09 note: does current Flowcept still support Zambeze? (accessed 2026-10-24)": [
+   "the tool imports something that no longer exists in the newer library"
+  ]
+ },
+ "ornl:signals/adamantine.md": {
+  "What the outside tells us that the inside doesn't": [
+   "is the print warping simulator still growing or mostly one person's work"
+  ],
+  "Who actually uses it": [
+   "does anyone outside the lab use the print warping simulator"
+  ]
+ },
+ "ornl:signals/adios2.md": {
+  "What the outside tells us that the inside doesn't": [
+   "did work on the data saving library slow down and then come back"
+  ],
+  "Who actually uses it": [
+   "how many other packages depend on the fast science file library"
+  ]
+ },
+ "ornl:signals/autobem.md": {
+  "What the outside tells us that the inside doesn't": [
+   "how long has the lab been modeling buildings by the million"
+  ],
+  "Who actually uses it": [
+   "no public code, so how do outsiders use the building energy work"
+  ]
+ },
+ "ornl:signals/cabana.md": {
+  "What the outside tells us that the inside doesn't": [
+   "what happened to the particle toolkit after its funding program ended"
+  ],
+  "Who actually uses it": [
+   "how do people get the particle toolkit and who cites it"
+  ]
+ },
+ "ornl:signals/celeritas.md": {
+  "What the outside tells us that the inside doesn't": [
+   "which labs write most of the GPU particle physics code"
+  ],
+  "Who actually uses it": [
+   "is anyone outside using the GPU particle physics code yet"
+  ]
+ },
+ "ornl:signals/chathpc.md": {
+  "What the outside tells us that the inside doesn't": [
+   "how many people maintain the lab's coding assistant library"
+  ],
+  "Usage signals (discovery pass, for the connections pass to extend)": [
+   "is the lab's coding assistant on PyPI or do I install it another way"
+  ]
+ },
+ "ornl:signals/cyberwheel.md": {
+  "What the outside tells us that the inside doesn't": [
+   "is the AI defense simulator still maintained or was it a short study"
+  ],
+  "Who actually uses it": [
+   "who outside the lab has picked up the AI cyber defense simulator"
+  ]
+ },
+ "ornl:signals/data-workflow.md": {
+  "What the outside tells us that the inside doesn't": [
+   "why did the neutron status website get a second life"
+  ],
+  "Who actually uses it": [
+   "does anybody but the neutron lab use the data workflow site"
+  ]
+ },
+ "ornl:signals/datafed.md": {
+  "What the outside tells us that the inside doesn't": [
+   "did the science data catalog project almost stop at one point"
+  ],
+  "Who actually uses it": [
+   "do people really download the data catalog's Python client"
+  ]
+ },
+ "ornl:signals/daymet.md": {
+  "What the outside tells us that the inside doesn't": [
+   "why does a famous weather dataset have so little public code"
+  ],
+  "Who actually uses it": [
+   "how widely is the daily weather grid used outside the lab"
+  ]
+ },
+ "ornl:signals/dedfoam.md": {
+  "What the outside tells us that the inside doesn't": [
+   "two commits by one author, was the blown powder code written somewhere else"
+  ],
+  "Usage signals (discovery pass, for the connections pass to extend)": [
+   "can I get the blown powder solver from a package manager"
+  ]
+ },
+ "ornl:signals/e3sm-elm.md": {
+  "What the outside tells us that the inside doesn't": [
+   "how busy is the land part of the national climate model"
+  ],
+  "Who actually uses it": [
+   "do people outside the national labs use the climate land model"
+  ]
+ },
+ "ornl:signals/energyplus.md": {
+  "What the outside tells us that the inside doesn't": [
+   "does Oak Ridge still write code for the building energy program"
+  ],
+  "Who actually uses it": [
+   "which lab leads development of the building energy program today"
+  ]
+ },
+ "ornl:signals/exago.md": {
+  "What the outside tells us that the inside doesn't": [
+   "what happened when the grid optimizer moved to a different lab"
+  ],
+  "Who actually uses it": [
+   "has anyone cited or built on the grid optimizer"
+  ]
+ },
+ "ornl:signals/exatn.md": {
+  "What the outside tells us that the inside doesn't": [
+   "is the big tensor library abandoned"
+  ],
+  "Who actually uses it": [
+   "code is quiet since 2023 but do outside groups still cite it"
+  ]
+ },
+ "ornl:signals/fixs.md": {
+  "What the outside tells us that the inside doesn't": [
+   "is the car and simulator connector close to its first full release"
+  ],
+  "Who actually uses it": [
+   "who cites the tool that links real cars with simulators"
+  ]
+ },
+ "ornl:signals/flowcept.md": {
+  "What the outside tells us that the inside doesn't": [
+   "are more people joining the run history project"
+  ],
+  "Who actually uses it": [
+   "is the run history tool downloaded much compared to other lab tools"
+  ]
+ },
+ "ornl:signals/gauntlet.md": {
+  "What the outside tells us that the inside doesn't": [
+   "was the building shape code a one time release"
+  ],
+  "Who actually uses it": [
+   "is the building shape data used more than the code itself"
+  ]
+ },
+ "ornl:signals/gitr.md": {
+  "What the outside tells us that the inside doesn't": [
+   "how many people really work on the fusion wall atom tracker"
+  ],
+  "Who actually uses it": [
+   "is the fusion wall atom tracker mostly used by the lab itself"
+  ]
+ },
+ "ornl:signals/gridkit.md": {
+  "What the outside tells us that the inside doesn't": [
+   "grid simulator sat still for years and then exploded, what changed"
+  ],
+  "Sweep 2 spot-check (fact-check pass, 2026-10-24)": [
+   "why do two counts of a project's contributors disagree"
+  ],
+  "Who actually uses it": [
+   "does any other software use the grid dynamics toolkit"
+  ]
+ },
+ "ornl:signals/hecbench.md": {
+  "What the outside tells us that the inside doesn't": [
+   "did one person write most of the huge GPU benchmark set"
+  ],
+  "Who actually uses it": [
+   "who uses the big GPU benchmark collection in their research"
+  ]
+ },
+ "ornl:signals/hydragnn.md": {
+  "What the outside tells us that the inside doesn't": [
+   "is the molecule AI being used for power grids now"
+  ],
+  "Who actually uses it": [
+   "are the users of the atom graph AI mostly inside the lab"
+  ]
+ },
+ "ornl:signals/iris.md": {
+  "What the outside tells us that the inside doesn't": [
+   "is the mixed chip scheduler still being worked on"
+  ],
+  "Who actually uses it": [
+   "what other tools are built on the mixed chip scheduler"
+  ]
+ },
+ "ornl:signals/landscan.md": {
+  "What the outside tells us that the inside doesn't": [
+   "how often does a new world population map come out"
+  ],
+  "Who actually uses it": [
+   "how many outside studies use the world population map"
+  ]
+ },
+ "ornl:signals/live-data-server.md": {
+  "What the outside tells us that the inside doesn't": [
+   "did the live plot website get abandoned and then revived"
+  ],
+  "Who actually uses it": [
+   "is the live plot server used outside the neutron facilities"
+  ]
+ },
+ "ornl:signals/mantid.md": {
+  "What the outside tells us that the inside doesn't": [
+   "how many people have worked on the big neutron analysis program"
+  ],
+  "Who actually uses it": [
+   "which lab neutron tool do outside scientists cite the most"
+  ]
+ },
+ "ornl:signals/matey.md": {
+  "What the outside tells us that the inside doesn't": [
+   "is the physics foundation model project speeding up or slowing down"
+  ],
+  "Usage signals (discovery pass, for the connections pass to extend)": [
+   "is the package with the same name on PyPI the lab's physics AI"
+  ]
+ },
+ "ornl:signals/matris.md": {
+  "What the outside tells us that the inside doesn't": [
+   "when did work on the mixed chip matrix library stop"
+  ],
+  "Who actually uses it": [
+   "does anybody use the mixed chip matrix library"
+  ]
+ },
+ "ornl:signals/myna.md": {
+  "What the outside tells us that the inside doesn't": [
+   "is the print simulation pipeline mostly one developer plus helpers"
+  ],
+  "Who actually uses it": [
+   "has anyone outside cited the print simulation pipeline"
+  ]
+ },
+ "ornl:signals/olcf-test-harness.md": {
+  "What the outside tells us that the inside doesn't": [
+   "when is the supercomputer test tool busiest and how many people work on it"
+  ],
+  "Who actually uses it": [
+   "what public evidence shows the supercomputer tester is really used"
+  ]
+ },
+ "ornl:signals/oncat.md": {
+  "What the outside tells us that the inside doesn't": [
+   "how can I see activity on a project whose code is private"
+  ],
+  "Who actually uses it": [
+   "does anyone outside use the neutron catalog's client"
+  ]
+ },
+ "ornl:signals/post-processing-agent.md": {
+  "What the outside tells us that the inside doesn't": [
+   "the neutron data processor went quiet for years, when did it come back"
+  ],
+  "Who actually uses it": [
+   "zero stars on GitHub, does that mean nobody uses the software"
+  ]
+ },
+ "ornl:signals/qiree.md": {
+  "What the outside tells us that the inside doesn't": [
+   "is the quantum program runner a real product or an early prototype"
+  ],
+  "Who actually uses it": [
+   "is the quantum program runner packaged anywhere"
+  ]
+ },
+ "ornl:signals/real-twin.md": {
+  "What the outside tells us that the inside doesn't": [
+   "how new is the road digital twin tool and who leads it"
+  ],
+  "Who actually uses it": [
+   "can I pip install the traffic twin builder and do many people do that"
+  ]
+ },
+ "ornl:signals/roof-savings-calculator.md": {
+  "What the outside tells us that the inside doesn't": [
+   "is anyone still working on the roof savings website"
+  ],
+  "Who actually uses it": [
+   "did other researchers cite the roof savings calculator"
+  ]
+ },
+ "ornl:signals/scale.md": {
+  "What the outside tells us that the inside doesn't": [
+   "why was decades old nuclear software only registered in 2023"
+  ],
+  "Who actually uses it": [
+   "how do you measure use of software that needs a license"
+  ]
+ },
+ "ornl:signals/shift-exnihilo.md": {
+  "What the outside tells us that the inside doesn't": [
+   "was the random particle reactor code built for laptops too"
+  ],
+  "Who actually uses it": [
+   "who mostly cites the big parallel neutron code"
+  ]
+ },
+ "ornl:signals/situ.md": {
+  "What the outside tells us that the inside doesn't": [
+   "who paid for the weird event detector and did work continue"
+  ],
+  "Who actually uses it": [
+   "what trace did the 2014 security event scoring tool leave behind"
+  ]
+ },
+ "ornl:signals/tasmanian.md": {
+  "What the outside tells us that the inside doesn't": [
+   "is a library with fewer commits every year dying or just finished"
+  ],
+  "Who actually uses it": [
+   "is the uncertainty toolkit easy to install from package managers"
+  ]
+ },
+ "ornl:signals/tesvis-modis.md": {
+  "What the outside tells us that the inside doesn't": [
+   "who funds the small area satellite data service"
+  ],
+  "Who actually uses it": [
+   "how do outside people reach the satellite subset service"
+  ]
+ },
+ "ornl:signals/thermochimica.md": {
+  "What the outside tells us that the inside doesn't": [
+   "is the chemistry library still looked after since its busy years"
+  ],
+  "Who actually uses it": [
+   "do groups outside the lab build on the chemistry library"
+  ]
+ },
+ "ornl:signals/vera.md": {
+  "What the outside tells us that the inside doesn't": [
+   "did the virtual reactor survive after its program ended"
+  ],
+  "Who actually uses it": [
+   "do people outside the lab cite the virtual reactor"
+  ]
+ },
+ "ornl:signals/xacc.md": {
+  "What the outside tells us that the inside doesn't": [
+   "when did public work on the quantum framework stop"
+  ],
+  "Who actually uses it": [
+   "is the quantum framework still cited even though the code is quiet"
+  ]
+ },
+ "ornl:signals/xolotl.md": {
+  "What the outside tells us that the inside doesn't": [
+   "how old is the metal wall damage simulator"
+  ],
+  "Who actually uses it": [
+   "which other labs and universities share the wall damage code"
+  ]
+ },
+ "ornl:signals/zambeze.md": {
+  "What the outside tells us that the inside doesn't": [
+   "why did the cross computer workflow project wind down"
+  ],
+  "Who actually uses it": [
+   "is the version on PyPI behind the code for the workflow tool"
+  ]
+ },
+ "ornl:atlas/cyber/caiser.md": {
+  "The short answer": [
+   "what is CAISER",
+   "what has Oak Ridge's AI security center actually worked on",
+   "list of CAISER projects and papers"
+  ],
+  "Tools and test range CAISER names": [
+   "what tools does CAISER have for testing AI"
+  ],
+  "HiPS: make an AI miss one object": [
+   "can you trick an AI into not seeing one thing in a photo",
+   "attack that makes an image caption leave something out"
+  ],
+  "3D patches: printed patterns that work from many angles": [
+   "can a printed sticker fool a camera AI from any angle"
+  ],
+  "From research to reality: a book chapter": [
+   "why do attacks on AI that work in the lab fail in the real world"
+  ],
+  "Compound data poisoning: a small amount of bad training data": [
+   "how much bad training data does it take to mess up a model"
+  ],
+  "LLMs as adversarial engines": [
+   "use one AI to write attacks that test another AI"
+  ],
+  "Membership inference: was this record used in training?": [
+   "can someone tell if my data was used to train an AI"
+  ],
+  "LLM fingerprinting: which AI is behind this app?": [
+   "how can I tell which AI model an app is using",
+   "can I hide which AI model my app runs on"
+  ],
+  "Adversarial Binaries: a survey of AI-altered programs": [
+   "can AI change malware so antivirus misses it"
+  ],
+  "Living Off the LLM: malware that borrows the AI on your computer": [
+   "could a virus use the AI already on my laptop"
+  ],
+  "FATHOMS-RAG: test a system that answers from documents": [
+   "how do I test if my RAG app makes things up",
+   "how do I score a bot that answers from my documents"
+  ],
+  "How this list was made": [
+   "is that everything CAISER does or could there be more"
+  ]
+ }
+}

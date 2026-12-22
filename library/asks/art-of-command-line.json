@@ -1,0 +1,25 @@
+{
+ "art-of-command-line:README.md": {
+  "Basics": [
+   "what are the most basic terminal things everyone should know"
+  ],
+  "Everyday use": [
+   "speed up my typing and history search in the terminal"
+  ],
+  "Processing files and data": [
+   "sort, count and filter lines in big text files"
+  ],
+  "System debugging": [
+   "my linux server is slow, which commands show why"
+  ],
+  "One-liners": [
+   "handy single line commands to copy"
+  ],
+  "macOS only": [
+   "terminal tricks that only work on a mac"
+  ],
+  "Ways to obtain Unix tools under Windows": [
+   "use linux commands on a windows computer"
+  ]
+ }
+}

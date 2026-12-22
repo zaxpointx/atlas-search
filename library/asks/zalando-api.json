@@ -1,0 +1,185 @@
+{
+ "zalando-api:chapters/api-operation.adoc": {
+  "{SHOULD} monitor API usage": [
+   "how do I know which apps are still calling my API before I change it"
+  ]
+ },
+ "zalando-api:chapters/best-practices.adoc": {
+  "Introduction": [
+   "two people edit the same record and one overwrites the other, how can an API stop that"
+  ],
+  "ETag with If-Match header": [
+   "how do I reject a save if the item changed since the person loaded it"
+  ],
+  "Version numbers": [
+   "can I just use a version number on each record to catch conflicting edits"
+  ]
+ },
+ "zalando-api:chapters/compatibility.adoc": {
+  "{MUST} not break backward compatibility": [
+   "can I change my API without breaking apps that already use it"
+  ],
+  "{SHOULD} design APIs conservatively": [
+   "what rules keep an API change safe, like adding a field versus removing one"
+  ],
+  "{SHOULD} avoid versioning": [
+   "should I make a v2 of my API or just keep extending the current one"
+  ],
+  "{MUST} not use URL versioning": [
+   "is putting v1 in the web address a bad idea"
+  ],
+  "{MUST} always return JSON objects as top-level data structures": [
+   "why should my endpoint return an object with a list inside instead of a bare list"
+  ],
+  "{SHOULD} use open-ended list of values (via examples) for enumeration types": [
+   "I might add more status values later, how do I stop that from breaking client apps"
+  ]
+ },
+ "zalando-api:chapters/data-formats.adoc": {
+  "{MUST} define a format for number and integer types": [
+   "big numbers from my API come out slightly wrong on the other side, how should I specify them"
+  ],
+  "{MUST} use standard formats for date and time properties": [
+   "what format should dates and times be in when my API sends them"
+  ],
+  "{SHOULD} only use UUIDs if necessary": [
+   "should every record get a long random id or is a plain number fine"
+  ]
+ },
+ "zalando-api:chapters/deprecation.adoc": {
+  "{MUST} obtain approval of clients before API shut down": [
+   "can I just switch off an old endpoint or do I have to ask the people using it"
+  ],
+  "{SHOULD} add Deprecation and Sunset header to responses": [
+   "how do I warn programs automatically that an endpoint is going away on a certain date"
+  ]
+ },
+ "zalando-api:chapters/events.adoc": {
+  "{MUST} provide unique event identifiers": [
+   "how can the receiver of an event tell that it already saw this one"
+  ],
+  "{SHOULD} avoid writing sensitive data to events": [
+   "should I put personal data inside the messages my services broadcast"
+  ],
+  "{MUST} be robust against duplicates when consuming events": [
+   "my service got the same event twice and charged twice, whose job is it to handle that"
+  ],
+  "{SHOULD} design for idempotent out-of-order processing": [
+   "events arrive in the wrong order sometimes, how do I design so that does not matter"
+  ]
+ },
+ "zalando-api:chapters/general-guidelines.adoc": {
+  "{MUST} follow API first principle": [
+   "should I write the API description first or just build the code and document it later"
+  ]
+ },
+ "zalando-api:chapters/http-headers.adoc": {
+  "{MAY} consider to support Idempotency-Key header": [
+   "the app retried a payment after a timeout, how do I make sure it only happens once"
+  ],
+  "{MUST} support {X-Flow-ID}": [
+   "how do I follow one user request through logs of many different services"
+  ]
+ },
+ "zalando-api:chapters/http-requests.adoc": {
+  "GET with body payload": [
+   "is it ok to change data inside a GET request"
+  ],
+  "PUT": [
+   "when should I replace the entire object versus only sending what changed"
+  ],
+  "POST": [
+   "which method do I use for creating something when the server picks the id"
+  ],
+  "PATCH": [
+   "how do I update just one field of a record through an API"
+  ],
+  "DELETE": [
+   "what should the server answer when someone deletes a thing that is already deleted"
+  ],
+  "{SHOULD} consider to design POST and PATCH idempotent": [
+   "how do I make creating something safe to repeat without getting duplicates"
+  ],
+  "{MAY} support asynchronous request processing": [
+   "my endpoint takes minutes to finish, how should the API respond in the meantime"
+  ],
+  "{SHOULD} design complex query languages using JSON": [
+   "my search filters are too complicated for the web address, where do I put them"
+  ]
+ },
+ "zalando-api:chapters/http-status-codes-and-errors.adoc": {
+  "{SHOULD} only use most common HTTP status codes": [
+   "there are so many response codes, which few do I really need to know"
+  ],
+  "207 Multi-Status {rfc-status-207} {use} {document} {POST} ({DELETE})": [
+   "I send a batch of items and only some fail, what status should come back"
+  ],
+  "400 Bad Request {rfc-status-400} {use} {document} {ALL}": [
+   "what code do I return when the user sends garbage input"
+  ],
+  "404 Not found {rfc-status-404} {use} {do-not-document} {ALL}": [
+   "what code means the thing they asked for does not exist"
+  ],
+  "409 Conflict {rfc-status-409} {document} {POST} {PUT} {PATCH} {DELETE}": [
+   "what status do I send when the request clashes with the current state of the item"
+  ],
+  "429 Too many requests {rfc-status-429} {use} {do-not-document} {ALL}": [
+   "how do I tell a client they are calling my API too fast"
+  ]
+ },
+ "zalando-api:chapters/json-guidelines.adoc": {
+  "{MUST} property names must be snake_case (and never camelCase)": [
+   "should json fields be written like firstName or first_name"
+  ],
+  "{MUST} use same semantics for null and absent properties": [
+   "is a missing field the same as a field set to null"
+  ],
+  "{MUST} not use null for boolean properties": [
+   "can a true or false field also be null when I do not know the answer"
+  ],
+  "{SHOULD} not use null for empty arrays": [
+   "should an empty list come back as null or as empty brackets"
+  ],
+  "{MUST} use the common money object": [
+   "how should an API represent prices so cents do not get messed up"
+  ]
+ },
+ "zalando-api:chapters/pagination.adoc": {
+  "{SHOULD} prefer cursor-based pagination, avoid offset-based pagination": [
+   "loading page 5000 of my list is super slow, is there a better way than page numbers"
+  ],
+  "{SHOULD} avoid a total result count": [
+   "is it worth returning the total number of results with every page"
+  ]
+ },
+ "zalando-api:chapters/performance.adoc": {
+  "{SHOULD} use gzip compression": [
+   "my responses are huge, how do I shrink them before sending"
+  ],
+  "{SHOULD} support partial responses via filtering": [
+   "let the app ask for only the fields it needs so phones load faster"
+  ],
+  "{SHOULD} allow optional embedding of sub-resources": [
+   "my app makes ten calls to show one screen, can related items come back together"
+  ]
+ },
+ "zalando-api:chapters/security.adoc": {
+  "{MUST} define and assign permissions (scopes)": [
+   "how do I decide which clients are allowed to call which endpoints"
+  ]
+ },
+ "zalando-api:chapters/urls.adoc": {
+  "{MUST} pluralize resource names": [
+   "should my web address be user or users for a list of people"
+  ],
+  "{MUST} use normalized paths without empty path segments and trailing slashes": [
+   "does an extra slash at the end of a URL matter in an API"
+  ],
+  "{MUST} keep URLs verb-free": [
+   "is naming an endpoint getUser or createOrder bad style"
+  ],
+  "{SHOULD} limit number of sub-resource levels": [
+   "how deep should I nest addresses like customers then orders then items"
+  ]
+ }
+}

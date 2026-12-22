@@ -1,0 +1,138 @@
+{
+ "owasp-top10:2025/docs/en/0x00_2025-Introduction.md": {
+  "Introducing the OWASP Top 10:2025": [
+   "what are the ten biggest security problems in web apps right now"
+  ],
+  "What's changed in the Top 10 for 2025": [
+   "what is new in the latest web security top ten compared to the old one"
+  ],
+  "Why we use a community survey": [
+   "why do they ask people for opinions if they already have vulnerability data"
+  ]
+ },
+ "owasp-top10:2025/docs/en/0x03_2025-Establishing_a_Modern_Application_Security_Program.md": {
+  "4. Application Security Education:": [
+   "how do I get the other developers on my team to care about security"
+  ],
+  "Retiring Systems:": [
+   "what should I do with the data and accounts when shutting down an old app"
+  ],
+  "Using the OWASP Top 10 as a standard": [
+   "is passing the top ten list enough to call my app secure"
+  ]
+ },
+ "owasp-top10:2025/docs/en/A01_2025-Broken_Access_Control.md": {
+  "Description.": [
+   "what does it mean when users can do things they aren't supposed to"
+  ],
+  "How to prevent.": [
+   "where should permission checks happen, in the browser or on the server"
+  ],
+  "Example attack scenarios.": [
+   "if I hide the admin button is that enough to keep people out"
+  ]
+ },
+ "owasp-top10:2025/docs/en/A02_2025-Security_Misconfiguration.md": {
+  "Description.": [
+   "what counts as setting up a server wrong from a security view"
+  ],
+  "How to prevent.": [
+   "should my test and live environments be set up the same way"
+  ],
+  "Example attack scenarios.": [
+   "why should I delete the sample apps that came with my server"
+  ]
+ },
+ "owasp-top10:2025/docs/en/A03_2025-Software_Supply_Chain_Failures.md": {
+  "Description.": [
+   "how can my app get hacked through code I didn't write"
+  ],
+  "How to prevent.": [
+   "how do I keep track of all the libraries my project uses, even the hidden ones",
+   "should I update every machine at once or roll updates out slowly"
+  ],
+  "Example attack scenarios.": [
+   "what happened when a trusted software update infected thousands of companies"
+  ]
+ },
+ "owasp-top10:2025/docs/en/A04_2025-Cryptographic_Failures.md": {
+  "Description.": [
+   "how do I know if I'm protecting data with outdated encryption"
+  ],
+  "How to prevent.": [
+   "what's the minimum I should do to protect sensitive data in my app"
+  ],
+  "Example attack scenarios.": [
+   "could someone on the same wifi steal my login cookie"
+  ]
+ },
+ "owasp-top10:2025/docs/en/A05_2025-Injection.md": {
+  "Description.": [
+   "what makes an app treat something a user typed as a command"
+  ],
+  "How to prevent.": [
+   "what is the best way to keep user text separate from my database commands"
+  ],
+  "Example attack scenarios.": [
+   "what does ' OR '1'='1 actually do to a website"
+  ]
+ },
+ "owasp-top10:2025/docs/en/A06_2025-Insecure_Design.md": {
+  "Description.": [
+   "can an app be insecure even if the code has zero bugs"
+  ],
+  "How to prevent.": [
+   "how do I plan for security before I start writing code"
+  ],
+  "Example attack scenarios.": [
+   "why shouldn't I use questions like your first pet to recover accounts"
+  ]
+ },
+ "owasp-top10:2025/docs/en/A07_2025-Authentication_Failures.md": {
+  "Description.": [
+   "what mistakes let someone log in as another person"
+  ],
+  "How to prevent.": [
+   "what are the most important things to get right when I build a login"
+  ],
+  "Example attack scenarios.": [
+   "do hackers guess that I changed my password from Winter2025 to Winter2026"
+  ]
+ },
+ "owasp-top10:2025/docs/en/A08_2025-Software_or_Data_Integrity_Failures.md": {
+  "Description.": [
+   "why is it risky when an app updates itself without checking the download"
+  ],
+  "How to prevent.": [
+   "how can I be sure a file or update wasn't changed by someone else"
+  ]
+ },
+ "owasp-top10:2025/docs/en/A09_2025-Security_Logging_and_Alerting_Failures.md": {
+  "Description.": [
+   "what should my app be recording so I can tell if I got hacked"
+  ],
+  "How to prevent.": [
+   "how long should I keep logs and what should trigger an alert"
+  ],
+  "Example attack scenarios.": [
+   "has a company ever been breached for years and not noticed"
+  ]
+ },
+ "owasp-top10:2025/docs/en/A10_2025-Mishandling_of_Exceptional_Conditions.md": {
+  "Description.": [
+   "what's the security risk of my program crashing or hitting a weird error"
+  ],
+  "How to prevent.": [
+   "should I catch errors right where they happen or somewhere central",
+   "if a money transfer fails halfway should I undo the whole thing"
+  ],
+  "Example attack scenarios.": [
+   "can uploads that keep failing use up all my server's memory"
+  ]
+ },
+ "owasp-top10:2025/docs/en/X01_2025-Next_Steps.md": {
+  "How to prevent.": [
+   "which programming languages protect me from memory bugs"
+  ]
+ }
+}

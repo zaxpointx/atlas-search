@@ -1,0 +1,1007 @@
+{
+ "schema_version": 1,
+ "sources": [
+  {
+   "id": "owasp-cheatsheets",
+   "title": "OWASP Cheat Sheet Series",
+   "publisher": "OWASP",
+   "repo": "OWASP/CheatSheetSeries",
+   "ref": "master",
+   "include": [
+    "cheatsheets/*.md"
+   ],
+   "exclude": [],
+   "license": "CC-BY-SA-4.0",
+   "topics": [
+    "security",
+    "web",
+    "software"
+   ],
+   "why": "Short, specific do-this answers for passwords, sessions, injection, uploads, secrets and more.",
+   "age": "current: the publisher still updates it."
+  },
+  {
+   "id": "owasp-wstg",
+   "title": "OWASP Web Security Testing Guide",
+   "publisher": "OWASP",
+   "repo": "OWASP/wstg",
+   "ref": "master",
+   "include": [
+    "document/**/*.md"
+   ],
+   "exclude": [],
+   "license": "CC-BY-SA-4.0",
+   "topics": [
+    "security",
+    "web",
+    "testing"
+   ],
+   "why": "How to check each web weakness step by step, on systems you own.",
+   "age": "current: the publisher still updates it."
+  },
+  {
+   "id": "owasp-asvs",
+   "title": "OWASP Application Security Verification Standard 5.0",
+   "publisher": "OWASP",
+   "repo": "OWASP/ASVS",
+   "ref": "master",
+   "include": [
+    "5.0/en/*.md"
+   ],
+   "exclude": [],
+   "license": "CC-BY-SA-4.0",
+   "topics": [
+    "security",
+    "web"
+   ],
+   "why": "A checkable list of security requirements for an app.",
+   "age": "current: the publisher still updates it."
+  },
+  {
+   "id": "owasp-top10",
+   "title": "OWASP Top 10 (2025)",
+   "publisher": "OWASP",
+   "repo": "OWASP/Top10",
+   "ref": "master",
+   "include": [
+    "2025/docs/en/*.md"
+   ],
+   "exclude": [],
+   "license": "CC-BY-SA-4.0",
+   "topics": [
+    "security",
+    "web"
+   ],
+   "why": "The ten most serious web app risks and how to prevent them.",
+   "age": "current: the publisher still updates it."
+  },
+  {
+   "id": "owasp-api-top10",
+   "title": "OWASP API Security Top 10 (2023)",
+   "publisher": "OWASP",
+   "repo": "OWASP/API-Security",
+   "ref": "master",
+   "include": [
+    "editions/2023/en/*.md"
+   ],
+   "exclude": [],
+   "license": "CC-BY-SA-4.0",
+   "topics": [
+    "security",
+    "api"
+   ],
+   "why": "The same idea for APIs, where broken authorization dominates.",
+   "age": "current: the publisher still updates it."
+  },
+  {
+   "id": "owasp-llm-top10",
+   "title": "OWASP Top 10 for LLM and agentic applications",
+   "publisher": "OWASP",
+   "repo": "OWASP/www-project-top-10-for-large-language-model-applications",
+   "ref": "main",
+   "include": [
+    "2_0_vulns/LLM*.md",
+    "initiatives/agent_security_initiative/agentic-top-10/Sprint 1-first-public-draft-expanded/ASI*.md"
+   ],
+   "exclude": [],
+   "license": "CC-BY-SA-4.0",
+   "topics": [
+    "security",
+    "ai-agents"
+   ],
+   "why": "Prompt injection, excessive agency and other AI risks. The agentic files are an early public draft.",
+   "age": "current: the publisher still updates it."
+  },
+  {
+   "id": "trailofbits-testing",
+   "title": "Trail of Bits Testing Handbook",
+   "publisher": "Trail of Bits",
+   "repo": "trailofbits/testing-handbook",
+   "ref": "main",
+   "include": [
+    "content/docs/**/*.md"
+   ],
+   "exclude": [],
+   "license": "CC-BY-4.0",
+   "topics": [
+    "security",
+    "testing"
+   ],
+   "why": "Working security engineers on fuzzing, static analysis and crypto testing.",
+   "age": "current: the publisher still updates it."
+  },
+  {
+   "id": "openssf-guides",
+   "title": "OpenSSF developer security guides",
+   "publisher": "OpenSSF",
+   "repo": "ossf/wg-best-practices-os-developers",
+   "ref": "main",
+   "include": [
+    "docs/*.md",
+    "docs/Compiler-Hardening-Guides/*.md",
+    "docs/SCM-BestPractices/**/*.md",
+    "docs/Secure-Coding-Guide-for-Python/**/*.md"
+   ],
+   "exclude": [],
+   "license": "Apache-2.0 / CC-BY-4.0",
+   "topics": [
+    "security",
+    "software",
+    "supply-chain"
+   ],
+   "why": "Choosing dependencies, hardening repos and compilers, secure Python, instructions for AI coding assistants.",
+   "age": "current: the publisher still updates it."
+  },
+  {
+   "id": "slsa",
+   "title": "SLSA supply chain specification",
+   "publisher": "OpenSSF",
+   "repo": "slsa-framework/slsa",
+   "ref": "main",
+   "include": [
+    "spec/*.md"
+   ],
+   "exclude": [],
+   "license": "Community-Spec-1.0",
+   "topics": [
+    "security",
+    "supply-chain"
+   ],
+   "why": "How to prove a build came from the source it claims.",
+   "age": "current: the publisher still updates it."
+  },
+  {
+   "id": "mozilla-infosec",
+   "title": "Mozilla infosec guidelines",
+   "publisher": "Mozilla",
+   "repo": "mozilla/infosec.mozilla.org",
+   "ref": "master",
+   "include": [
+    "docs/guidelines/**/*.md",
+    "docs/fundamentals/*.md"
+   ],
+   "exclude": [],
+   "license": "MPL-2.0",
+   "topics": [
+    "security",
+    "linux"
+   ],
+   "why": "Concrete OpenSSH and web header settings.",
+   "age": "current: the publisher still updates it."
+  },
+  {
+   "id": "secure-linux-server",
+   "title": "How To Secure A Linux Server",
+   "publisher": "imthenachoman",
+   "repo": "imthenachoman/How-To-Secure-A-Linux-Server",
+   "ref": "master",
+   "include": [
+    "README.md"
+   ],
+   "exclude": [],
+   "license": "CC-BY-SA-4.0",
+   "topics": [
+    "security",
+    "linux"
+   ],
+   "why": "A full hardening walkthrough that explains the reason for each step. Community-written, not a standard.",
+   "age": "current: the publisher still updates it."
+  },
+  {
+   "id": "mitre-attack",
+   "title": "MITRE ATT&CK Enterprise",
+   "publisher": "MITRE",
+   "repo": "mitre-attack/attack-stix-data",
+   "ref": "master",
+   "include": [
+    "enterprise-attack/enterprise-attack.json"
+   ],
+   "exclude": [],
+   "license": "MITRE ATT&CK terms of use",
+   "topics": [
+    "security",
+    "detection"
+   ],
+   "why": "Every documented attacker technique, with mitigations and detections.",
+   "age": "current: the publisher still updates it."
+  },
+  {
+   "id": "github-actions-security",
+   "title": "GitHub Actions security docs",
+   "publisher": "GitHub",
+   "repo": "github/docs",
+   "ref": "main",
+   "include": [
+    "content/actions/reference/security/*.md",
+    "content/actions/how-tos/secure-your-work/**/*.md",
+    "content/actions/concepts/security/*.md"
+   ],
+   "exclude": [],
+   "license": "CC-BY-4.0",
+   "topics": [
+    "security",
+    "ci",
+    "supply-chain"
+   ],
+   "why": "The official rules for tokens, secrets and third-party actions.",
+   "age": "current: the publisher still updates it."
+  },
+  {
+   "id": "nist-800-63b",
+   "title": "NIST SP 800-63B-4: Authentication",
+   "publisher": "NIST",
+   "license": "US government work",
+   "topics": [
+    "security",
+    "web"
+   ],
+   "why": "The US standard for passwords, MFA and sessions.",
+   "urls": [
+    "https://pages.nist.gov/800-63-4/sp800-63b.html"
+   ],
+   "age": "current: the newest version we know of."
+  },
+  {
+   "id": "nist-800-61r3",
+   "title": "NIST SP 800-61r3: Incident Response",
+   "publisher": "NIST",
+   "license": "US government work",
+   "topics": [
+    "security",
+    "incident-response"
+   ],
+   "why": "The current federal incident response guidance.",
+   "urls": [
+    "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r3.pdf"
+   ],
+   "age": "current: the newest version we know of."
+  },
+  {
+   "id": "nist-ssdf",
+   "title": "NIST SP 800-218: Secure Software Development Framework",
+   "publisher": "NIST",
+   "license": "US government work",
+   "topics": [
+    "security",
+    "software"
+   ],
+   "why": "The practices government buyers expect from software makers.",
+   "urls": [
+    "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-218.pdf"
+   ],
+   "age": "current: the newest version we know of."
+  },
+  {
+   "id": "nist-csf",
+   "title": "NIST Cybersecurity Framework 2.0",
+   "publisher": "NIST",
+   "license": "US government work",
+   "topics": [
+    "security"
+   ],
+   "why": "The shared vocabulary for a whole security program.",
+   "urls": [
+    "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+   ],
+   "age": "current: the newest version we know of."
+  },
+  {
+   "id": "nist-zero-trust",
+   "title": "NIST SP 800-207: Zero Trust Architecture",
+   "publisher": "NIST",
+   "license": "US government work",
+   "topics": [
+    "security",
+    "architecture"
+   ],
+   "why": "The primary definition of zero trust.",
+   "urls": [
+    "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf"
+   ],
+   "age": "timeless: 2020 definition of the idea, not product advice."
+  },
+  {
+   "id": "google-eng-practices",
+   "title": "Google Engineering Practices: Code Review",
+   "publisher": "Google",
+   "repo": "google/eng-practices",
+   "ref": "master",
+   "include": [
+    "review/**/*.md"
+   ],
+   "exclude": [],
+   "license": "CC-BY-3.0",
+   "topics": [
+    "software",
+    "code-review"
+   ],
+   "why": "The clearest public guide to giving and receiving code review. Archived upstream, still sound.",
+   "age": "timeless: archived by Google in 2024, so it will not be updated."
+  },
+  {
+   "id": "google-styleguide",
+   "title": "Google Python and Shell style guides",
+   "publisher": "Google",
+   "repo": "google/styleguide",
+   "ref": "gh-pages",
+   "include": [
+    "pyguide.md",
+    "shellguide.md"
+   ],
+   "exclude": [],
+   "license": "CC-BY-3.0",
+   "topics": [
+    "software"
+   ],
+   "why": "Style rules with reasons.",
+   "age": "current: the publisher still updates it."
+  },
+  {
+   "id": "swe-at-google",
+   "title": "Software Engineering at Google",
+   "publisher": "Google / O'Reilly",
+   "license": "CC-BY-NC-ND-4.0",
+   "topics": [
+    "software",
+    "testing",
+    "architecture"
+   ],
+   "why": "How code stays maintainable for decades: testing, review, dependencies, deprecation.",
+   "urls": [
+    "https://abseil.io/resources/swe-book/html/ch01.html",
+    "https://abseil.io/resources/swe-book/html/ch02.html",
+    "https://abseil.io/resources/swe-book/html/ch03.html",
+    "https://abseil.io/resources/swe-book/html/ch04.html",
+    "https://abseil.io/resources/swe-book/html/ch05.html",
+    "https://abseil.io/resources/swe-book/html/ch06.html",
+    "https://abseil.io/resources/swe-book/html/ch07.html",
+    "https://abseil.io/resources/swe-book/html/ch08.html",
+    "https://abseil.io/resources/swe-book/html/ch09.html",
+    "https://abseil.io/resources/swe-book/html/ch10.html",
+    "https://abseil.io/resources/swe-book/html/ch11.html",
+    "https://abseil.io/resources/swe-book/html/ch12.html",
+    "https://abseil.io/resources/swe-book/html/ch13.html",
+    "https://abseil.io/resources/swe-book/html/ch14.html",
+    "https://abseil.io/resources/swe-book/html/ch15.html",
+    "https://abseil.io/resources/swe-book/html/ch16.html",
+    "https://abseil.io/resources/swe-book/html/ch17.html",
+    "https://abseil.io/resources/swe-book/html/ch18.html",
+    "https://abseil.io/resources/swe-book/html/ch19.html",
+    "https://abseil.io/resources/swe-book/html/ch20.html",
+    "https://abseil.io/resources/swe-book/html/ch21.html",
+    "https://abseil.io/resources/swe-book/html/ch22.html",
+    "https://abseil.io/resources/swe-book/html/ch23.html",
+    "https://abseil.io/resources/swe-book/html/ch24.html",
+    "https://abseil.io/resources/swe-book/html/ch25.html"
+   ],
+   "age": "timeless: 2020 book. The ideas hold; the tools it names are Google's own."
+  },
+  {
+   "id": "google-sre-book",
+   "title": "Site Reliability Engineering",
+   "publisher": "Google / O'Reilly",
+   "license": "CC-BY-NC-ND-4.0",
+   "topics": [
+    "software",
+    "operations"
+   ],
+   "why": "Running software that stays up.",
+   "toc": "https://sre.google/sre-book/table-of-contents/",
+   "link_pattern": "/sre-book/[a-z0-9-]+/",
+   "age": "timeless: 2016 book. The ideas hold; some tools are Google's own."
+  },
+  {
+   "id": "google-sre-workbook",
+   "title": "The Site Reliability Workbook",
+   "publisher": "Google / O'Reilly",
+   "license": "CC-BY-NC-ND-4.0",
+   "topics": [
+    "software",
+    "operations"
+   ],
+   "why": "The hands-on companion: SLOs, alerts, canaries.",
+   "toc": "https://sre.google/workbook/table-of-contents/",
+   "link_pattern": "/workbook/[a-z0-9-]+/",
+   "age": "timeless: 2018 book. The ideas hold."
+  },
+  {
+   "id": "ms-engineering-playbook",
+   "title": "Microsoft Code-With Engineering Playbook",
+   "publisher": "Microsoft",
+   "repo": "microsoft/code-with-engineering-playbook",
+   "ref": "main",
+   "include": [
+    "docs/**/*.md"
+   ],
+   "exclude": [],
+   "license": "CC-BY-4.0",
+   "topics": [
+    "software",
+    "testing",
+    "ci"
+   ],
+   "why": "Practical checklists for testing, CI, design reviews and observability.",
+   "age": "current: the publisher still updates it."
+  },
+  {
+   "id": "zalando-api",
+   "title": "Zalando RESTful API Guidelines",
+   "publisher": "Zalando",
+   "repo": "zalando/restful-api-guidelines",
+   "ref": "main",
+   "include": [
+    "chapters/*.adoc"
+   ],
+   "exclude": [],
+   "license": "CC-BY-4.0",
+   "topics": [
+    "software",
+    "api"
+   ],
+   "why": "A complete, opinionated API rulebook.",
+   "age": "current: the publisher still updates it."
+  },
+  {
+   "id": "ms-api-guidelines",
+   "title": "Microsoft Azure REST API Guidelines",
+   "publisher": "Microsoft",
+   "repo": "microsoft/api-guidelines",
+   "ref": "vNext",
+   "include": [
+    "azure/*.md"
+   ],
+   "exclude": [],
+   "license": "CC-BY-4.0",
+   "topics": [
+    "software",
+    "api"
+   ],
+   "why": "Retries, idempotency, pagination and versioning in detail.",
+   "age": "current: the publisher still updates it."
+  },
+  {
+   "id": "twelve-factor",
+   "title": "The Twelve-Factor App",
+   "publisher": "Heroku",
+   "repo": "heroku/12factor",
+   "ref": "main",
+   "include": [
+    "content/en/*.md"
+   ],
+   "exclude": [],
+   "license": "MIT",
+   "topics": [
+    "software",
+    "architecture"
+   ],
+   "why": "The baseline for deployable web apps.",
+   "age": "timeless"
+  },
+  {
+   "id": "pro-git",
+   "title": "Pro Git, 2nd edition",
+   "publisher": "Scott Chacon and Ben Straub",
+   "repo": "progit/progit2",
+   "ref": "main",
+   "include": [
+    "book/**/*.asc"
+   ],
+   "exclude": [],
+   "license": "CC-BY-NC-SA-3.0",
+   "topics": [
+    "software",
+    "git"
+   ],
+   "why": "The standard Git book.",
+   "age": "timeless"
+  },
+  {
+   "id": "missing-semester",
+   "title": "The Missing Semester of Your CS Education",
+   "publisher": "MIT instructors",
+   "repo": "missing-semester/missing-semester",
+   "ref": "master",
+   "include": [
+    "_2026/*.md",
+    "_2020/*.md"
+   ],
+   "exclude": [],
+   "license": "CC-BY-NC-SA-4.0",
+   "topics": [
+    "software",
+    "linux"
+   ],
+   "why": "Shell, Git, debugging and tooling that classes skip.",
+   "age": "timeless"
+  },
+  {
+   "id": "art-of-command-line",
+   "title": "The Art of Command Line",
+   "publisher": "Joshua Levy",
+   "repo": "jlevy/the-art-of-command-line",
+   "ref": "master",
+   "include": [
+    "README.md"
+   ],
+   "exclude": [],
+   "license": "CC-BY-SA-4.0",
+   "topics": [
+    "linux",
+    "software"
+   ],
+   "why": "One dense page of shell fluency.",
+   "age": "ageing: text last changed in 2023."
+  },
+  {
+   "id": "learn-go-with-tests",
+   "title": "Learn Go with Tests",
+   "publisher": "Chris James",
+   "repo": "quii/learn-go-with-tests",
+   "ref": "main",
+   "include": [
+    "*.md"
+   ],
+   "exclude": [],
+   "license": "MIT",
+   "topics": [
+    "software",
+    "testing"
+   ],
+   "why": "Teaches test-driven development by doing it.",
+   "age": "timeless: the method. Go details can change."
+  },
+  {
+   "id": "js-testing",
+   "title": "JavaScript Testing Best Practices",
+   "publisher": "Yoni Goldberg",
+   "repo": "goldbergyoni/javascript-testing-best-practices",
+   "ref": "master",
+   "include": [
+    "readme.md"
+   ],
+   "exclude": [],
+   "license": "MIT",
+   "topics": [
+    "software",
+    "testing",
+    "web"
+   ],
+   "why": "Fifty-plus testing rules with good and bad examples.",
+   "age": "ageing: text last changed in 2023. The rules hold; check tool names and versions."
+  },
+  {
+   "id": "node-best-practices",
+   "title": "Node.js Best Practices",
+   "publisher": "Yoni Goldberg",
+   "repo": "goldbergyoni/nodebestpractices",
+   "ref": "master",
+   "include": [
+    "README.md",
+    "sections/**/*.md"
+   ],
+   "exclude": [
+    "**/*.??.md",
+    "**/*.??-??.md",
+    "**/*.????????-??.md",
+    "**/*.basque.md",
+    "**/*.brazilian-portuguese.md",
+    "**/*.chinese.md",
+    "**/*.french.md",
+    "**/*.hebrew.md",
+    "**/*.indonesian.md",
+    "**/*.japanese.md",
+    "**/*.korean.md",
+    "**/*.polish.md",
+    "**/*.russian.md",
+    "**/*.spanish.md",
+    "**/*.german.md",
+    "**/*.italian.md",
+    "**/*.turkish.md"
+   ],
+   "license": "CC-BY-SA-4.0",
+   "topics": [
+    "software",
+    "web",
+    "security"
+   ],
+   "why": "Error handling, structure, security and production practice for Node.",
+   "age": "current: the publisher still updates it."
+  },
+  {
+   "id": "system-design-primer",
+   "title": "The System Design Primer",
+   "publisher": "Donne Martin",
+   "repo": "donnemartin/system-design-primer",
+   "ref": "master",
+   "include": [
+    "README.md",
+    "solutions/system_design/**/README.md"
+   ],
+   "exclude": [],
+   "license": "CC-BY-4.0",
+   "topics": [
+    "software",
+    "architecture"
+   ],
+   "why": "Caching, queues, sharding and tradeoffs, with worked designs.",
+   "age": "ageing: the ideas hold, but check product names and numbers."
+  },
+  {
+   "id": "aosa",
+   "title": "The Architecture of Open Source Applications",
+   "publisher": "AOSA authors",
+   "repo": "aosabook/aosabook",
+   "ref": "main",
+   "include": [
+    "docs/en/**/*.html",
+    "docs/en/**/*.md"
+   ],
+   "exclude": [],
+   "license": "CC-BY-3.0",
+   "topics": [
+    "software",
+    "architecture"
+   ],
+   "why": "The people who built real systems explain how they work.",
+   "age": "ageing: written around 2011 and 2012. Good for how designers think, not for how these programs work today."
+  },
+  {
+   "id": "strong-migrations",
+   "title": "Strong Migrations",
+   "publisher": "Andrew Kane",
+   "repo": "ankane/strong_migrations",
+   "ref": "master",
+   "include": [
+    "README.md"
+   ],
+   "exclude": [],
+   "license": "MIT",
+   "topics": [
+    "software",
+    "database"
+   ],
+   "why": "The best short list of Postgres migrations that lock tables, and the safe version of each.",
+   "age": "current: the publisher still updates it."
+  },
+  {
+   "id": "postgres-best-practices",
+   "title": "Postgres best practices for agents",
+   "publisher": "Supabase",
+   "repo": "supabase/agent-skills",
+   "ref": "main",
+   "include": [
+    "skills/supabase-postgres-best-practices/references/[a-z]*.md"
+   ],
+   "exclude": [],
+   "license": "MIT",
+   "topics": [
+    "software",
+    "database",
+    "security"
+   ],
+   "why": "Indexes, locks, pooling and row level security, written for coding agents.",
+   "age": "current: the publisher still updates it."
+  },
+  {
+   "id": "pagerduty-ir",
+   "title": "PagerDuty Incident Response",
+   "publisher": "PagerDuty",
+   "repo": "PagerDuty/incident-response-docs",
+   "ref": "master",
+   "include": [
+    "docs/**/*.md"
+   ],
+   "exclude": [],
+   "license": "Apache-2.0",
+   "topics": [
+    "operations",
+    "incident-response",
+    "security"
+   ],
+   "why": "A real company's on-call and incident process.",
+   "age": "timeless"
+  },
+  {
+   "id": "pagerduty-postmortems",
+   "title": "PagerDuty Postmortems",
+   "publisher": "PagerDuty",
+   "repo": "PagerDuty/postmortem-docs",
+   "ref": "master",
+   "include": [
+    "docs/**/*.md"
+   ],
+   "exclude": [],
+   "license": "Apache-2.0",
+   "topics": [
+    "operations",
+    "incident-response"
+   ],
+   "why": "How to write a blameless postmortem.",
+   "age": "timeless"
+  },
+  {
+   "id": "mdn-web",
+   "title": "MDN: web security, HTTP and accessibility",
+   "publisher": "Mozilla and contributors",
+   "repo": "mdn/content",
+   "ref": "main",
+   "include": [
+    "files/en-us/web/security/**/*.md",
+    "files/en-us/web/http/guides/**/*.md",
+    "files/en-us/web/accessibility/**/*.md"
+   ],
+   "exclude": [],
+   "license": "CC-BY-SA-2.5",
+   "topics": [
+    "software",
+    "web",
+    "security"
+   ],
+   "why": "The reference for how the web platform behaves.",
+   "age": "current: the publisher still updates it."
+  },
+  {
+   "id": "twelve-factor-agents",
+   "title": "12-Factor Agents",
+   "publisher": "HumanLayer",
+   "repo": "humanlayer/12-factor-agents",
+   "ref": "main",
+   "include": [
+    "README.md",
+    "content/*.md"
+   ],
+   "exclude": [],
+   "license": "Apache-2.0 / CC-BY-SA-4.0",
+   "topics": [
+    "ai-agents",
+    "software"
+   ],
+   "why": "How to build LLM software that holds up in production.",
+   "age": "ageing: last changed in September 2025, and agent building moves fast."
+  },
+  {
+   "id": "claude-cookbook-agents",
+   "title": "Claude Cookbook: agent patterns",
+   "publisher": "Anthropic",
+   "repo": "anthropics/claude-cookbooks",
+   "ref": "main",
+   "include": [
+    "patterns/agents/*.md",
+    "patterns/agents/*.ipynb"
+   ],
+   "exclude": [],
+   "license": "MIT",
+   "topics": [
+    "ai-agents"
+   ],
+   "why": "Working code for the common agent workflows.",
+   "age": "current: the publisher still updates it."
+  },
+  {
+   "id": "mcp-docs",
+   "title": "Model Context Protocol docs and specification",
+   "publisher": "MCP project",
+   "repo": "modelcontextprotocol/modelcontextprotocol",
+   "ref": "main",
+   "include": [
+    "docs/docs/2026-07-28/**/*.mdx",
+    "docs/specification/2026-07-28/**/*.mdx"
+   ],
+   "exclude": [],
+   "license": "MIT / Apache-2.0 / CC-BY-4.0",
+   "topics": [
+    "ai-agents",
+    "security"
+   ],
+   "why": "How tool servers work, including security best practices.",
+   "age": "current: the publisher still updates it."
+  },
+  {
+   "id": "prompt-guide",
+   "title": "Prompt Engineering Guide",
+   "publisher": "DAIR.AI",
+   "repo": "dair-ai/Prompt-Engineering-Guide",
+   "ref": "main",
+   "include": [
+    "pages/techniques/*.en.mdx",
+    "pages/introduction/*.en.mdx",
+    "pages/risks/*.en.mdx",
+    "pages/research/*.en.mdx"
+   ],
+   "exclude": [],
+   "license": "MIT",
+   "topics": [
+    "ai-agents"
+   ],
+   "why": "Prompting and RAG methods with paper references.",
+   "age": "current: the publisher still updates it."
+  },
+  {
+   "id": "owasp-aisvs",
+   "title": "OWASP AI Security Verification Standard",
+   "publisher": "OWASP",
+   "repo": "OWASP/AISVS",
+   "ref": "main",
+   "include": [
+    "1.0/en/*.md"
+   ],
+   "exclude": [],
+   "license": "CC-BY-SA-4.0",
+   "topics": [
+    "security",
+    "ai-agents"
+   ],
+   "why": "Checkable security requirements for AI apps, including agents, tool use, MCP and AI-written code.",
+   "age": "current: the publisher still updates it."
+  },
+  {
+   "id": "owasp-ai-testing",
+   "title": "OWASP AI Testing Guide",
+   "publisher": "OWASP",
+   "repo": "OWASP/www-project-ai-testing-guide",
+   "ref": "main",
+   "include": [
+    "Document/content/**/*.md",
+    "Document/content/*.md"
+   ],
+   "exclude": [],
+   "license": "CC-BY-SA-4.0",
+   "topics": [
+    "security",
+    "ai-agents",
+    "testing"
+   ],
+   "why": "How to test an AI system for attacks and failures, step by step.",
+   "age": "current: the publisher still updates it."
+  },
+  {
+   "id": "project-codeguard",
+   "title": "Project CodeGuard",
+   "publisher": "CoSAI (OASIS)",
+   "repo": "cosai-oasis/project-codeguard",
+   "ref": "main",
+   "include": [
+    "skills/codeguard/references/*.md"
+   ],
+   "exclude": [],
+   "license": "CC-BY-4.0 (rules; see LICENSE.md)",
+   "topics": [
+    "security",
+    "ai-agents",
+    "software"
+   ],
+   "why": "Secure coding rules written for AI coding agents to follow.",
+   "age": "current: the publisher still updates it."
+  },
+  {
+   "id": "trailofbits-skills",
+   "title": "Trail of Bits security skills",
+   "publisher": "Trail of Bits",
+   "repo": "trailofbits/skills",
+   "ref": "main",
+   "include": [
+    "plugins/*/skills/*/SKILL.md"
+   ],
+   "exclude": [
+    "plugins/code-improver/tests/**"
+   ],
+   "license": "CC-BY-SA-4.0",
+   "topics": [
+    "security",
+    "ai-agents",
+    "testing"
+   ],
+   "why": "How a top security firm has agents audit code, prove bugs and check patches. Reference text here, not installed skills.",
+   "age": "current: the publisher still updates it."
+  }
+ ],
+ "link_only": [
+  {
+   "title": "Operating Systems: Three Easy Pieces",
+   "author": "Remzi and Andrea Arpaci-Dusseau",
+   "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/",
+   "topics": [
+    "software",
+    "linux"
+   ],
+   "why": "The best free operating systems book."
+  },
+  {
+   "title": "Building Secure and Reliable Systems",
+   "author": "Google",
+   "url": "https://google.github.io/building-secure-and-reliable-systems/raw/toc.html",
+   "topics": [
+    "security",
+    "software"
+   ],
+   "why": "Security and reliability designed together. Free to read; I found no license text on the pages, so it is not copied."
+  },
+  {
+   "title": "Designing Data-Intensive Applications",
+   "author": "Martin Kleppmann",
+   "url": "https://dataintensive.net/",
+   "topics": [
+    "software",
+    "database"
+   ],
+   "why": "The best book on databases and distributed systems. Paid."
+  },
+  {
+   "title": "Security Engineering, 3rd edition",
+   "author": "Ross Anderson",
+   "url": "https://www.cl.cam.ac.uk/archive/rja14/book.html",
+   "topics": [
+    "security"
+   ],
+   "why": "How real systems fail, across every field."
+  },
+  {
+   "title": "PortSwigger Web Security Academy",
+   "author": "PortSwigger",
+   "url": "https://portswigger.net/web-security",
+   "topics": [
+    "security",
+    "web"
+   ],
+   "why": "The best free hands-on web security labs."
+  },
+  {
+   "title": "Use The Index, Luke",
+   "author": "Markus Winand",
+   "url": "https://use-the-index-luke.com/",
+   "topics": [
+    "software",
+    "database"
+   ],
+   "why": "SQL indexing explained for developers."
+  },
+  {
+   "title": "Amazon Builders' Library",
+   "author": "AWS",
+   "url": "https://aws.amazon.com/builders-library/",
+   "topics": [
+    "software",
+    "operations"
+   ],
+   "why": "Timeouts, retries and deploys as run at Amazon."
+  },
+  {
+   "title": "Building effective agents",
+   "author": "Anthropic",
+   "url": "https://www.anthropic.com/engineering/building-effective-agents",
+   "topics": [
+    "ai-agents"
+   ],
+   "why": "When to use a workflow, when to use an agent."
+  },
+  {
+   "title": "Crafting Interpreters",
+   "author": "Robert Nystrom",
+   "url": "https://craftinginterpreters.com/",
+   "topics": [
+    "software"
+   ],
+   "why": "Build a language twice. A great way to level up."
+  }
+ ]
+}

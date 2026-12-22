@@ -1,0 +1,315 @@
+{
+ "mcp-docs:docs/docs/2026-07-28/getting-started/intro.mdx": {
+  "What can MCP enable?": [
+   "what can I do once my AI is hooked up to my own apps",
+   "can an AI assistant read my calendar and notes and act on them"
+  ],
+  "Why does MCP matter?": [
+   "why use a shared standard instead of writing custom glue for every AI app"
+  ],
+  "Broad ecosystem support": [
+   "if I build one tool server will it work in both Claude and ChatGPT"
+  ]
+ },
+ "mcp-docs:docs/docs/2026-07-28/learn/architecture.mdx": {
+  "Participants": [
+   "what's the difference between the host, the client and the server in MCP"
+  ],
+  "Transport layer": [
+   "how do an AI app and its tool server actually talk to each other"
+  ],
+  "Primitives": [
+   "what kinds of things can an MCP server offer to an AI"
+  ],
+  "Statelessness and discovery": [
+   "does an MCP server remember anything between two requests"
+  ],
+  "Why Notifications Matter": [
+   "how does the AI app find out that a server's tools changed"
+  ]
+ },
+ "mcp-docs:docs/docs/2026-07-28/learn/server-concepts.mdx": {
+  "Core Server Features": [
+   "what's the difference between tools, resources and prompts in MCP"
+  ],
+  "How Resources Work": [
+   "how do I give an AI files or data to read without letting it take actions"
+  ],
+  "How Prompts Work": [
+   "can my server offer ready made templates that a user picks from"
+  ],
+  "Example: Multi-Server Travel Planning": [
+   "can one assistant use several servers together to plan a trip"
+  ]
+ },
+ "mcp-docs:docs/docs/2026-07-28/learn/client-concepts.mdx": {
+  "Elicitation": [
+   "can a tool server stop and ask the user a question in the middle of a job"
+  ],
+  "Deprecated Features": [
+   "are roots and sampling still ok to use in a new MCP project"
+  ]
+ },
+ "mcp-docs:docs/docs/2026-07-28/develop/build-server.mdx": {
+  "What we'll be building": [
+   "is there a beginner tutorial for making a weather tool an AI can use"
+  ],
+  "Core MCP Concepts": [
+   "what three things can an MCP server give to an AI app"
+  ],
+  "Logging in MCP Servers": [
+   "my MCP server breaks as soon as I add a print statement, why"
+  ],
+  "Quick Examples": [
+   "where should log messages go in a server that talks over stdin and stdout"
+  ]
+ },
+ "mcp-docs:docs/docs/2026-07-28/develop/build-client.mdx": {
+  "Setting Up Your API Key": [
+   "how do I keep my AI API key out of git when building a chat client"
+  ],
+  "Query Processing Logic": [
+   "how do I write the loop where the AI asks for a tool and I run it"
+  ],
+  "How It Works": [
+   "what happens step by step when I ask a chatbot something that needs a tool"
+  ],
+  "Server Path Issues": [
+   "my MCP client can't find the server script on Windows"
+  ],
+  "Response Timing": [
+   "why does the first answer from my MCP client take so long"
+  ],
+  "Common Error Messages": [
+   "my MCP client says connection closed, what should I look at"
+  ]
+ },
+ "mcp-docs:docs/docs/2026-07-28/develop/clients/client-best-practices.mdx": {
+  "Progressive Tool Discovery": [
+   "all my connected tools are eating up the AI's context, what can I do"
+  ],
+  "Programmatic Tool Calling / Code Mode": [
+   "can the model write a script that calls many tools instead of one at a time"
+  ],
+  "Interaction with Prompt Caching": [
+   "does adding tools in the middle of a chat make it cost more"
+  ]
+ },
+ "mcp-docs:docs/docs/2026-07-28/develop/connect-local-servers.mdx": {
+  "Installing the Filesystem Server": [
+   "how do I let Claude Desktop read and write files on my computer"
+  ],
+  "How Approval Works": [
+   "will Claude ask me before it changes files on my machine"
+  ],
+  "Troubleshooting": [
+   "I added a server to Claude Desktop but it doesn't show up"
+  ]
+ },
+ "mcp-docs:docs/docs/2026-07-28/develop/connect-remote-servers.mdx": {
+  "Understanding Remote MCP Servers": [
+   "what's the difference between a tool server on my laptop and one on the internet"
+  ],
+  "Best Practices for Using Remote MCP Servers": [
+   "how do I decide if an online MCP server is ok to connect to"
+  ]
+ },
+ "mcp-docs:docs/docs/2026-07-28/tools/debugging.mdx": {
+  "Server-side logging": [
+   "where should a local MCP server write its logs so it doesn't break"
+  ],
+  "Working directory": [
+   "my server works in the terminal but can't find its files when Claude starts it"
+  ],
+  "Environment variables": [
+   "my MCP server doesn't see my environment variables, how do I pass them"
+  ],
+  "Server startup": [
+   "my MCP server won't even start, what are the usual causes"
+  ],
+  "Viewing logs": [
+   "where are the Claude Desktop MCP log files on a Mac"
+  ],
+  "Testing changes": [
+   "I changed my server code but Claude still uses the old version"
+  ]
+ },
+ "mcp-docs:docs/docs/2026-07-28/tools/inspector.mdx": {
+  "Quickstart": [
+   "how can I test my MCP server without hooking it up to a chatbot"
+  ],
+  "Inspecting published servers": [
+   "how do I try out somebody's published MCP server package before using it"
+  ]
+ },
+ "mcp-docs:docs/docs/2026-07-28/tools/inspector/cli.mdx": {
+  "Verify a server in CI": [
+   "can I automatically check my MCP server on every push"
+  ]
+ },
+ "mcp-docs:docs/docs/2026-07-28/tools/inspector/security.mdx": {
+  "Where the backend listens": [
+   "is it safe to open the MCP Inspector to my whole network"
+  ],
+  "stdio servers run as you": [
+   "what permissions does a local MCP server get when I start it"
+  ]
+ },
+ "mcp-docs:docs/docs/2026-07-28/tutorials/security/authorization.mdx": {
+  "When Should You Use Authorization?": [
+   "does my MCP server need a login or can I leave it open"
+  ],
+  "Choosing an Authorization Server": [
+   "should I write my own login system for my MCP server or use an existing one"
+  ],
+  "Testing the Server": [
+   "how do I check that my MCP server rejects people without a token"
+  ],
+  "Common Pitfalls and How to Avoid Them": [
+   "what do people get wrong when adding login to an MCP server"
+  ]
+ },
+ "mcp-docs:docs/docs/2026-07-28/tutorials/security/local-server-security.mdx": {
+  "What a Local Server Can Touch": [
+   "can an MCP server I install read all my files and SSH keys"
+  ],
+  "Threats This Guide Addresses": [
+   "what are the ways a tool server on my laptop could turn on me"
+  ],
+  "Ask Whether It Needs to Run Locally": [
+   "should I run this MCP server on my machine or use a hosted one"
+  ],
+  "Check Provenance Before You Install": [
+   "how do I tell a real MCP package from a copycat one"
+  ],
+  "Treat Tool Definitions as Untrusted Input": [
+   "can a tool's description trick my AI into doing something bad"
+  ],
+  "Run Servers in an Isolated Environment": [
+   "should I put MCP servers in a container"
+  ],
+  "Isolate Credentials": [
+   "how do I stop one tool server from seeing all my API keys"
+  ],
+  "Limit Filesystem Access": [
+   "how much of my disk should I let a file tool see"
+  ],
+  "Control Network Egress": [
+   "how do I keep a local tool from sending my data out to the internet"
+  ],
+  "Checklist": [
+   "give me a quick safety checklist for the MCP servers on my computer"
+  ]
+ },
+ "mcp-docs:docs/docs/2026-07-28/tutorials/security/security_best_practices.mdx": {
+  "Token Passthrough": [
+   "can my MCP server just forward the user's token to another API"
+  ],
+  "Attack Description": [
+   "how can someone skip the consent screen on a server that proxies logins"
+  ],
+  "State Handle Hijacking": [
+   "what if someone guesses the cart or workflow id my MCP server hands out"
+  ],
+  "Local MCP Server Compromise": [
+   "could a one click MCP install run a nasty command on my computer"
+  ],
+  "Server-Side Request Forgery (SSRF)": [
+   "can a bad MCP server make my app call private internal addresses"
+  ],
+  "Common Mistakes": [
+   "is it bad to ask for full access permissions up front in my MCP app"
+  ]
+ },
+ "mcp-docs:docs/specification/2026-07-28/architecture/index.mdx": {
+  "Design Principles": [
+   "can one MCP server see my whole chat or what other servers are doing"
+  ]
+ },
+ "mcp-docs:docs/specification/2026-07-28/basic/authorization/index.mdx": {
+  "Protocol Requirements": [
+   "does a local stdio server need OAuth"
+  ],
+  "Error Handling": [
+   "which status code should my server send when a token is missing or lacks permission"
+  ],
+  "Token Requirements": [
+   "where do I put the access token when calling an MCP server"
+  ]
+ },
+ "mcp-docs:docs/specification/2026-07-28/basic/patterns/cancellation.mdx": {
+  "Timeouts": [
+   "what should happen if a tool call never answers"
+  ]
+ },
+ "mcp-docs:docs/specification/2026-07-28/basic/patterns/progress.mdx": {
+  "Progress Flow": [
+   "how can a slow tool tell the user how far along it is"
+  ]
+ },
+ "mcp-docs:docs/specification/2026-07-28/basic/transports/stdio.mdx": {
+  "Shutdown": [
+   "how should a client cleanly stop a local server it started"
+  ]
+ },
+ "mcp-docs:docs/specification/2026-07-28/basic/transports/streamable-http.mdx": {
+  "Security & Endpoint": [
+   "how do I stop random websites from talking to my local MCP server"
+  ],
+  "HTTP+SSE Transport (2024-11-05)": [
+   "is the old SSE way of connecting to MCP servers still supported"
+  ]
+ },
+ "mcp-docs:docs/specification/2026-07-28/client/elicitation.mdx": {
+  "Form Mode Security": [
+   "can my server pop up a form asking the user for a password"
+  ],
+  "URL Mode Elicitation for Sensitive Data": [
+   "how should an MCP server collect an API key or payment info safely"
+  ],
+  "Response Actions": [
+   "what happens if the user says no when a tool asks for more info"
+  ]
+ },
+ "mcp-docs:docs/specification/2026-07-28/client/sampling.mdx": {
+  "Model Preferences": [
+   "can a server pick which AI model the client uses"
+  ]
+ },
+ "mcp-docs:docs/specification/2026-07-28/deprecated.mdx": {
+  "Deprecated": [
+   "which parts of MCP are on the way out and what do I use instead"
+  ]
+ },
+ "mcp-docs:docs/specification/2026-07-28/server/tools.mdx": {
+  "User Interaction Model": [
+   "should there always be a human who can say no to a tool call"
+  ],
+  "Listing Tools": [
+   "how does the AI app get the list of tools from a server"
+  ],
+  "Tool Names": [
+   "what characters am I allowed to use in an MCP tool name"
+  ],
+  "Tool": [
+   "what do I need to write to describe a tool to an AI"
+  ],
+  "Tool with no parameters:": [
+   "how do I define a tool that takes no input at all"
+  ],
+  "Stateful Tools": [
+   "how can my tool remember a shopping cart between calls"
+  ],
+  "Error Handling": [
+   "how should my tool report a failure so the AI can try again"
+  ],
+  "Security Considerations": [
+   "should the app show me what it's about to send to a tool"
+  ]
+ },
+ "mcp-docs:docs/specification/2026-07-28/server/prompts.mdx": {
+  "User Interaction Model": [
+   "who chooses when an MCP prompt gets used, the person or the AI"
+  ]
+ }
+}

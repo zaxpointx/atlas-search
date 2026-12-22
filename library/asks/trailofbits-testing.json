@@ -1,0 +1,216 @@
+{
+ "trailofbits-testing:content/docs/fuzzing/_index.md": {
+  "Fuzzing": [
+   "is there a way to find bugs by throwing random junk at my program"
+  ],
+  "Terminology": [
+   "what do words like harness, corpus and seed mean when testing with random input"
+  ],
+  "Pros and cons of fuzzing": [
+   "what kinds of bugs will throwing random input at my code miss"
+  ],
+  "The default fuzzing algorithm is mutation-based  and evolutionary": [
+   "how does a fuzzer get smarter about which inputs to try next"
+  ],
+  "What to fuzz": [
+   "which parts of my program are worth testing with random data"
+  ]
+ },
+ "trailofbits-testing:content/docs/fuzzing/c-cpp/_index.md": {
+  "When should I use which fuzzer?": [
+   "libFuzzer or AFL++, which one should I pick for my C program"
+  ]
+ },
+ "trailofbits-testing:content/docs/fuzzing/c-cpp/10-libfuzzer/index.md": {
+  "Compile a fuzz test": [
+   "how do I build a C++ test that feeds random input to one function"
+  ],
+  "Re-execute a test case": [
+   "the fuzzer saved a crash file, how do I run just that input again"
+  ]
+ },
+ "trailofbits-testing:content/docs/fuzzing/c-cpp/11-aflpp/index.md": {
+  "Usage": [
+   "why does AFL++ complain when my starting input folder is empty"
+  ],
+  "Standard input (stdin) fuzzing": [
+   "can I fuzz a program that just reads from the keyboard input stream"
+  ],
+  "Multi-core fuzzing": [
+   "how do I use all my CPU cores to find crashes faster"
+  ]
+ },
+ "trailofbits-testing:content/docs/fuzzing/c-cpp/techniques/01-coverage/index.md": {
+  "Coverage analysis": [
+   "how do I see which lines of my code the random tests actually reached"
+  ]
+ },
+ "trailofbits-testing:content/docs/fuzzing/c-cpp/techniques/02-obstacles/index.md": {
+  "SUT patching: Overcoming obstacles": [
+   "a checksum check keeps rejecting all my random test inputs, how do I get past it"
+  ]
+ },
+ "trailofbits-testing:content/docs/fuzzing/techniques/01-writing-harnesses.md": {
+  "Beyond byte arrays": [
+   "how do I fuzz a function that takes numbers and strings instead of raw bytes"
+  ],
+  "Practical harness rules": [
+   "what should I avoid doing inside a fuzz test so it runs well"
+  ]
+ },
+ "trailofbits-testing:content/docs/fuzzing/techniques/02-dictionary.md": {
+  "Fuzzing dictionary": [
+   "can I give the fuzzer a list of keywords my file format uses"
+  ]
+ },
+ "trailofbits-testing:content/docs/fuzzing/techniques/03-asan.md": {
+  "AddressSanitizer": [
+   "my C program reads past an array but never crashes, how do I catch that"
+  ]
+ },
+ "trailofbits-testing:content/docs/fuzzing/techniques/05-faq.md": {
+  "The fuzzer is showing crashes, but when I run the SUT on the test cases outside of the fuzzer, then no crash is shown. What is happening?": [
+   "the fuzzer says it crashed but the same input works fine when I run it myself"
+  ],
+  "When should I stop fuzzing?": [
+   "how long should I let random testing run before I call it done"
+  ],
+  "Should I keep the corpus confidential or make it public?": [
+   "is it ok to publish the test inputs my fuzzer collected"
+  ],
+  "My fuzzer is not finding anything. What are indicators that there is a bug in the fuzzing setup?": [
+   "my fuzzer has run for days with zero crashes, is my setup broken"
+  ]
+ },
+ "trailofbits-testing:content/docs/fuzzing/3-python.md": {
+  "Fuzzing pure Python code": [
+   "how do I throw random inputs at a Python function to find bugs"
+  ]
+ },
+ "trailofbits-testing:content/docs/fuzzing/10-ossfuzz.md": {
+  "OSS-Fuzz": [
+   "does Google really test open source projects for bugs for free"
+  ],
+  "Using your project with OSS-Fuzz": [
+   "how do I get my open source library tested nonstop on Google's machines"
+  ]
+ },
+ "trailofbits-testing:content/docs/fuzzing/rust/10-cargo-fuzz/index.md": {
+  "Write a fuzz test": [
+   "what's the easiest way to fuzz a function in a Rust project"
+  ]
+ },
+ "trailofbits-testing:content/docs/crypto/constant_time_tool/_index.md": {
+  "Constant time analysis tooling": [
+   "can someone steal a key just by timing how long my code takes"
+  ],
+  "Common constant time violation patterns": [
+   "which code patterns leak secrets through how long they take to run"
+  ]
+ },
+ "trailofbits-testing:content/docs/crypto/wycheproof/_index.md": {
+  "Overview": [
+   "is there a set of ready made tests to check my crypto code against known attacks"
+  ]
+ },
+ "trailofbits-testing:content/docs/languages/c-cpp/10-bug-classes.md": {
+  "C/C++ bug classes": [
+   "what are the usual security bugs people make in C and C++"
+  ]
+ },
+ "trailofbits-testing:content/docs/languages/c-cpp/_index.md": {
+  "Security Checklist for C/C++ Programs": [
+   "is there a checklist for reviewing C code for security holes"
+  ]
+ },
+ "trailofbits-testing:content/docs/languages/rust/10-security-overview.md": {
+  "Safety and security": [
+   "if I write my app in Rust is it automatically secure"
+  ],
+  "Arithmetic errors": [
+   "can numbers still overflow or lose precision in Rust"
+  ]
+ },
+ "trailofbits-testing:content/docs/languages/rust/20-dynamic-analysis.md": {
+  "Test order shuffling": [
+   "my Rust tests pass only when they run in a certain order, how do I catch that"
+  ],
+  "Miri": [
+   "what tool finds undefined behavior in unsafe Rust code"
+  ],
+  "Property testing with proptest": [
+   "how do I test a Rust function with many random values instead of one example"
+  ],
+  "Gaps in test coverage": [
+   "how do I know if my tests would even notice a bug in the code"
+  ]
+ },
+ "trailofbits-testing:content/docs/languages/rust/40-gotchas.md": {
+  "For safe code": [
+   "what mistakes should I look for when reviewing normal Rust code"
+  ],
+  "For unsafe code": [
+   "what should I double check in a Rust unsafe block"
+  ]
+ },
+ "trailofbits-testing:content/docs/languages/rust/50-memory-zeroization.md": {
+  "Rust memory zeroization": [
+   "how do I make sure a password is really wiped from memory in Rust"
+  ]
+ },
+ "trailofbits-testing:content/docs/languages/rust/80-supply-chain-analysis.md": {
+  "cargo-supply-chain": [
+   "how many strangers am I trusting when I add a Rust crate"
+  ],
+  "cargo-deny": [
+   "how do I block Rust dependencies with a bad license automatically"
+  ],
+  "Looking for vulnerabilities": [
+   "how do I check my Rust dependencies for known security holes"
+  ]
+ },
+ "trailofbits-testing:content/docs/static-analysis/semgrep/_index.md": {
+  "Semgrep": [
+   "is there a quick tool that searches my code for risky patterns"
+  ],
+  "Benefits of using Semgrep": [
+   "how do I stop an old bug from sneaking back into the code"
+  ]
+ },
+ "trailofbits-testing:content/docs/static-analysis/codeql/_index.md": {
+  "CodeQL": [
+   "is there a way to ask questions about my code like it was a database"
+  ],
+  "Ideal use case": [
+   "when is CodeQL worth the trouble over a simpler scanner"
+  ]
+ },
+ "trailofbits-testing:content/docs/static-analysis/codeql/00-installation.md": {
+  "Building a database": [
+   "what do I have to do before I can run CodeQL on my project"
+  ]
+ },
+ "trailofbits-testing:content/docs/web/burp/_index.md": {
+  "1. What is it?": [
+   "what do security testers use to see and change web requests"
+  ]
+ },
+ "trailofbits-testing:content/docs/web/burp/stepbystep/_index.md": {
+  "Preparing the proxy": [
+   "how do I get started catching my own site's traffic in Burp"
+  ]
+ },
+ "trailofbits-testing:content/docs/web/burp/stepbystep/02-workingmanually/01-repeater/_index.md": {
+  "Burp Repeater": [
+   "how do I resend a web request with small changes to see what happens"
+  ]
+ },
+ "trailofbits-testing:content/docs/web/burp/stepbystep/02-workingmanually/02-intruder/_index.md": {
+  "Burp Intruder": [
+   "how do I automatically try hundreds of values in one web request"
+  ],
+  "Wordlists": [
+   "where do testers get lists of inputs to try on a website"
+  ]
+ }
+}

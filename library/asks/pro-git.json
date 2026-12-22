@@ -1,0 +1,494 @@
+{
+ "pro-git:book/01-introduction/sections/about-version-control.asc": {
+  "About Version Control": [
+   "is there something better than copying my folder every time I change it"
+  ],
+  "Distributed Version Control Systems": [
+   "if the server dies, does everyone's copy still have the full history"
+  ]
+ },
+ "pro-git:book/01-introduction/sections/first-time-setup.asc": {
+  "Your Identity": [
+   "git says it doesn't know who I am when I try to save"
+  ],
+  "Your Editor": [
+   "git opens a weird text editor and I can't get out, how do I change it"
+  ],
+  "Your default branch name": [
+   "make new repos start with main instead of master"
+  ],
+  "Checking Your Settings": [
+   "see all my current git settings"
+  ]
+ },
+ "pro-git:book/01-introduction/sections/help.asc": {
+  "Getting Help": [
+   "how do I look up what a git command does without internet"
+  ]
+ },
+ "pro-git:book/01-introduction/sections/installing.asc": {
+  "Installing on macOS": [
+   "how do I put git on my mac"
+  ],
+  "Installing on Windows": [
+   "how do I put git on my windows computer"
+  ]
+ },
+ "pro-git:book/01-introduction/sections/what-is-git.asc": {
+  "Snapshots, Not Differences": [
+   "does git store the whole file each time or only the changes"
+  ],
+  "Nearly Every Operation Is Local": [
+   "can I use git on a plane with no internet"
+  ],
+  "The Three States": [
+   "what does modified, staged and committed mean"
+  ]
+ },
+ "pro-git:book/02-git-basics/sections/aliases.asc": {
+  "Git Aliases": [
+   "I'm tired of typing long git commands, can I make shortcuts"
+  ]
+ },
+ "pro-git:book/02-git-basics/sections/getting-a-repository.asc": {
+  "Initializing a Repository in an Existing Directory": [
+   "turn a folder I already have into a git project"
+  ],
+  "Cloning an Existing Repository": [
+   "download someone's project with all its history"
+  ]
+ },
+ "pro-git:book/02-git-basics/sections/recording-changes.asc": {
+  "Checking the Status of Your Files": [
+   "how do I see which files I changed"
+  ],
+  "Tracking New Files": [
+   "my new file isn't being saved by git"
+  ],
+  "Short Status": [
+   "what do the letters M and A and question marks mean in git status"
+  ],
+  "Ignoring Files": [
+   "how do I stop git from adding certain files like logs"
+  ],
+  "Viewing Your Staged and Unstaged Changes": [
+   "show me exactly what lines I changed before saving"
+  ],
+  "Skipping the Staging Area": [
+   "can I commit without running add first"
+  ],
+  "Removing Files": [
+   "stop tracking a file but keep it on my computer"
+  ],
+  "Moving Files": [
+   "how do I rename a file so git knows about it"
+  ]
+ },
+ "pro-git:book/02-git-basics/sections/remotes.asc": {
+  "Adding Remote Repositories": [
+   "connect my local project to an online repo"
+  ],
+  "Fetching and Pulling from Your Remotes": [
+   "what's the difference between fetch and pull"
+  ],
+  "Pushing to Your Remotes": [
+   "my push got rejected because someone else pushed first"
+  ],
+  "Renaming and Removing Remotes": [
+   "change the name of a remote or delete it"
+  ]
+ },
+ "pro-git:book/02-git-basics/sections/tagging.asc": {
+  "Creating Tags": [
+   "mark this commit as version 1.0"
+  ],
+  "Tagging Later": [
+   "I forgot to mark an old release, can I do it now"
+  ],
+  "Sharing Tags": [
+   "my version tag doesn't show up online after I push"
+  ],
+  "Deleting Tags": [
+   "delete a version tag I made by mistake"
+  ]
+ },
+ "pro-git:book/02-git-basics/sections/undoing.asc": {
+  "Undoing Things": [
+   "I just committed but forgot to include a file"
+  ],
+  "Unstaging a Staged File": [
+   "I added the wrong file, how do I take it out before committing"
+  ],
+  "Unmodifying a Modified File": [
+   "throw away my changes and go back to the last saved version"
+  ]
+ },
+ "pro-git:book/02-git-basics/sections/viewing-history.asc": {
+  "Viewing the Commit History": [
+   "how do I see a list of everything that was changed in the past"
+  ],
+  "Limiting Log Output": [
+   "show only commits from last week by one person"
+  ]
+ },
+ "pro-git:book/03-git-branching/sections/basic-branching-and-merging.asc": {
+  "Basic Branching": [
+   "I need to fix something urgent while in the middle of another feature"
+  ],
+  "Basic Merging": [
+   "how do I put my finished branch back into main"
+  ],
+  "Basic Merge Conflicts": [
+   "git put weird arrows and equal signs in my file"
+  ]
+ },
+ "pro-git:book/03-git-branching/sections/branch-management.asc": {
+  "Branch Management": [
+   "which of my branches are already merged and safe to delete"
+  ],
+  "Changing a branch name": [
+   "I named my branch wrong, how do I rename it"
+  ],
+  "Changing the master branch name": [
+   "change master to main for the whole project"
+  ]
+ },
+ "pro-git:book/03-git-branching/sections/nutshell.asc": {
+  "Branches in a Nutshell": [
+   "what is a branch really, is it a copy of all my files"
+  ],
+  "Creating a New Branch": [
+   "how do I make a new branch"
+  ]
+ },
+ "pro-git:book/03-git-branching/sections/rebasing.asc": {
+  "The Basic Rebase": [
+   "move my commits so they sit on top of the latest main"
+  ],
+  "The Perils of Rebasing": [
+   "I rebased something my friends already pulled and now it's a mess"
+  ],
+  "Rebase vs. Merge": [
+   "should I merge or rebase to combine my branches"
+  ]
+ },
+ "pro-git:book/03-git-branching/sections/remote-branches.asc": {
+  "Pushing": [
+   "share my new branch with my teammates"
+  ],
+  "Tracking Branches": [
+   "make my branch follow the one on the server"
+  ],
+  "Deleting Remote Branches": [
+   "how do I delete a branch on the server"
+  ]
+ },
+ "pro-git:book/03-git-branching/sections/workflows.asc": {
+  "Long-Running Branches": [
+   "keep one branch stable and another for new stuff"
+  ],
+  "Topic Branches": [
+   "should I make a new branch for every little feature"
+  ]
+ },
+ "pro-git:book/04-git-server/sections/generating-ssh-key.asc": {
+  "Generating Your SSH Public Key": [
+   "how do I make a key so I can log in without a password"
+  ]
+ },
+ "pro-git:book/04-git-server/sections/git-on-a-server.asc": {
+  "Putting the Bare Repository on a Server": [
+   "how do I host my own git repo on my server"
+  ]
+ },
+ "pro-git:book/05-distributed-git/sections/contributing.asc": {
+  "Commit Guidelines": [
+   "what makes a good commit when working with others"
+  ],
+  "Forked Public Project": [
+   "how do I contribute to a project I don't have permission to push to"
+  ]
+ },
+ "pro-git:book/05-distributed-git/sections/distributed-workflows.asc": {
+  "Integration-Manager Workflow": [
+   "how do big open source projects decide what gets merged"
+  ]
+ },
+ "pro-git:book/05-distributed-git/sections/maintaining.asc": {
+  "Applying Patches from Email": [
+   "someone emailed me a patch file, how do I apply it"
+  ],
+  "Checking Out Remote Branches": [
+   "try out a contributor's branch on my computer"
+  ],
+  "Rebasing and Cherry-Picking Workflows": [
+   "grab just one commit from another branch"
+  ]
+ },
+ "pro-git:book/06-github/sections/1-setting-up-account.asc": {
+  "SSH Access": [
+   "set up my key on github so it stops asking for my password"
+  ],
+  "Two Factor Authentication": [
+   "protect my github account in case my password leaks"
+  ]
+ },
+ "pro-git:book/06-github/sections/2-contributing.asc": {
+  "Forking Projects": [
+   "make my own copy of somebody's github project to change"
+  ],
+  "Creating a Pull Request": [
+   "ask a project owner to accept my changes"
+  ],
+  "Keeping up with Upstream": [
+   "my copy of the project is behind the original"
+  ],
+  "Task Lists": [
+   "make a checklist with boxes in a github comment"
+  ],
+  "Images": [
+   "how do I put a screenshot in a github issue"
+  ]
+ },
+ "pro-git:book/06-github/sections/3-maintaining.asc": {
+  "Adding Collaborators": [
+   "let my friend push to my github project"
+  ],
+  "Managing Pull Requests": [
+   "someone sent me a pull request, how do I check it and merge it"
+  ],
+  "README": [
+   "what file shows on the front page of my github project"
+  ],
+  "CONTRIBUTING": [
+   "tell people the rules before they send me changes"
+  ],
+  "Transferring a Project": [
+   "give my github project to another user"
+  ]
+ },
+ "pro-git:book/06-github/sections/4-managing-organization.asc": {
+  "Teams": [
+   "give groups of people different access to our github projects"
+  ],
+  "Audit Log": [
+   "see who did what in our github organization"
+  ]
+ },
+ "pro-git:book/06-github/sections/5-scripting.asc": {
+  "Hooks": [
+   "make github tell my server whenever someone pushes"
+  ],
+  "Changing the Status of a Pull Request": [
+   "mark a pull request as failed from my own script"
+  ]
+ },
+ "pro-git:book/07-git-tools/sections/advanced-merging.asc": {
+  "Aborting a Merge": [
+   "this merge is a disaster, how do I get back to before it"
+  ],
+  "Ignoring Whitespace": [
+   "merge shows conflicts everywhere just because of spaces"
+  ],
+  "Undoing Merges": [
+   "I merged the wrong branch, how do I undo it"
+  ],
+  "Our or Theirs Preference": [
+   "in every conflict just take my version"
+  ]
+ },
+ "pro-git:book/07-git-tools/sections/bundling.asc": {
+  "Bundling": [
+   "send a git repo to someone on a usb stick"
+  ]
+ },
+ "pro-git:book/07-git-tools/sections/credentials.asc": {
+  "Credential Storage": [
+   "git asks for my username and password every single time"
+  ]
+ },
+ "pro-git:book/07-git-tools/sections/debugging.asc": {
+  "File Annotation": [
+   "who wrote this line of code and when"
+  ],
+  "Binary Search": [
+   "find which commit broke my app without checking each one"
+  ]
+ },
+ "pro-git:book/07-git-tools/sections/interactive-staging.asc": {
+  "Staging Patches": [
+   "commit only some of the changes in a file"
+  ]
+ },
+ "pro-git:book/07-git-tools/sections/rerere.asc": {
+  "Rerere": [
+   "I keep solving the same merge conflict over and over"
+  ]
+ },
+ "pro-git:book/07-git-tools/sections/reset.asc": {
+  "The Role of Reset": [
+   "what does git reset really do"
+  ],
+  "Step 3: Updating the Working Directory (--hard)": [
+   "I ran reset hard, what did that change"
+  ],
+  "Squashing": [
+   "turn my last three commits into one using reset"
+  ],
+  "With Paths": [
+   "what is the real difference between git checkout and git reset"
+  ]
+ },
+ "pro-git:book/07-git-tools/sections/revision-selection.asc": {
+  "RefLog Shortnames": [
+   "see where my branch was yesterday"
+  ],
+  "Double Dot": [
+   "which commits are on my branch but not on main"
+  ]
+ },
+ "pro-git:book/07-git-tools/sections/rewriting-history.asc": {
+  "Changing the Last Commit": [
+   "fix a typo in my last commit message"
+  ],
+  "Changing Multiple Commit Messages": [
+   "change the message of a commit from a while ago"
+  ],
+  "Squashing Commits": [
+   "combine several messy commits into a single one"
+  ],
+  "Splitting a Commit": [
+   "split one big commit into two smaller ones"
+  ],
+  "Deleting a commit": [
+   "how do I remove one old commit completely from history"
+  ],
+  "Removing a File from Every Commit": [
+   "I committed a password or huge file long ago, erase it from all history"
+  ],
+  "Changing Email Addresses Globally": [
+   "I used the wrong email in all my commits"
+  ]
+ },
+ "pro-git:book/07-git-tools/sections/searching.asc": {
+  "Git Grep": [
+   "search for a word in all files of a git project"
+  ],
+  "Git Log Searching": [
+   "find when a certain variable was first added or removed"
+  ],
+  "Line Log Search": [
+   "show the history of just one function"
+  ]
+ },
+ "pro-git:book/07-git-tools/sections/signing.asc": {
+  "Signing Your Work": [
+   "prove that a commit was really made by me"
+  ]
+ },
+ "pro-git:book/07-git-tools/sections/stashing-cleaning.asc": {
+  "Stashing Your Work": [
+   "save my unfinished work for later without committing it"
+  ],
+  "Cleaning your Working Directory": [
+   "delete all the junk files git doesn't track"
+  ]
+ },
+ "pro-git:book/07-git-tools/sections/submodules.asc": {
+  "Starting with Submodules": [
+   "use another git project inside mine"
+  ],
+  "Cloning a Project with Submodules": [
+   "I cloned a project and one of its folders is empty"
+  ],
+  "Switching from subdirectories to submodules": [
+   "I changed a folder into a submodule and switching branches broke"
+  ]
+ },
+ "pro-git:book/07-git-tools/sections/subtree-merges.asc": {
+  "Subtree Merging": [
+   "include another project in a subfolder without submodules"
+  ]
+ },
+ "pro-git:book/08-customizing-git/sections/attributes.asc": {
+  "Diffing Binary Files": [
+   "can git show differences between two word documents"
+  ],
+  "export-ignore": [
+   "leave some files out when I zip up the project"
+  ]
+ },
+ "pro-git:book/08-customizing-git/sections/config.asc": {
+  "commit.template": [
+   "give everybody the same starting text for commit messages"
+  ],
+  "help.autocorrect": [
+   "git should guess what I meant when I mistype a command"
+  ],
+  "core.autocrlf": [
+   "windows and mac line endings make every line look changed"
+  ],
+  "receive.denyNonFastForwards": [
+   "stop people from force pushing to our server"
+  ]
+ },
+ "pro-git:book/08-customizing-git/sections/hooks.asc": {
+  "Client-Side Hooks": [
+   "run my own script before every commit"
+  ],
+  "post-receive": [
+   "do something on the server automatically after someone pushes"
+  ]
+ },
+ "pro-git:book/08-customizing-git/sections/policy.asc": {
+  "Enforcing a Specific Commit-Message Format": [
+   "reject pushes with badly written commit messages"
+  ]
+ },
+ "pro-git:book/09-git-and-other-scms/sections/client-svn.asc": {
+  "git svn": [
+   "my work uses subversion but I want to use git"
+  ]
+ },
+ "pro-git:book/09-git-and-other-scms/sections/import-svn.asc": {
+  "Subversion": [
+   "move an old subversion project over to git with its history"
+  ]
+ },
+ "pro-git:book/10-git-internals/sections/maintenance.asc": {
+  "Data Recovery": [
+   "I deleted a branch and lost my commits, can I get them back"
+  ],
+  "Removing Objects": [
+   "my repo is gigantic because someone once committed a huge file"
+  ]
+ },
+ "pro-git:book/10-git-internals/sections/objects.asc": {
+  "Git Objects": [
+   "what is git actually storing inside the hidden folder"
+  ],
+  "Tree Objects": [
+   "how does git remember file names and folders"
+  ]
+ },
+ "pro-git:book/10-git-internals/sections/packfiles.asc": {
+  "Packfiles": [
+   "how does git keep all that history without using tons of space"
+  ]
+ },
+ "pro-git:book/A-git-in-other-environments/sections/bash.asc": {
+  "Git in Bash": [
+   "show my current branch in the bash prompt"
+  ]
+ },
+ "pro-git:book/A-git-in-other-environments/sections/guis.asc": {
+  "gitk and git-gui": [
+   "I don't like the terminal, is there an app with buttons for git"
+  ]
+ },
+ "pro-git:book/A-git-in-other-environments/sections/zsh.asc": {
+  "Git in Zsh": [
+   "tab completion for git in zsh"
+  ]
+ }
+}

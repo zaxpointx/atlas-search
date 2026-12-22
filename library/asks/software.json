@@ -1,0 +1,534 @@
+{
+ "software:guides/agent-architecture-teardown/README.md": {
+  "Agent architecture teardown": [
+   "how are AI coding agents actually built on the inside"
+  ],
+  "1. The one idea that explains everything: model plus harness": [
+   "what is the difference between an AI model and an AI agent",
+   "do coding agents use embeddings to search my code",
+   "what does the word harness mean for AI agents"
+  ],
+  "The shared skeleton": [
+   "what steps does an AI agent repeat until it finishes a task",
+   "when should I use a fixed workflow instead of a full agent"
+  ],
+  "Claude Code": [
+   "what happens if I type while Claude Code is still working",
+   "where does Claude Code save my past conversations"
+  ],
+  "OpenHands": [
+   "how can an agent pick up where it left off after a crash",
+   "store everything an agent does as a list of events and replay it"
+  ],
+  "SWE-agent and mini-swe-agent": [
+   "what is the smallest coding agent that still works well",
+   "how do I stop my agent from running forever or spending too much",
+   "what should my agent do when the model's reply can't be parsed"
+  ],
+  "Devin": [
+   "how does Devin work and what has the company shared about it"
+  ],
+  "The agent-computer interface (ACI)": [
+   "do better tools make an AI agent smarter without changing the model",
+   "how many lines of a file should I show an AI at once",
+   "my agent keeps breaking files with bad edits, how do I catch that"
+  ],
+  "Anthropic's edit tool and \"poka-yoke\" design": [
+   "why does the AI's file edit fail when the text appears twice",
+   "agent gets lost with file paths after changing folders"
+  ],
+  "Claude Code's tool set": [
+   "what built-in tools does Claude Code have",
+   "do lots of connected tools fill up the AI's memory before I use them"
+  ],
+  "Code as the action: CodeAct": [
+   "should an agent write code to act or call tools with JSON",
+   "can an agent work with nothing but a command line"
+  ],
+  "Tool design rules from Anthropic": [
+   "how do I write good tools for an AI agent",
+   "should I turn every API endpoint into its own tool for the AI",
+   "what should an error message say so an agent can fix its mistake"
+  ],
+  "Layer 1: instructions the human writes": [
+   "where do I put rules so a coding agent reads them every time",
+   "how long should my CLAUDE.md file be",
+   "why does Claude sometimes ignore what I wrote in the instructions file"
+  ],
+  "Layer 2: notes the agent writes for itself": [
+   "can an AI agent keep its own notes between sessions",
+   "is it safe to rely on the summaries an agent writes for itself"
+  ],
+  "Layer 3: the full record": [
+   "should I save the full log of everything my agent did"
+  ],
+  "Why it matters": [
+   "why does giving an AI more text sometimes make it do worse"
+  ],
+  "The techniques, with who uses them": [
+   "my chat with the AI got too long, how do I shrink it without losing things",
+   "what gets lost when a conversation is automatically summarized",
+   "how can an agent load files only when it needs them"
+  ],
+  "A weird new failure: context anxiety": [
+   "why does the AI rush and cut corners near the end of a long session"
+  ],
+  "Claude Code subagents": [
+   "why would I use a subagent instead of doing it all in one chat",
+   "how do I make my own helper agent in Claude Code",
+   "can a subagent start more subagents"
+  ],
+  "OpenHands delegation": [
+   "how does OpenHands hand part of a job to another agent"
+  ],
+  "Devin's subagents and Cognition's arguments": [
+   "why do several agents writing code together make a mess",
+   "does having a second AI review the code find real bugs",
+   "when should a cheaper model ask a smarter one for help"
+  ],
+  "Anthropic's research system (the counterexample)": [
+   "when is a team of AI agents better than one",
+   "how much more do multiple agents cost in tokens"
+  ],
+  "Where code runs": [
+   "how do I run an AI agent so it can't wreck my computer",
+   "is the sandbox in Claude Code enough to protect me from a bad repo",
+   "how do I keep my passwords away from the agent"
+  ],
+  "What the agent may do": [
+   "how do I block an AI agent from ever running certain commands",
+   "if I both allow and deny a command, which rule wins",
+   "can I undo what an agent changed"
+  ],
+  "SWE-bench": [
+   "how do people measure whether an AI can fix real bugs"
+  ],
+  "SWE-bench Verified": [
+   "why did they have to clean up the AI coding benchmark"
+  ],
+  "Why Verified stopped being trusted": [
+   "can I trust high scores on AI coding tests",
+   "what if the AI already saw the test answers in training"
+  ],
+  "Beyond issue fixing": [
+   "tests for AI agents that use the command line instead of fixing issues"
+  ],
+  "How to build your own evals": [
+   "how do I test whether my own AI agent is getting better",
+   "my agent works most of the time, how do I measure consistency",
+   "how many test tasks do I need to start checking an agent"
+  ],
+  "9. National-lab science agents": [
+   "how are AI agents at national labs different from coding assistants"
+  ],
+  "The DOE frame: the Genesis Mission": [
+   "what is the Genesis Mission for science and AI",
+   "is the Department of Energy making skills for AI coding tools"
+  ],
+  "Argonne: Academy, a framework built for federated science": [
+   "how do you run AI agents across several supercomputers",
+   "what happens to a message sent to an agent that is offline",
+   "how do agents pass huge files to each other quickly"
+  ],
+  "Argonne: LLM agents orchestrating Aurora": [
+   "AI agents that run thousands of chemistry jobs on a supercomputer",
+   "robot lab where AI picks the next experiment"
+  ],
+  "ORNL: co-scientist plus compute agent": [
+   "what AI agents is Oak Ridge building for scientists",
+   "an AI that steers a beam experiment while the scientists watch",
+   "why split a science assistant into a chat agent and a compute agent"
+  ],
+  "How lab agents differ from coding agents": [
+   "why can't a science lab just use a normal coding agent"
+  ],
+  "10. Side-by-side comparison": [
+   "compare Claude Code, OpenHands, SWE-agent and Devin side by side"
+  ],
+  "11. What is not public": [
+   "what do we still not know about how these AI agents work"
+  ],
+  "12. Design lessons": [
+   "what are the most important lessons for building my own AI agent",
+   "should I let agents work in parallel or one at a time",
+   "how do I make sure a rule is never broken by the agent"
+  ]
+ },
+ "software:guides/building-software-in-2026.md": {
+  "The short version": [
+   "what is the hard part of programming now that AI writes code"
+  ],
+  "How people build now": [
+   "does AI really make programmers faster",
+   "do developers trust the code that AI writes",
+   "when an AI says it fixed a security problem, is it usually true",
+   "does writing a spec first lead to fewer bugs"
+  ],
+  "Rules I would build by": [
+   "how do I make an AI prove that it fixed a bug",
+   "should I merge code I don't understand",
+   "what do I do first if a password leaked in my code"
+  ],
+  "Try it this week": [
+   "small exercise for using AI to check my app's security"
+  ],
+  "Not settled": [
+   "what is still unknown about coding with AI"
+  ]
+ },
+ "software:guides/whats-this-called.md": {
+  "The customer got charged twice": [
+   "my customer clicked pay once but got billed two times",
+   "how do I stop a form from being submitted twice"
+  ],
+  "Two people saved, and one person's work vanished": [
+   "two people edited the same thing and one set of changes disappeared",
+   "how do I warn someone that the page changed while they were editing"
+  ],
+  "It works alone but breaks when two things happen at once": [
+   "my code only breaks when lots of people use it at the same time",
+   "two people bought the last ticket at the same moment",
+   "does putting it in a transaction stop two requests from clashing",
+   "my threads all add to one counter and the total is wrong every time"
+  ],
+  "One page fires hundreds of tiny database queries": [
+   "my page is slow because it asks the database for each item separately",
+   "why does loading a list of 100 posts run 101 queries"
+  ],
+  "Changing a table froze the whole app": [
+   "I added a column and the whole site stopped responding",
+   "how do I change a big table without taking the app down"
+  ],
+  "Going to page 5,000 is very slow": [
+   "the later pages of my list take forever to load",
+   "better way to do next page than skipping rows"
+  ],
+  "People keep seeing old data after an update": [
+   "I changed my profile picture but still see the old one",
+   "users don't see the new price until much later"
+  ],
+  "Times are off by a few hours": [
+   "events in my app show up at the wrong hour",
+   "how should I store dates so they work in every country"
+  ],
+  "One slow service takes everything else down": [
+   "one broken service made my entire site go down",
+   "how do I stop calling something that keeps failing"
+  ],
+  "Everyone retries at once and makes the outage worse": [
+   "the server came back and got crushed right away by everyone reconnecting",
+   "how long should my app wait before trying again"
+  ],
+  "Too many visitors and it falls over": [
+   "my site crashes when it suddenly gets popular",
+   "should I turn some visitors away to keep the site up"
+  ],
+  "Memory keeps climbing until it crashes": [
+   "my app uses more and more RAM until it dies",
+   "restarting fixes it for a day then it slows down again"
+  ],
+  "If this one machine dies, we are done": [
+   "everything runs on one server and that scares me"
+  ],
+  "We have backups but never tried to use one": [
+   "how do I know my backups will really work when I need them"
+  ],
+  "The alarm goes off all night and people ignore it": [
+   "I get so many alerts that I stopped reading them",
+   "which problems should wake someone up at night"
+  ],
+  "Nobody agrees how reliable is reliable enough": [
+   "how much downtime is okay for my app",
+   "what is an error budget and who decides it"
+  ],
+  "I cannot follow one request across services": [
+   "how do I trace what one user did through all my different services",
+   "logs from five services and I can't tell which lines belong together"
+  ],
+  "After an outage everyone looks for someone to blame": [
+   "how do we talk about an outage without blaming someone"
+  ],
+  "The test passes on my computer and fails on theirs": [
+   "tests pass on my laptop but fail on GitHub"
+  ],
+  "The test fails sometimes for no reason": [
+   "my test randomly fails and then passes when I run it again",
+   "is it ok to just rerun a test until it passes"
+  ],
+  "I want only a few users to get the new version first": [
+   "how do I try a new version on a few people before everyone",
+   "turn a feature off without shipping a new version"
+  ],
+  "The new release broke things": [
+   "I just released an update and everything is broken, what first",
+   "should I fix the bug or go back to the old version"
+  ],
+  "It used to work and I do not know which change broke it": [
+   "something broke in the last hundred commits, how do I find which one"
+  ],
+  "I deleted commits I needed": [
+   "I accidentally erased my git commits, can I get them back",
+   "git reset hard deleted my work"
+  ],
+  "Reviews turn into arguments about style": [
+   "my team keeps fighting about tabs and spaces in code reviews"
+  ],
+  "The code is a mess and I am scared to touch it": [
+   "how do I clean up old messy code without breaking it"
+  ],
+  "The AI agent gets worse the longer it runs": [
+   "the chatbot starts forgetting things and making mistakes in long chats",
+   "why is my agent great at first and dumb after an hour"
+  ],
+  "People cannot read the text on the screen": [
+   "light gray text on my site is hard to read, what is the rule"
+  ],
+  "The page is useless without a mouse": [
+   "someone can't use my website with just a keyboard",
+   "pressing tab skips right past my buttons"
+  ],
+  "Only one person knows how it works, and they might leave": [
+   "only one person understands our code, what if they quit",
+   "how do we stop depending on one teammate who knows everything"
+  ]
+ },
+ "software:projects/classic-code-reading.md": {
+  "Classic code to read": [
+   "famous programs with code small enough to read and learn from"
+  ],
+  "Git internals (Pro Git chapter 10)": [
+   "how does Git really store my files",
+   "what is inside the hidden .git folder",
+   "can I back up a repo by copying one folder"
+  ],
+  "DOOM source code and the Game Engine Black Book": [
+   "can I read the source code of the original Doom",
+   "how did old games do fast 3D without a graphics card"
+  ],
+  "TeX and its doubling bug bounty": [
+   "programmer who pays people for finding bugs in his software",
+   "example of software that is basically finished"
+  ]
+ },
+ "software:projects/compilers-and-languages.md": {
+  "Compilers and languages": [
+   "how do I learn how programming languages are made"
+  ],
+  "Crafting Interpreters (free online)": [
+   "I want to make my own programming language, where do I start",
+   "free book that shows every line of code for building an interpreter"
+  ],
+  "CompCert, the formally verified C compiler": [
+   "can the compiler itself put bugs in my program",
+   "a C compiler that is mathematically proven correct"
+  ]
+ },
+ "software:projects/courses-and-books.md": {
+  "Courses and books": [
+   "best free courses and books for learning serious software engineering"
+  ],
+  "Operating Systems: Three Easy Pieces": [
+   "free textbook on how operating systems work",
+   "what does the operating system do while my program runs"
+  ],
+  "Designing Data-Intensive Applications": [
+   "best book for understanding how big databases and data systems work",
+   "is Designing Data-Intensive Applications free to read online"
+  ],
+  "Software Engineering at Google (free online book)": [
+   "how does Google keep a giant codebase from falling apart",
+   "free book about code review, testing and dependencies"
+  ],
+  "The Architecture of Open Source Applications": [
+   "where do the people who built real programs explain their design",
+   "small complete programs I can rebuild to learn, like a web crawler"
+  ],
+  "CMU 15-445 Database Systems and BusTub": [
+   "build my own database for a free college class",
+   "can I get my homework graded if I don't go to that school"
+  ],
+  "MIT 6.5840 Distributed Systems (labs in Go)": [
+   "hands-on course for making many computers work together in Go",
+   "learn how servers keep the same data when messages get lost"
+  ]
+ },
+ "software:projects/data-and-io.md": {
+  "Data and I/O at scale": [
+   "how do scientists store and move gigantic amounts of data"
+  ],
+  "HDF5: a data format built to last decades": [
+   "file format that can still be opened decades later",
+   "how do you change a file format without breaking old files"
+  ],
+  "Rucio and the Worldwide LHC Computing Grid": [
+   "how does CERN keep track of copies of its data around the world",
+   "system where I say how many copies I want and it keeps fixing itself"
+  ]
+ },
+ "software:projects/databases-and-storage.md": {
+  "TigerBeetle TIGER_STYLE and the VOPR simulator": [
+   "strict coding rules for software that handles money",
+   "how do you test years of database failures in minutes",
+   "should I leave assertions on in the real product"
+  ]
+ },
+ "software:projects/distributed-systems.md": {
+  "Distributed systems": [
+   "how do groups of computers agree and survive crashes"
+  ],
+  "Raft consensus algorithm and the etcd raft library": [
+   "how do servers pick a leader when one dies",
+   "easiest way to understand how computers agree on something"
+  ],
+  "Google's classic systems papers (Spanner, Dapper and peers)": [
+   "Google papers that shaped modern databases and cloud tools",
+   "how can a database stay correct all over the world when clocks are off",
+   "where did tracing requests across services come from"
+  ],
+  "Jepsen analyses of distributed databases": [
+   "does my database really keep the promises on its website",
+   "who tests databases by cutting the network"
+  ]
+ },
+ "software:projects/engineering-practice-guides.md": {
+  "Engineering practice guides": [
+   "rules and guides that NASA and labs use for writing software"
+  ],
+  "IDEAS-ECP, Better Scientific Software (BSSw.io) and PSIP": [
+   "simple way to help a small team improve how it codes",
+   "how do scientists learn to write better software"
+  ],
+  "Research software engineering community: US-RSE, Institute for Research Software and Software Carpentry": [
+   "is there a job writing software for scientists",
+   "free beginner lessons on the shell, Git and Python for research"
+  ],
+  "The Power of Ten: Rules for Developing Safety-Critical Code": [
+   "short list of coding rules for software that can't fail",
+   "why do some teams ban recursion"
+  ],
+  "How ECP Delivered a Software Ecosystem for Exascale (lessons learned paper)": [
+   "how do you manage hundreds of people building software together",
+   "honest write-up of what went wrong in a huge government software project"
+  ],
+  "NASA Software Engineering and Assurance Handbook (NPR 7150.2 and NASA-STD-8739.8)": [
+   "how does NASA write software when a bug could kill someone",
+   "is NASA's software rulebook open to the public"
+  ]
+ },
+ "software:projects/flight-and-safety-critical.md": {
+  "Flight and safety-critical software": [
+   "how is spacecraft software made when nobody can go fix it"
+  ],
+  "F Prime (F'): JPL's flight software framework behind Ingenuity": [
+   "what software flew the helicopter on Mars",
+   "can I build a project with real NASA flight code on my laptop"
+  ],
+  "NASA core Flight System (cFS)": [
+   "free NASA software that runs satellites",
+   "how can the same program run on many different spacecraft computers"
+  ]
+ },
+ "software:projects/hpc-performance-portability.md": {
+  "HPC and performance portability": [
+   "one program that runs fast on different kinds of processors"
+  ],
+  "Legion: data-centric task-based parallel runtime": [
+   "let the computer figure out which parts can run at the same time",
+   "change how a program is spread over a supercomputer without breaking it"
+  ]
+ },
+ "software:projects/operating-systems.md": {
+  "Operating systems and kernels": [
+   "projects for learning how an operating system kernel is built"
+  ],
+  "Linux kernel development process documentation": [
+   "how do thousands of people work on Linux without chaos",
+   "how do I send a change to the Linux kernel",
+   "how often does a new Linux kernel come out"
+  ],
+  "seL4, the formally verified microkernel": [
+   "is there an operating system core proven to have no bugs",
+   "what does a math proof about code not cover"
+  ]
+ },
+ "software:projects/practice-and-challenges.md": {
+  "Practice and challenges": [
+   "build it yourself projects that give real feedback"
+  ],
+  "Build Your Own X": [
+   "tutorials for making my own Git, Docker or database from scratch",
+   "good portfolio project ideas that teach how things really work"
+  ],
+  "Gossip Glomers distributed systems challenges": [
+   "puzzles for learning how networked computers fail",
+   "practice building a chat between servers that survives lost messages"
+  ]
+ },
+ "software:projects/reliability-and-operations.md": {
+  "Reliability and operations": [
+   "where do I learn to keep a website running"
+  ],
+  "How Complex Systems Fail": [
+   "why do big accidents never have just one cause",
+   "ten minute read on why complicated systems break"
+  ],
+  "Amazon Builders' Library": [
+   "how does Amazon handle retries and too much traffic",
+   "free articles from engineers who run giant websites"
+  ],
+  "Cloudflare public post-mortems": [
+   "what caused the big Cloudflare outage in November 2025",
+   "real outage reports I can read to learn from",
+   "how can one settings change break half the internet"
+  ],
+  "Google SRE books (three free online)": [
+   "free Google books about keeping services running",
+   "learn to run software, not just write it"
+  ]
+ },
+ "software:projects/science-at-scale.md": {
+  "Science at scale": [
+   "what software do physicists use to make big discoveries"
+  ],
+  "CERN ROOT: the LHC's data analysis framework": [
+   "what program do scientists at CERN use to analyze collisions",
+   "how do you move a whole field off a 25 year old file format"
+  ],
+  "PyCBC: gravitational-wave search software": [
+   "how did software find the first gravitational waves",
+   "analyze real black hole data in Python",
+   "how do you find a faint signal hidden in lots of noise"
+  ]
+ },
+ "software:projects/simulation-frameworks.md": {
+  "Simulation frameworks": [
+   "free programs that simulate physics and nuclear reactors"
+  ],
+  "OpenMC: open-source Monte Carlo reactor physics": [
+   "simulate a nuclear reactor on my laptop with Python"
+  ],
+  "Geant4: simulating particles passing through matter": [
+   "simulate how radiation goes through a wall or a body",
+   "what tool do cancer treatment and space researchers use to model particles"
+  ]
+ },
+ "software:projects/verification-and-testing.md": {
+  "Verification and testing": [
+   "how do the best teams prove their software works"
+  ],
+  "How SQLite Is Tested (590x more test code than product code)": [
+   "how is SQLite tested so well",
+   "how do I test what happens if the power goes out during a save",
+   "how do I test my program running out of memory"
+  ],
+  "FoundationDB deterministic simulation testing": [
+   "how do I replay a bug that happens once in a billion times",
+   "run a whole fake cluster inside one program to find bugs"
+  ],
+  "TLA+ and how AWS used formal methods": [
+   "how do I find mistakes in a design before I write any code",
+   "does Amazon use math to check its systems",
+   "is TLA+ hard to learn for a normal programmer"
+  ]
+ }
+}

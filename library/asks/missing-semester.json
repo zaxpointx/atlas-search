@@ -1,0 +1,311 @@
+{
+ "missing-semester:_2020/command-line.md": {
+  "Killing a process": [
+   "my program is frozen in the terminal, how do I stop it"
+  ],
+  "Pausing and backgrounding processes": [
+   "keep a command running after I close the terminal"
+  ],
+  "Terminal Multiplexers": [
+   "split one terminal window into several panes"
+  ],
+  "Aliases": [
+   "make a short name for a long command"
+  ],
+  "Dotfiles": [
+   "keep my terminal settings the same on all my computers"
+  ],
+  "Key based authentication": [
+   "log into a server without typing my password"
+  ],
+  "Copying files over SSH": [
+   "copy a file from my laptop to a server"
+  ],
+  "Port Forwarding": [
+   "open a website running on a remote machine in my own browser"
+  ]
+ },
+ "missing-semester:_2020/course-shell.md": {
+  "What is the shell?": [
+   "what is that black window with text where hackers type"
+  ],
+  "Navigating in the shell": [
+   "how do I move between folders by typing"
+  ],
+  "Connecting programs": [
+   "send the output of one command into another"
+  ]
+ },
+ "missing-semester:_2020/data-wrangling.md": {
+  "Regular expressions": [
+   "find text that matches a pattern like a phone number"
+  ],
+  "awk -- another editor": [
+   "print only the second column of a text file"
+  ],
+  "Analyzing data": [
+   "add up a list of numbers from the command line"
+  ]
+ },
+ "missing-semester:_2020/debugging-profiling.md": {
+  "Debuggers": [
+   "pause my program and look at the variables"
+  ],
+  "Static Analysis": [
+   "catch mistakes in my code without running it"
+  ],
+  "CPU": [
+   "which part of my code is the slowest",
+   "how do I find out where a slow data program is spending its time"
+  ],
+  "Memory": [
+   "my c program keeps using more and more memory"
+  ],
+  "Resource Monitoring": [
+   "see what's using all my cpu and disk right now"
+  ]
+ },
+ "missing-semester:_2020/editors.md": {
+  "Which editor to learn?": [
+   "which text editor should I learn"
+  ],
+  "Modal editing": [
+   "vim keeps beeping and won't let me type"
+  ],
+  "Movement": [
+   "move around quickly in vim without the mouse"
+  ],
+  "Macros": [
+   "repeat the same edit on hundreds of lines"
+  ]
+ },
+ "missing-semester:_2020/metaprogramming.md": {
+  "Build systems": [
+   "only rebuild the parts of my project that changed"
+  ]
+ },
+ "missing-semester:_2020/potpourri.md": {
+  "Keyboard remapping": [
+   "turn caps lock into something useful"
+  ],
+  "Daemons": [
+   "run a program in the background all the time"
+  ],
+  "Backups": [
+   "what's a good way to back up my files"
+  ],
+  "VPNs": [
+   "does a vpn really make me safer"
+  ],
+  "Booting + Live USBs": [
+   "fix my computer by starting it from a usb stick"
+  ]
+ },
+ "missing-semester:_2020/qa.md": {
+  "When do I use Python versus a Bash scripts versus some other language?": [
+   "should I write this small script in bash or python"
+  ],
+  "What is the difference between source script.sh and ./script.sh": [
+   "why does running my script not change the folder I'm in"
+  ],
+  "What are the places where various packages and tools are stored and how does referencing them work? What even is /bin or /lib?": [
+   "where do installed programs actually live on linux"
+  ],
+  "Should I apt-get install a python-whatever, or pip install whatever package?": [
+   "install a python package with pip or with apt"
+  ],
+  "What is the difference between Docker and a Virtual Machine?": [
+   "is docker the same as a virtual machine"
+  ],
+  "What are the advantages and disadvantages of each OS and how can we choose between them (e.g. choosing the best Linux distribution for our purposes)?": [
+   "which linux version should I start with"
+  ]
+ },
+ "missing-semester:_2020/security.md": {
+  "Entropy": [
+   "how strong is my password really"
+  ],
+  "Hash functions": [
+   "how do I check that a downloaded file wasn't changed"
+  ],
+  "Symmetric cryptography": [
+   "lock a file with a password so nobody else can read it"
+  ],
+  "Asymmetric cryptography": [
+   "how can someone send me a secret without us sharing a password first"
+  ],
+  "Password managers": [
+   "should I use one app to store all my passwords"
+  ],
+  "Two-factor authentication": [
+   "why isn't my password alone enough to keep an account safe"
+  ],
+  "Full disk encryption": [
+   "my laptop got stolen, can they read my files"
+  ]
+ },
+ "missing-semester:_2020/shell-tools.md": {
+  "Shell Scripting": [
+   "how do I write my first bash script with variables and loops"
+  ],
+  "Finding how to use commands": [
+   "the manual page is too long, just show me examples"
+  ],
+  "Finding files": [
+   "find a file when I only remember part of the name"
+  ],
+  "Finding code": [
+   "search inside all my code for a word"
+  ],
+  "Finding shell commands": [
+   "find a command I typed last week"
+  ]
+ },
+ "missing-semester:_2020/version-control.md": {
+  "Git's data model": [
+   "how does git think about history under the hood"
+  ]
+ },
+ "missing-semester:_2026/agentic-coding.md": {
+  "How AI models and agents work": [
+   "how do coding agents like claude code work inside"
+  ],
+  "Privacy": [
+   "does the ai coding tool send my code to the cloud"
+  ],
+  "Use cases": [
+   "what kinds of jobs can I hand to an ai coding agent"
+  ],
+  "Advanced agents": [
+   "give my coding agent instructions it reuses every time"
+  ],
+  "What to watch out for": [
+   "can I trust the code the ai wrote"
+  ]
+ },
+ "missing-semester:_2026/beyond-code.md": {
+  "One-way communication": [
+   "what should code comments and commit messages explain"
+  ],
+  "Contributing": [
+   "how do I report a bug so the maintainer will actually look"
+  ],
+  "Reviewing": [
+   "I'm a beginner, how can I review someone else's code"
+  ],
+  "Education": [
+   "how do I ask a technical question so people will help me"
+  ],
+  "AI etiquette": [
+   "is it rude to send people text or code written by ai"
+  ]
+ },
+ "missing-semester:_2026/code-quality.md": {
+  "Linting": [
+   "tool that warns me about bad habits in my code"
+  ],
+  "Code coverage": [
+   "how do I know which lines my tests never touch"
+  ],
+  "Pre-commit hooks": [
+   "run formatting and checks every time I commit"
+  ],
+  "Command runners": [
+   "one short command instead of remembering ten long ones"
+  ],
+  "Regular expressions": [
+   "match and replace text using patterns"
+  ],
+  "Limitations": [
+   "why can't I use a regex to read html"
+  ]
+ },
+ "missing-semester:_2026/command-line-environment.md": {
+  "Arguments": [
+   "how does my shell script read what I type after its name"
+  ],
+  "Streams": [
+   "save error messages to a file separately from normal output"
+  ],
+  "Environment variables": [
+   "set a variable so programs I run can see it"
+  ],
+  "Return codes": [
+   "how can a script tell if the last command worked"
+  ],
+  "Signals": [
+   "what really happens when I press control c"
+  ],
+  "Users, Files and Permissions": [
+   "permission denied when I try to run my script"
+  ],
+  "Remote Machines": [
+   "how do I connect to another computer from my terminal"
+  ],
+  "AI in the Shell": [
+   "use ai to write terminal commands for me"
+  ]
+ },
+ "missing-semester:_2026/course-shell.md": {
+  "Why should you care about it?": [
+   "why learn the terminal when apps have buttons"
+  ]
+ },
+ "missing-semester:_2026/debugging-profiling.md": {
+  "Printf Debugging and Logging": [
+   "should I just use print statements to find my bug"
+  ],
+  "Record-Replay Debugging": [
+   "the bug disappears whenever I try to look at it"
+  ],
+  "System Call Tracing": [
+   "my program hangs, what files or network is it waiting on"
+  ],
+  "Network Debugging": [
+   "look at the network traffic my program is sending"
+  ],
+  "Sanitizers": [
+   "my c code writes past the end of an array sometimes"
+  ],
+  "AI for Debugging": [
+   "is ai any good at helping me find bugs"
+  ],
+  "Benchmarking": [
+   "which of these two commands is faster"
+  ]
+ },
+ "missing-semester:_2026/development-environment.md": {
+  "Code intelligence and language servers": [
+   "how does my editor know where a function is defined"
+  ],
+  "AI-powered development": [
+   "difference between ai autocomplete, chat and agents in an editor"
+  ]
+ },
+ "missing-semester:_2026/shipping-code.md": {
+  "Dependencies & Environments": [
+   "two of my projects need different versions of the same package"
+  ],
+  "Artifacts & Packaging": [
+   "turn my python code into something others can install"
+  ],
+  "Releases & Versioning": [
+   "what does it mean when a version goes from 1.9 to 2.0"
+  ],
+  "Reproducibility": [
+   "works on my machine but nowhere else"
+  ],
+  "VMs & Containers": [
+   "pack my app with everything it needs to run"
+  ],
+  "Configuration": [
+   "where should my app read its settings from"
+  ],
+  "Services & Orchestration": [
+   "start my app, database and cache together with one command"
+  ],
+  "Publishing": [
+   "put my library online so others can download it"
+  ]
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "claude-cookbook-agents:patterns/agents/async_multi_agent_orchestration.ipynb": {
+  "Async Multi-Agent Orchestration with Claude": [
+   "how do I run several AI agents at once and let them message each other"
+  ],
+  "Part 2 · Async Subagents (dynamic spawn)": [
+   "how does a lead agent start helpers and keep working while they finish"
+  ]
+ },
+ "claude-cookbook-agents:patterns/agents/basic_workflows.ipynb": {
+  "Basic Multi-LLM Workflows": [
+   "how can I chain several model calls, run them side by side or send each input to the right prompt"
+  ]
+ },
+ "claude-cookbook-agents:patterns/agents/evaluator_optimizer.ipynb": {
+  "When to use this workflow": [
+   "can one model call write an answer and another one grade it until it is good"
+  ]
+ },
+ "claude-cookbook-agents:patterns/agents/latency_multi_agent.ipynb": {
+  "Multi-agent teams under latency pressure and budgets": [
+   "my team of agents takes too long, how do I make them care about time"
+  ],
+  "Conclusion": [
+   "did showing agents a clock actually make them finish sooner"
+  ]
+ },
+ "claude-cookbook-agents:patterns/agents/orchestrator_workers.ipynb": {
+  "Introduction": [
+   "how do I get one model to split up a task and hand the pieces to others"
+  ],
+  "When to use this workflow": [
+   "when is it better to let the model decide the subtasks instead of fixing them myself"
+  ],
+  "Limitations & Considerations": [
+   "what are the downsides of having a boss model and several worker models"
+  ]
+ }
+}

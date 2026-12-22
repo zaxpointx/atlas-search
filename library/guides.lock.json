@@ -1,0 +1,658 @@
+{
+ "aosa": {
+  "commit": "12308deff812eb3a4fa4e210ae5496e154961311",
+  "files": 147,
+  "fetched": "2026-12-21"
+ },
+ "art-of-command-line": {
+  "commit": "6b50745d2e788add2e8f1ed29010e72659a9a074",
+  "files": 1,
+  "fetched": "2026-12-21"
+ },
+ "claude-cookbook-agents": {
+  "commit": "6456e20168a6041444f863c702f8b742497b27a1",
+  "files": 6,
+  "fetched": "2026-12-21"
+ },
+ "github-actions-security": {
+  "commit": "a4eab8f4f44f37d2371411a7e9abd835d00086e5",
+  "files": 34,
+  "fetched": "2026-12-21"
+ },
+ "google-eng-practices": {
+  "commit": "3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c",
+  "files": 13,
+  "fetched": "2026-12-21"
+ },
+ "google-sre-book": {
+  "pages": {
+   "sre.google_sre-book_foreword.html": {
+    "url": "https://sre.google/sre-book/foreword/",
+    "sha256": "322610a8f1d8a8dfc37be1b536d07c8f18129ada280f58369167d1a0107b00c6"
+   },
+   "sre.google_sre-book_preface.html": {
+    "url": "https://sre.google/sre-book/preface/",
+    "sha256": "51ec15a4b30a9bf98220ac78f111ba644683e4f4b3d0300a877394d691fd50b5"
+   },
+   "sre.google_sre-book_introduction.html": {
+    "url": "https://sre.google/sre-book/introduction/",
+    "sha256": "276ea6ea9a759eeb585db5a0568b6159fbe834fc8065d90c4de2597ba97e75ca"
+   },
+   "sre.google_sre-book_production-environment.html": {
+    "url": "https://sre.google/sre-book/production-environment/",
+    "sha256": "c05f344298a1d8163950e6115742c719b3525d292f05cfc8b0207a12a1ad6c66"
+   },
+   "sre.google_sre-book_embracing-risk.html": {
+    "url": "https://sre.google/sre-book/embracing-risk/",
+    "sha256": "5849644147f54b7c96825fd2518fdbd1e4da359dd5f0ebdddd20224517d864a2"
+   },
+   "sre.google_sre-book_service-level-objectives.html": {
+    "url": "https://sre.google/sre-book/service-level-objectives/",
+    "sha256": "60851ff3487eef695bb59143b5123a79af081091ce8bf2909ad83ad924438365"
+   },
+   "sre.google_sre-book_eliminating-toil.html": {
+    "url": "https://sre.google/sre-book/eliminating-toil/",
+    "sha256": "26d7862ed18a3e303b568ce47799dd9e1b26b40e3568bbc97e138a85b5e4a57d"
+   },
+   "sre.google_sre-book_monitoring-distributed-systems.html": {
+    "url": "https://sre.google/sre-book/monitoring-distributed-systems/",
+    "sha256": "3117d94aca6d7422db18b210a4142718388523a4ea2082df539ffe9a8c4c2a75"
+   },
+   "sre.google_sre-book_automation-at-google.html": {
+    "url": "https://sre.google/sre-book/automation-at-google/",
+    "sha256": "65d280af3317a82af7f20a2101b66785064c57c56e2af1b9492a9da08ae5228e"
+   },
+   "sre.google_sre-book_release-engineering.html": {
+    "url": "https://sre.google/sre-book/release-engineering/",
+    "sha256": "0b537c19afa5255df8abf615ab2783a3cf818b1d79d7f8d1028cd6e1b288233d"
+   },
+   "sre.google_sre-book_simplicity.html": {
+    "url": "https://sre.google/sre-book/simplicity/",
+    "sha256": "a7cba2a6ee39961fdd370312f632d3cd61778b50d2a64a739032af49102c23e6"
+   },
+   "sre.google_sre-book_practical-alerting.html": {
+    "url": "https://sre.google/sre-book/practical-alerting/",
+    "sha256": "d0cc8657cae3db2682960687c12f57c9a8f26434ff29a7e6f3a5b98496c090a1"
+   },
+   "sre.google_sre-book_being-on-call.html": {
+    "url": "https://sre.google/sre-book/being-on-call/",
+    "sha256": "20368b0170349fed5f9f62d4a80108966a03335cc7552ef473d369c429403db8"
+   },
+   "sre.google_sre-book_effective-troubleshooting.html": {
+    "url": "https://sre.google/sre-book/effective-troubleshooting/",
+    "sha256": "ef7413400d0b49c66bbc10f2ca42a7ddd070bcb69791fef7322e15730d088d92"
+   },
+   "sre.google_sre-book_emergency-response.html": {
+    "url": "https://sre.google/sre-book/emergency-response/",
+    "sha256": "482484e038066f22fdb76d1cb34f1d6c6b8c988b0b1ac90f655389cc214a6496"
+   },
+   "sre.google_sre-book_managing-incidents.html": {
+    "url": "https://sre.google/sre-book/managing-incidents/",
+    "sha256": "7f50d2472877739e24f2bb31de56d68ca46521463232ce58125fc2d4ea8583cb"
+   },
+   "sre.google_sre-book_postmortem-culture.html": {
+    "url": "https://sre.google/sre-book/postmortem-culture/",
+    "sha256": "ef876f0a0f09a88f3acc3294ec24eb922751b0059cba8be271aa6fe8474656c5"
+   },
+   "sre.google_sre-book_tracking-outages.html": {
+    "url": "https://sre.google/sre-book/tracking-outages/",
+    "sha256": "6c44f455b3fb6d4398c3fb075e7a9b3681f5a12ba8a646bb5947cd227ed6ca1e"
+   },
+   "sre.google_sre-book_testing-reliability.html": {
+    "url": "https://sre.google/sre-book/testing-reliability/",
+    "sha256": "090d12e171de30b49c4228c54314af1f95e021c00270adcff0e5d5609c8e4c2e"
+   },
+   "sre.google_sre-book_software-engineering-in-sre.html": {
+    "url": "https://sre.google/sre-book/software-engineering-in-sre/",
+    "sha256": "a137c15c214b0d7fc63e562169342774203d0c8008365c68a4e6ef953d34a7e3"
+   },
+   "sre.google_sre-book_load-balancing-frontend.html": {
+    "url": "https://sre.google/sre-book/load-balancing-frontend/",
+    "sha256": "18a223169690f9df2ccd534337c28de4ea54c2e45e4a72f14bf3042072d2918f"
+   },
+   "sre.google_sre-book_load-balancing-datacenter.html": {
+    "url": "https://sre.google/sre-book/load-balancing-datacenter/",
+    "sha256": "4f35f553a8f72ddd1345e71f2bc9139117d21891113f6d518c7e85c14605748f"
+   },
+   "sre.google_sre-book_handling-overload.html": {
+    "url": "https://sre.google/sre-book/handling-overload/",
+    "sha256": "945d15db67ad15a7f5e75833f8c0d014c8dc61d57909f7a3abd48459ad12cc9e"
+   },
+   "sre.google_sre-book_addressing-cascading-failures.html": {
+    "url": "https://sre.google/sre-book/addressing-cascading-failures/",
+    "sha256": "d67024d52d72a1254c830d3c29e6d1b2afade88e133ffcff64b94711c2aaa11a"
+   },
+   "sre.google_sre-book_managing-critical-state.html": {
+    "url": "https://sre.google/sre-book/managing-critical-state/",
+    "sha256": "17189c0d9f3928de9ba1ee46e25daa6582fd4e9a9d8d0b5e82d911efaa0e009c"
+   },
+   "sre.google_sre-book_distributed-periodic-scheduling.html": {
+    "url": "https://sre.google/sre-book/distributed-periodic-scheduling/",
+    "sha256": "e99b3b4dd101a1914277cc8ae2c59fbaf2f4972ead30083cd9d773107a6aad8c"
+   },
+   "sre.google_sre-book_data-processing-pipelines.html": {
+    "url": "https://sre.google/sre-book/data-processing-pipelines/",
+    "sha256": "246bde884ed39f65177a885dbd79048e8c66b30572b8ac84018adb6bc68c1556"
+   },
+   "sre.google_sre-book_data-integrity.html": {
+    "url": "https://sre.google/sre-book/data-integrity/",
+    "sha256": "b92a15e5121f9e4a8788e46edccae31ea0eb7d6d377d9493335cd878824172b2"
+   },
+   "sre.google_sre-book_reliable-product-launches.html": {
+    "url": "https://sre.google/sre-book/reliable-product-launches/",
+    "sha256": "35cd346c8d8e1e71c67f5e093cb872b6eb30b3c83d2f8b0d7f7a384409af350b"
+   },
+   "sre.google_sre-book_accelerating-sre-on-call.html": {
+    "url": "https://sre.google/sre-book/accelerating-sre-on-call/",
+    "sha256": "1a2ed87cd73ee84687c5db73ae3c8a28a5fc66ce5c58062143851c4412522839"
+   },
+   "sre.google_sre-book_dealing-with-interrupts.html": {
+    "url": "https://sre.google/sre-book/dealing-with-interrupts/",
+    "sha256": "403cfcbf550212350296fe8f5b6551053f1f9c54cf0b1841382e267a180689a0"
+   },
+   "sre.google_sre-book_operational-overload.html": {
+    "url": "https://sre.google/sre-book/operational-overload/",
+    "sha256": "635ddf25e96841808efbf44d88698e52824daa262d188c3234fdc039d7b61657"
+   },
+   "sre.google_sre-book_communication-and-collaboration.html": {
+    "url": "https://sre.google/sre-book/communication-and-collaboration/",
+    "sha256": "6e4d8860b2012102aa566cb6ba45216d8d55407186b554bb3c258954534d68c9"
+   },
+   "sre.google_sre-book_evolving-sre-engagement-model.html": {
+    "url": "https://sre.google/sre-book/evolving-sre-engagement-model/",
+    "sha256": "c130a6110ba19bd20793ca6931c0cc4f3ff2af368017681640ecd8dc4b4ef777"
+   },
+   "sre.google_sre-book_lessons-learned.html": {
+    "url": "https://sre.google/sre-book/lessons-learned/",
+    "sha256": "45b098aecb3d921f4e2b488ea62bba1fb6f3d503fd7b4c0f3871986bb00d64af"
+   },
+   "sre.google_sre-book_conclusion.html": {
+    "url": "https://sre.google/sre-book/conclusion/",
+    "sha256": "e078e634737fb28211d1d0f47f7bdd58edc2c60d319a6ed6cb6262b83606defe"
+   },
+   "sre.google_sre-book_availability-table.html": {
+    "url": "https://sre.google/sre-book/availability-table/",
+    "sha256": "42c4b6b6d248486462ea014269e4a99873e2d5021019b13f0740b4c035e3f09d"
+   },
+   "sre.google_sre-book_service-best-practices.html": {
+    "url": "https://sre.google/sre-book/service-best-practices/",
+    "sha256": "03ad19970146a1a0ed8406a60f9702af0fd5fa8470ce2c6b33846280e4f9a4be"
+   },
+   "sre.google_sre-book_incident-document.html": {
+    "url": "https://sre.google/sre-book/incident-document/",
+    "sha256": "98d13cc82cec2c5f9558222855f8acb5ddfba745366ab0e0de9ea5e31c1552e1"
+   },
+   "sre.google_sre-book_example-postmortem.html": {
+    "url": "https://sre.google/sre-book/example-postmortem/",
+    "sha256": "a9f227b97b93b4bd71f5ad15ffe6f747dddca37f8a24cb27eb04cfc2b647a64b"
+   },
+   "sre.google_sre-book_launch-checklist.html": {
+    "url": "https://sre.google/sre-book/launch-checklist/",
+    "sha256": "ae4b0e5fa8b99701a6d1deccbb84e9c0d4c54773a9ef3138c90f959222b23335"
+   },
+   "sre.google_sre-book_production-meeting.html": {
+    "url": "https://sre.google/sre-book/production-meeting/",
+    "sha256": "f69191c2ecd531b03ed20fe05132ece7a042cc6efbfc523a113f0bfdd1ab42c0"
+   },
+   "sre.google_sre-book_bibliography.html": {
+    "url": "https://sre.google/sre-book/bibliography/",
+    "sha256": "2205986665460a8b60aa54ed2c3b81946a7b5023e6ee6a7106d34a8d67c1fc99"
+   }
+  },
+  "files": 43,
+  "fetched": "2026-12-21"
+ },
+ "google-sre-workbook": {
+  "pages": {
+   "sre.google_workbook_preface.html": {
+    "url": "https://sre.google/workbook/preface/",
+    "sha256": "e66400665990654f5d596042b342d66801225cf10abe49f500eee56693aa54a8"
+   },
+   "sre.google_workbook_how-sre-relates.html": {
+    "url": "https://sre.google/workbook/how-sre-relates/",
+    "sha256": "df84fcd1320f7d56655f034a4ccff408511c4f8beb9f11ef77321fce8f67b5d0"
+   },
+   "sre.google_workbook_implementing-slos.html": {
+    "url": "https://sre.google/workbook/implementing-slos/",
+    "sha256": "1b02c7f3f640d92ca4357ba3e088fdbd6766274118afac934bede95ea9ea23e9"
+   },
+   "sre.google_workbook_slo-engineering-case-studies.html": {
+    "url": "https://sre.google/workbook/slo-engineering-case-studies/",
+    "sha256": "239b784698c71e06a421f0c28c4315577b6f4a0e6e3489f0c8a3671462763174"
+   },
+   "sre.google_workbook_monitoring.html": {
+    "url": "https://sre.google/workbook/monitoring/",
+    "sha256": "59b5a725916658fd26a0e7feff813f4854be46e878e0bf19ec7f040a71314143"
+   },
+   "sre.google_workbook_alerting-on-slos.html": {
+    "url": "https://sre.google/workbook/alerting-on-slos/",
+    "sha256": "340f148f65a7a92596c65f0a44828cbc1bcf165291cccf2c33a2b57673dd30b3"
+   },
+   "sre.google_workbook_eliminating-toil.html": {
+    "url": "https://sre.google/workbook/eliminating-toil/",
+    "sha256": "6e18e4acb95ef0680ba107a4ea22707bdb36057f045cb3e4cd5604b2ac480b07"
+   },
+   "sre.google_workbook_simplicity.html": {
+    "url": "https://sre.google/workbook/simplicity/",
+    "sha256": "91d2a313482f9e38d3f459974b57fcdbd971414818186ae0e87e0be5461a96de"
+   },
+   "sre.google_workbook_on-call.html": {
+    "url": "https://sre.google/workbook/on-call/",
+    "sha256": "b335139e053f006e383d305ed6e65efb60f56bbe4910f40874a7769945c9467e"
+   },
+   "sre.google_workbook_incident-response.html": {
+    "url": "https://sre.google/workbook/incident-response/",
+    "sha256": "11894e848cfccc52f073e998815027e7ea56915ca3e16d53df20eb7d28ab7184"
+   },
+   "sre.google_workbook_postmortem-culture.html": {
+    "url": "https://sre.google/workbook/postmortem-culture/",
+    "sha256": "25b55c64c87976e77272f1ef8ee48f619e77cf3de3e6eb85398907d7e2f0bd22"
+   },
+   "sre.google_workbook_managing-load.html": {
+    "url": "https://sre.google/workbook/managing-load/",
+    "sha256": "f021b7a85e26a9ee23ba05534a3430167fa4093c408886d13eff6b7c61f156a2"
+   },
+   "sre.google_workbook_non-abstract-design.html": {
+    "url": "https://sre.google/workbook/non-abstract-design/",
+    "sha256": "7e47cdde583602dd3fb363a199be71bfc45681f4aacb9995811dd029400ed805"
+   },
+   "sre.google_workbook_data-processing.html": {
+    "url": "https://sre.google/workbook/data-processing/",
+    "sha256": "cbe67d2245b98686d36e5939a151df037d01d163d864348105723f1e0fd5aa89"
+   },
+   "sre.google_workbook_configuration-design.html": {
+    "url": "https://sre.google/workbook/configuration-design/",
+    "sha256": "3bac6f8ae464aca72f7be463ddc433d6a3abc2f53c6181368a626f51b50aa458"
+   },
+   "sre.google_workbook_configuration-specifics.html": {
+    "url": "https://sre.google/workbook/configuration-specifics/",
+    "sha256": "cfb60da1dbdc990ca66f3c05fbd1c1cf830510e3027c679f34f1b589e818f29e"
+   },
+   "sre.google_workbook_canarying-releases.html": {
+    "url": "https://sre.google/workbook/canarying-releases/",
+    "sha256": "2129ec6fefdb7807073a7877344e7f0409c27e4fde1021d30114a38338fd039f"
+   },
+   "sre.google_workbook_overload.html": {
+    "url": "https://sre.google/workbook/overload/",
+    "sha256": "a9ef230b2bc1534fb9998741e280f6a9e28b05445bcb02c33bdf6d149f504c4b"
+   },
+   "sre.google_workbook_engagement-model.html": {
+    "url": "https://sre.google/workbook/engagement-model/",
+    "sha256": "45cc912c786c3f0ac68f2e4f26d1b30a10bbbb6c7079c3bd3bdc28ddf61e3550"
+   },
+   "sre.google_workbook_reaching-beyond.html": {
+    "url": "https://sre.google/workbook/reaching-beyond/",
+    "sha256": "f3ee918c3aa3978d1086ff82259595cef2828c64ee4c00860fbc34edc5f556c7"
+   },
+   "sre.google_workbook_team-lifecycles.html": {
+    "url": "https://sre.google/workbook/team-lifecycles/",
+    "sha256": "f46f9ed0d136b4f1631fd713ef22fe0dd51afdbc3e1d62ada693195297df19b5"
+   },
+   "sre.google_workbook_organizational-change.html": {
+    "url": "https://sre.google/workbook/organizational-change/",
+    "sha256": "85ad38f1ba63fd7aa4789f7e478ca7f4757d9fd46f27b8ee4f7305091f00f331"
+   },
+   "sre.google_workbook_conclusion.html": {
+    "url": "https://sre.google/workbook/conclusion/",
+    "sha256": "ce0f2ec6a3c4464099c4405e11168906a1424417a4531a7b01d535237e60e547"
+   },
+   "sre.google_workbook_slo-document.html": {
+    "url": "https://sre.google/workbook/slo-document/",
+    "sha256": "38695a9cf04f2f2241242e809f7e3a1a3bb3ab5fad94485362591ac66e050ae6"
+   },
+   "sre.google_workbook_error-budget-policy.html": {
+    "url": "https://sre.google/workbook/error-budget-policy/",
+    "sha256": "6127d2a77904a4f4627ee0067de4f291d0cf6188cadea427f29afb1b91ac95df"
+   },
+   "sre.google_workbook_postmortem-analysis.html": {
+    "url": "https://sre.google/workbook/postmortem-analysis/",
+    "sha256": "dab1f1b861e1361aef44b1f638787758bbd3ad60e35808014a3f1a518149566d"
+   },
+   "sre.google_workbook_index.html": {
+    "url": "https://sre.google/workbook/index/",
+    "sha256": "cce11c7869a0c267200b7c01de47445b99950ca8c5d32f5a0e4bbfc13aa41d3d"
+   },
+   "sre.google_workbook_editors.html": {
+    "url": "https://sre.google/workbook/editors/",
+    "sha256": "24286dfce654f42fe9346fffd02c869c5df79b35f570648711f50ff784f0cbe1"
+   },
+   "sre.google_workbook_colophon.html": {
+    "url": "https://sre.google/workbook/colophon/",
+    "sha256": "aa96d590330279c37e3986fc694bd2f6003aa90c1f39e123195ee3159a02752b"
+   }
+  },
+  "files": 29,
+  "fetched": "2026-12-21"
+ },
+ "google-styleguide": {
+  "commit": "c0dac57f2c52b7ddd228d5ffdf4040436f4d8880",
+  "files": 2,
+  "fetched": "2026-12-21"
+ },
+ "js-testing": {
+  "commit": "63a2bb07bb718d0a34a9c1249ef0df9b1266dad8",
+  "files": 1,
+  "fetched": "2026-12-21"
+ },
+ "learn-go-with-tests": {
+  "commit": "592e9f747e9e851af40eb0a5cb0ac4fe86ef18a6",
+  "files": 47,
+  "fetched": "2026-12-21"
+ },
+ "mcp-docs": {
+  "commit": "43e2083f8df5ee10b3d07ead4b63a358d4b84200",
+  "files": 58,
+  "fetched": "2026-12-21"
+ },
+ "mdn-web": {
+  "commit": "c67af599f32b9df8bb049572d2b7e58736e15a5f",
+  "files": 268,
+  "fetched": "2026-12-21"
+ },
+ "missing-semester": {
+  "commit": "1d695c94ccafdce3f06d6b9dfe3e6f106097693a",
+  "files": 22,
+  "fetched": "2026-12-21"
+ },
+ "mitre-attack": {
+  "commit": "a8db2f52eb933c9c99060c123e088b3326d3a607",
+  "files": 1,
+  "fetched": "2026-12-21"
+ },
+ "mozilla-infosec": {
+  "commit": "92fca1d1b7414113c064ed4c5d8ff7d0441d8dd7",
+  "files": 17,
+  "fetched": "2026-12-21"
+ },
+ "ms-api-guidelines": {
+  "commit": "1c58ca7f1eb51768cb4e21facd6ce0154ee4db64",
+  "files": 4,
+  "fetched": "2026-12-21"
+ },
+ "ms-engineering-playbook": {
+  "commit": "0bf3f2ca72e4524238958a0c325bb4170642acad",
+  "files": 243,
+  "fetched": "2026-12-21"
+ },
+ "nist-800-61r3": {
+  "pages": {
+   "nvlpubs.nist.gov_nistpubs_SpecialPublications_NIST.SP.800-61r3.pdf": {
+    "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r3.pdf",
+    "sha256": "e5593d6bb85daecec7e8d9549400c7b3473bcc3f06e469c82218073afa7fba2d"
+   }
+  },
+  "files": 1,
+  "fetched": "2026-12-21"
+ },
+ "nist-800-63b": {
+  "pages": {
+   "pages.nist.gov_800-63-4_sp800-63b.html": {
+    "url": "https://pages.nist.gov/800-63-4/sp800-63b.html",
+    "sha256": "a28417856d8408d428b0e5978b3d49fcf5e239957a1e313932941d126ec20721"
+   }
+  },
+  "files": 1,
+  "fetched": "2026-12-21"
+ },
+ "nist-csf": {
+  "pages": {
+   "nvlpubs.nist.gov_nistpubs_CSWP_NIST.CSWP.29.pdf": {
+    "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+    "sha256": "3c31f46fee98cac0c4323453e5109291a213b4de7fef8c058af9bf67f717433c"
+   }
+  },
+  "files": 1,
+  "fetched": "2026-12-21"
+ },
+ "nist-ssdf": {
+  "pages": {
+   "nvlpubs.nist.gov_nistpubs_SpecialPublications_NIST.SP.800-218.pdf": {
+    "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-218.pdf",
+    "sha256": "617746e553a9e2da49bfbd4eef0dfc3094758a39b869314e4173ac36605cde22"
+   }
+  },
+  "files": 1,
+  "fetched": "2026-12-21"
+ },
+ "nist-zero-trust": {
+  "pages": {
+   "nvlpubs.nist.gov_nistpubs_SpecialPublications_NIST.SP.800-207.pdf": {
+    "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf",
+    "sha256": "0290d6ece24874287316f4bf430fef770aa4ec08a2227c8f2c1e5b2ff975e03d"
+   }
+  },
+  "files": 1,
+  "fetched": "2026-12-21"
+ },
+ "node-best-practices": {
+  "commit": "dc3d60c29d5483d9ea99cf261bbd6203516a2ba7",
+  "files": 95,
+  "fetched": "2026-12-21"
+ },
+ "openssf-guides": {
+  "commit": "43f443af0ce43212ea37ce9b365060bc498def5a",
+  "files": 154,
+  "fetched": "2026-12-21"
+ },
+ "owasp-ai-testing": {
+  "commit": "006e4e9ee060f2ca2176037499b824e47af5360e",
+  "files": 53,
+  "fetched": "2026-12-21"
+ },
+ "owasp-aisvs": {
+  "commit": "c866e747ce996d004ab72827b09b2698cc1dcd78",
+  "files": 18,
+  "fetched": "2026-12-21"
+ },
+ "owasp-api-top10": {
+  "commit": "33cea37b2ffde3e2e62f6b5d79a029a22a846633",
+  "files": 23,
+  "fetched": "2026-12-21"
+ },
+ "owasp-asvs": {
+  "commit": "55c2dab2cbfc9b80c8e838c114febf3b9dea733d",
+  "files": 27,
+  "fetched": "2026-12-21"
+ },
+ "owasp-cheatsheets": {
+  "commit": "9b44ea2c3c0cda4ae91bfb46874151cdf60c2dd0",
+  "files": 145,
+  "fetched": "2026-12-21"
+ },
+ "owasp-llm-top10": {
+  "commit": "99f4395589bdbd120ae961f9cd179e79d7f9b27f",
+  "files": 21,
+  "fetched": "2026-12-21"
+ },
+ "owasp-top10": {
+  "commit": "3a31f35346c3f4e90f350395124382fa53af2afe",
+  "files": 16,
+  "fetched": "2026-12-21"
+ },
+ "owasp-wstg": {
+  "commit": "075d570981ca1f5be1bf27aec6b0d359b957bdf1",
+  "files": 185,
+  "fetched": "2026-12-21"
+ },
+ "pagerduty-ir": {
+  "commit": "464fc9d3e47e19e9d8da17cec1a41dc09624e95a",
+  "files": 36,
+  "fetched": "2026-12-21"
+ },
+ "pagerduty-postmortems": {
+  "commit": "88e5e97be2131780cdf54624a35791ca560e03c7",
+  "files": 15,
+  "fetched": "2026-12-21"
+ },
+ "postgres-best-practices": {
+  "commit": "c9be0e931b7930f7d02126d04774d904c381e7d7",
+  "files": 31,
+  "fetched": "2026-12-21"
+ },
+ "pro-git": {
+  "commit": "a013e3230a1207cfa5ae94d28ba7d2021063c337",
+  "files": 91,
+  "fetched": "2026-12-21"
+ },
+ "project-codeguard": {
+  "commit": "219ab59b2eccf99f2763780dbbef90dceab097c6",
+  "files": 23,
+  "fetched": "2026-12-21"
+ },
+ "prompt-guide": {
+  "commit": "57673726396dd94acb23bdb1e67f27c78ee85a8e",
+  "files": 39,
+  "fetched": "2026-12-21"
+ },
+ "secure-linux-server": {
+  "commit": "2b58e49a893db2ff86e72b64ff70998d31931dc5",
+  "files": 1,
+  "fetched": "2026-12-21"
+ },
+ "slsa": {
+  "commit": "e5abc362ba194c88ce50c7953d73773c41609d7d",
+  "files": 32,
+  "fetched": "2026-12-21"
+ },
+ "strong-migrations": {
+  "commit": "6556c578a895a585af27d0d5ed29acfda201c25f",
+  "files": 1,
+  "fetched": "2026-12-21"
+ },
+ "swe-at-google": {
+  "pages": {
+   "abseil.io_resources_swe-book_html_ch01.html": {
+    "url": "https://abseil.io/resources/swe-book/html/ch01.html",
+    "sha256": "42bd3f0a3f12bb4e3b259399fbdc33516e6b2cd32ae910be6bed3113c67926a5"
+   },
+   "abseil.io_resources_swe-book_html_ch02.html": {
+    "url": "https://abseil.io/resources/swe-book/html/ch02.html",
+    "sha256": "0b7304e8d6830a67beda51fbbf50f4a5fa364652b8a5f09924b8486e223ee84a"
+   },
+   "abseil.io_resources_swe-book_html_ch03.html": {
+    "url": "https://abseil.io/resources/swe-book/html/ch03.html",
+    "sha256": "beda99b365a5214c44b60aea42bd0c1c1ab65d32b24a7a947a27ebbab5033ef6"
+   },
+   "abseil.io_resources_swe-book_html_ch04.html": {
+    "url": "https://abseil.io/resources/swe-book/html/ch04.html",
+    "sha256": "2a06f59dbafae1b25400f855b00f2fade0b35b9e79f4287c1b70a099e9213efc"
+   },
+   "abseil.io_resources_swe-book_html_ch05.html": {
+    "url": "https://abseil.io/resources/swe-book/html/ch05.html",
+    "sha256": "623bda060a66d1443ad635d6519c48dcce850059791f5378d1c73c0c9f0af584"
+   },
+   "abseil.io_resources_swe-book_html_ch06.html": {
+    "url": "https://abseil.io/resources/swe-book/html/ch06.html",
+    "sha256": "1eff0851c56ecd9d00e52514d02d1eb344258c102fa3323d5ef671d507be0be0"
+   },
+   "abseil.io_resources_swe-book_html_ch07.html": {
+    "url": "https://abseil.io/resources/swe-book/html/ch07.html",
+    "sha256": "96dd78acbb07aa9b9a5f806b007ffa1503f7bd927c19424ae50cee2bf37923da"
+   },
+   "abseil.io_resources_swe-book_html_ch08.html": {
+    "url": "https://abseil.io/resources/swe-book/html/ch08.html",
+    "sha256": "7c1794eafc8db73f284c396bbde722e831394ba7a3c9da3b12ad3e266d75b0ec"
+   },
+   "abseil.io_resources_swe-book_html_ch09.html": {
+    "url": "https://abseil.io/resources/swe-book/html/ch09.html",
+    "sha256": "302b971ff50990f547d7f4ad3c4c5aadb8b4512ec5f598a16dc3a7296e9657bc"
+   },
+   "abseil.io_resources_swe-book_html_ch10.html": {
+    "url": "https://abseil.io/resources/swe-book/html/ch10.html",
+    "sha256": "0adb3e9dc551b76badcf383e252bd2bff7f5292637c5347003f10716d6eb6940"
+   },
+   "abseil.io_resources_swe-book_html_ch11.html": {
+    "url": "https://abseil.io/resources/swe-book/html/ch11.html",
+    "sha256": "151258d4b1650b36bcdc683530e9c6cc4fbad94886f54c361c0513bc0c33807d"
+   },
+   "abseil.io_resources_swe-book_html_ch12.html": {
+    "url": "https://abseil.io/resources/swe-book/html/ch12.html",
+    "sha256": "94a8202a7b95a8940d95f184bf8b3859e20f374567ed4c6e784a33a7edc43db0"
+   },
+   "abseil.io_resources_swe-book_html_ch13.html": {
+    "url": "https://abseil.io/resources/swe-book/html/ch13.html",
+    "sha256": "d24626b372453297cc9c7c6054c0be02b67835b15c41070f460576b30fc727e4"
+   },
+   "abseil.io_resources_swe-book_html_ch14.html": {
+    "url": "https://abseil.io/resources/swe-book/html/ch14.html",
+    "sha256": "9621f354b2a9bab32dbc43683e787c0d656229586c44d2668720cd23cc723561"
+   },
+   "abseil.io_resources_swe-book_html_ch15.html": {
+    "url": "https://abseil.io/resources/swe-book/html/ch15.html",
+    "sha256": "02f1d8a24680694ef7056dbaa5f721c3c1ed0d580d6df9e64367c86e081a5f40"
+   },
+   "abseil.io_resources_swe-book_html_ch16.html": {
+    "url": "https://abseil.io/resources/swe-book/html/ch16.html",
+    "sha256": "5e22dfe218cecb44c018f33eb1eb330ba2adccc860befa48f0f48daf2b46d1b4"
+   },
+   "abseil.io_resources_swe-book_html_ch17.html": {
+    "url": "https://abseil.io/resources/swe-book/html/ch17.html",
+    "sha256": "9e7fb90fc016e425e664f965ccebe826cd9c4714796f2c93c30c2a1fb4c36c40"
+   },
+   "abseil.io_resources_swe-book_html_ch18.html": {
+    "url": "https://abseil.io/resources/swe-book/html/ch18.html",
+    "sha256": "316fa40ba05b511deedbd5df7227e32cf5f5abf1d6e207e070cc244f0bbaeab0"
+   },
+   "abseil.io_resources_swe-book_html_ch19.html": {
+    "url": "https://abseil.io/resources/swe-book/html/ch19.html",
+    "sha256": "20307edd53dcb082bc49dd062415c35cc900efe3750d1836707681ee26ea5bfd"
+   },
+   "abseil.io_resources_swe-book_html_ch20.html": {
+    "url": "https://abseil.io/resources/swe-book/html/ch20.html",
+    "sha256": "a75e0972f97761e2ea7d283e5bd259bd7fd4aafecd3143df55b562152f5b956a"
+   },
+   "abseil.io_resources_swe-book_html_ch21.html": {
+    "url": "https://abseil.io/resources/swe-book/html/ch21.html",
+    "sha256": "af194fabae805c0f8e891e87e6cc2fb171ab0b66f08e6ee765ebf3427e369922"
+   },
+   "abseil.io_resources_swe-book_html_ch22.html": {
+    "url": "https://abseil.io/resources/swe-book/html/ch22.html",
+    "sha256": "70b475d6e8748b78fc559453e9e222bb587239576a3768062ea407d0992b9503"
+   },
+   "abseil.io_resources_swe-book_html_ch23.html": {
+    "url": "https://abseil.io/resources/swe-book/html/ch23.html",
+    "sha256": "0cf1a9941e53f13daddccaadbe6a151ef62c4ed3a0048dc858c7a17d674d35e6"
+   },
+   "abseil.io_resources_swe-book_html_ch24.html": {
+    "url": "https://abseil.io/resources/swe-book/html/ch24.html",
+    "sha256": "598cbbd190c7ad44dff9cad8e3007136d8b6ca3ce74a91b00b8a4029b832ed55"
+   },
+   "abseil.io_resources_swe-book_html_ch25.html": {
+    "url": "https://abseil.io/resources/swe-book/html/ch25.html",
+    "sha256": "638aa54c2fc4a3fa49be17bf0025bdd56c887a6745e3d1389d481f1e151a5327"
+   }
+  },
+  "files": 25,
+  "fetched": "2026-12-21"
+ },
+ "system-design-primer": {
+  "commit": "ae9bbd7b02d90b9866215de185217d33f39ab733",
+  "files": 9,
+  "fetched": "2026-12-21"
+ },
+ "trailofbits-skills": {
+  "commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
+  "files": 98,
+  "fetched": "2026-12-21"
+ },
+ "trailofbits-testing": {
+  "commit": "768209e84e800c10ce5884e82b69e02a4e3a0aa9",
+  "files": 75,
+  "fetched": "2026-12-21"
+ },
+ "twelve-factor": {
+  "commit": "5d2c4da9b8886d5284000c273fac40cacc4f31a1",
+  "files": 16,
+  "fetched": "2026-12-21"
+ },
+ "twelve-factor-agents": {
+  "commit": "d20c728368bf9c189d6d7aab704744decb6ec0cc",
+  "files": 24,
+  "fetched": "2026-12-21"
+ },
+ "zalando-api": {
+  "commit": "53e2970008ca2a59321daa507030774cbcf37662",
+  "files": 23,
+  "fetched": "2026-12-21"
+ }
+}

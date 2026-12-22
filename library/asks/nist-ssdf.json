@@ -1,0 +1,31 @@
+{
+ "nist-ssdf:nvlpubs.nist.gov_nistpubs_SpecialPublications_NIST.SP.800-218.pdf": {
+  "Page 10": [
+   "why add security steps while building software and not at the end"
+  ],
+  "Page 13": [
+   "what are the main groups of practices for building software safely"
+  ],
+  "Page 18": [
+   "how should I protect the computers my developers write code on"
+  ],
+  "Page 19": [
+   "how can people check that my download hasn't been tampered with"
+  ],
+  "Page 20": [
+   "how do I think about what could be attacked before I start coding"
+  ],
+  "Page 22": [
+   "how do I keep checking that the libraries I use are still ok"
+  ],
+  "Page 25": [
+   "why should my app be safe right after install without changing settings"
+  ],
+  "Page 26": [
+   "how do I set things up so researchers can report bugs to me"
+  ],
+  "Page 27": [
+   "we found a security bug but the real fix will take weeks"
+  ]
+ }
+}

@@ -1,0 +1,644 @@
+{
+ "google-sre-book:sre.google_sre-book_accelerating-sre-on-call.html": {
+  "Initial Learning Experiences: The Case for Structure Over Chaos": [
+   "I'm throwing a new hire straight into handling outages, is that a bad idea"
+  ],
+  "Learning Paths That Are Cumulative and Orderly": [
+   "what order should someone learn a big complicated system in"
+  ],
+  "Reverse Engineers: Figuring Out How Things Work": [
+   "how do I learn how a system works when nobody can explain it all"
+  ],
+  "A Hunger for Failure: Reading and Sharing Postmortems": [
+   "can beginners learn by reading about past outages"
+  ],
+  "Disaster Role Playing": [
+   "a game where we pretend the site is down to practice"
+  ],
+  "Break Real Things, Fix Real Things": [
+   "let trainees break a real but safe server and fix it"
+  ],
+  "Shadow On-Call Early and Often": [
+   "can I follow along with someone while they handle alerts before doing it alone"
+  ]
+ },
+ "google-sre-book:sre.google_sre-book_addressing-cascading-failures.html": {
+  "Addressing Cascading Failures": [
+   "one server died and then all the others fell over one after another"
+  ],
+  "Server Overload": [
+   "why does the whole site crash when just one server goes down"
+  ],
+  "Threads": [
+   "server stops responding when it runs out of workers to handle requests"
+  ],
+  "Queue Management": [
+   "how long should the waiting line for requests be on my server"
+  ],
+  "Load Shedding and Graceful Degradation": [
+   "should my site turn some people away when it's too busy",
+   "show a simpler page when the server is overloaded"
+  ],
+  "Retries": [
+   "my app keeps trying again after errors and makes the server even slower"
+  ],
+  "Latency and Deadlines": [
+   "how long should I wait for a slow server before giving up"
+  ],
+  "Missing deadlines": [
+   "server keeps working on requests that the user already gave up on"
+  ],
+  "Slow Startup and Cold Caching": [
+   "site is super slow right after I restart it"
+  ],
+  "Test Until Failure and Beyond": [
+   "push the server until it breaks so I know the limit"
+  ],
+  "Immediate Steps to Address Cascading Failures": [
+   "everything is crashing over and over right now, what do I do first"
+  ],
+  "Stop Health Check Failures/Deaths": [
+   "servers keep getting restarted because they fail the are you alive check"
+  ],
+  "Drop Traffic": [
+   "how do I bring a crashed site back up without it instantly falling over again"
+  ]
+ },
+ "google-sre-book:sre.google_sre-book_automation-at-google.html": {
+  "Consistency": [
+   "why let a script do it when I can do it by hand just fine"
+  ],
+  "Time Saving": [
+   "is it worth automating something I only do a few times"
+  ],
+  "A Hierarchy of Automation Classes": [
+   "what are the levels between doing it by hand and the system handling itself"
+  ],
+  "Resolving Inconsistencies Idempotently": [
+   "script that checks what's wrong and fixes it, safe to run twice"
+  ],
+  "Reliability Is the Fundamental Feature": [
+   "if everything is automatic, people forget how to do it by hand"
+  ],
+  "Automation: Enabling Failure at Scale": [
+   "an automatic script wiped a bunch of machines by mistake"
+  ]
+ },
+ "google-sre-book:sre.google_sre-book_availability-table.html": {
+  "Availability Table": [
+   "how many minutes a year can my site be down if I promise 99.9 percent",
+   "how much downtime does each extra nine allow"
+  ]
+ },
+ "google-sre-book:sre.google_sre-book_being-on-call.html": {
+  "Life of an On-Call Engineer": [
+   "what is it like to carry the pager for a website"
+  ],
+  "Balance in Quantity": [
+   "how much of my time should go to answering alerts versus building things"
+  ],
+  "Balance in Quality": [
+   "too many problems happen in one shift to handle properly"
+  ],
+  "Compensation": [
+   "should people get paid extra for being available at night"
+  ],
+  "Feeling Safe": [
+   "being the one responsible at 3am is stressing me out, what helps"
+  ],
+  "Operational Overload": [
+   "we get way too many alerts and can't keep up"
+  ],
+  "A Treacherous Enemy: Operational Underload": [
+   "is it bad if nothing ever breaks and I forget how to fix it"
+  ]
+ },
+ "google-sre-book:sre.google_sre-book_communication-and-collaboration.html": {
+  "Communications: Production Meetings": [
+   "what should we talk about in the weekly meeting about running our service"
+  ],
+  "Techniques for Working Effectively": [
+   "how do people in different cities work on the same project well"
+  ]
+ },
+ "google-sre-book:sre.google_sre-book_data-integrity.html": {
+  "Backups Versus Archives": [
+   "is keeping an old copy of my files the same as having a real backup"
+  ],
+  "Delivering a Recovery System, Rather Than a Backup System": [
+   "we make copies of everything but never tried restoring one"
+  ],
+  "Types of Failures That Lead to Data Loss": [
+   "what kinds of mistakes make people lose data"
+  ],
+  "Retention": [
+   "how long should I keep old copies of my data"
+  ],
+  "First Layer: Soft Deletion": [
+   "user deleted something by accident and wants it back"
+  ],
+  "Second Layer: Backups and Their Related Recovery Methods": [
+   "how often should I save full copies versus just the changes"
+  ],
+  "Overarching Layer: Replication": [
+   "I have the database copied to another machine, isn't that a backup"
+  ],
+  "Out-of-band data validation": [
+   "how do I notice that my data is slowly getting corrupted"
+  ],
+  "Knowing That Data Recovery Will Work": [
+   "how do I know I could actually get everything back after a disaster"
+  ],
+  "Gmail—February, 2011: Restore from GTape": [
+   "email service lost people's mail and got it back from tape"
+  ],
+  "Google Music—March 2012: Runaway Deletion Detection": [
+   "a cleanup job deleted files it shouldn't have, how did they find out"
+  ]
+ },
+ "google-sre-book:sre.google_sre-book_data-processing-pipelines.html": {
+  "Challenges with the Periodic Pipeline Pattern": [
+   "my nightly data job breaks when there's more data than usual"
+  ],
+  "Trouble Caused By Uneven Work Distribution": [
+   "the whole job waits on one slow chunk"
+  ],
+  "Drawbacks of Periodic Pipelines in Distributed Environments": [
+   "my hourly job didn't finish before the next one started"
+  ],
+  "\"Thundering Herd\" Problems": [
+   "thousands of workers all start at the same second and crush the server"
+  ],
+  "Workflow Correctness Guarantees": [
+   "how do I stop two workers from doing the same task twice"
+  ]
+ },
+ "google-sre-book:sre.google_sre-book_dealing-with-interrupts.html": {
+  "Cognitive Flow State": [
+   "constant interruptions kill my focus when I'm coding"
+  ],
+  "Polarizing time": [
+   "should one person handle all the questions this week so others can focus"
+  ],
+  "Actually analyze tickets": [
+   "we keep closing the same kind of ticket without fixing the cause"
+  ]
+ },
+ "google-sre-book:sre.google_sre-book_distributed-periodic-scheduling.html": {
+  "Cron": [
+   "how do I make a script run every night on its own"
+  ],
+  "Cron Jobs and Idempotency": [
+   "is it worse to skip a scheduled job or run it twice"
+  ],
+  "Cron at Large Scale": [
+   "the machine that runs my scheduled jobs died so nothing ran"
+  ],
+  "Resolving partial failures": [
+   "scheduler crashed in the middle of starting a job, did it start or not"
+  ],
+  "Running Large Cron": [
+   "all my scheduled jobs run at midnight and slam the server"
+  ]
+ },
+ "google-sre-book:sre.google_sre-book_effective-troubleshooting.html": {
+  "Effective Troubleshooting": [
+   "how do I get better at figuring out why something is broken"
+  ],
+  "Common Pitfalls": [
+   "I keep chasing the wrong cause when things break"
+  ],
+  "Problem Report": [
+   "what should someone include when they report a problem"
+  ],
+  "Triage": [
+   "the site is broken, should I find the cause first or stop the damage"
+  ],
+  "Logging": [
+   "what should my program write to its logs so I can debug later"
+  ],
+  "Simplify and reduce": [
+   "big system is broken, how do I narrow down which part"
+  ],
+  "What touched it last": [
+   "it worked yesterday, how do I find out what changed"
+  ],
+  "Test and Treat": [
+   "how do I test my guesses about what's causing a bug"
+  ],
+  "Negative Results Are Magic": [
+   "my experiment didn't work, is that still worth writing down"
+  ],
+  "Cure": [
+   "the problem went away, how do I prove what caused it"
+  ],
+  "Making Troubleshooting Easier": [
+   "how should I build my app so problems are easier to track down"
+  ]
+ },
+ "google-sre-book:sre.google_sre-book_eliminating-toil.html": {
+  "Toil Defined": [
+   "what counts as boring busywork when you run servers"
+  ],
+  "Why Less Toil Is Better": [
+   "why is doing the same manual task all day bad for my career"
+  ],
+  "Calculating Toil": [
+   "how much time per week should go to repetitive chores at most"
+  ],
+  "Is Toil Always Bad?": [
+   "I kind of like doing simple repetitive work, is that bad"
+  ]
+ },
+ "google-sre-book:sre.google_sre-book_embracing-risk.html": {
+  "Managing Risk": [
+   "why not aim for a site that never ever goes down"
+  ],
+  "Time-based availability": [
+   "how do I calculate what percent of the time my site was up"
+  ],
+  "Aggregate availability": [
+   "measure uptime by failed requests instead of minutes"
+  ],
+  "Target level of availability": [
+   "how reliable does my app actually need to be"
+  ],
+  "Types of failures": [
+   "is it worse to have a few errors all the time or one big outage"
+  ],
+  "Cost": [
+   "is making my site a bit more reliable worth the money"
+  ],
+  "Motivation for Error Budgets14": [
+   "developers want to ship fast and ops wants nothing to break, how do we agree"
+  ],
+  "Forming Your Error Budget": [
+   "how do we decide when to stop releasing features and fix stability"
+  ]
+ },
+ "google-sre-book:sre.google_sre-book_emergency-response.html": {
+  "What to Do When Systems Break": [
+   "the site just went down and I'm panicking, what should I do"
+  ],
+  "Test-Induced Emergency": [
+   "we broke our own system during a planned test"
+  ],
+  "Change-Induced Emergency": [
+   "a config change took down everything at once"
+  ],
+  "Process-Induced Emergency": [
+   "automation erased the disks on a whole group of machines"
+  ],
+  "Keep a History of Outages": [
+   "should I keep a list of everything that ever broke"
+  ]
+ },
+ "google-sre-book:sre.google_sre-book_evolving-sre-engagement-model.html": {
+  "Production Readiness Reviews: Simple PRR Model": [
+   "what should we check before a team takes over running a service"
+  ],
+  "Evolving the Simple PRR Model: Early Engagement": [
+   "bring reliability people in at the design stage or after it's built"
+  ],
+  "Disengaging from a service": [
+   "how does a team hand back a service it no longer wants to run"
+  ]
+ },
+ "google-sre-book:sre.google_sre-book_example-postmortem.html": {
+  "Shakespeare Sonnet++ Postmortem (incident #465)": [
+   "show me a real example of a write-up after an outage"
+  ],
+  "Lessons Learned": [
+   "what does the what went well and what went wrong part look like"
+  ]
+ },
+ "google-sre-book:sre.google_sre-book_handling-overload.html": {
+  "The Pitfalls of \"Queries per Second\"": [
+   "why is counting requests per second a bad way to measure how much my server can take"
+  ],
+  "Per-Customer Limits": [
+   "one customer is using up all my server's capacity"
+  ],
+  "Client-Side Throttling": [
+   "make the app stop sending requests when the server keeps refusing"
+  ],
+  "Criticality": [
+   "which requests should I drop first when I'm overloaded"
+  ],
+  "Deciding to Retry": [
+   "when a server says it's too busy, should I try again"
+  ]
+ },
+ "google-sre-book:sre.google_sre-book_incident-document.html": {
+  "Example Incident State Document": [
+   "example of the shared notes people keep during an outage"
+  ]
+ },
+ "google-sre-book:sre.google_sre-book_introduction.html": {
+  "The Sysadmin Approach to Service Management": [
+   "what's wrong with having separate teams for writing code and running it"
+  ],
+  "Google’s Approach to Service Management: Site Reliability Engineering": [
+   "what does a site reliability engineer do"
+  ],
+  "Pursuing Maximum Change Velocity Without Violating a Service’s SLO": [
+   "how can we ship new stuff fast without breaking promises to users"
+  ],
+  "Monitoring": [
+   "what should make my phone buzz versus just create a ticket"
+  ],
+  "Change Management": [
+   "most outages come from changes we made, how do we make changes safer"
+  ],
+  "Demand Forecasting and Capacity Planning": [
+   "how do I guess how many servers I'll need next year"
+  ]
+ },
+ "google-sre-book:sre.google_sre-book_launch-checklist.html": {
+  "Launch Coordination Checklist": [
+   "list of things to check before launching a new website"
+  ]
+ },
+ "google-sre-book:sre.google_sre-book_lessons-learned.html": {
+  "Preparedness and Disaster Testing": [
+   "how do places like nuclear plants or lifeguards prepare for emergencies"
+  ],
+  "Defense in Depth and Breadth": [
+   "why do airplanes and factories have several layers of safety"
+  ]
+ },
+ "google-sre-book:sre.google_sre-book_load-balancing-datacenter.html": {
+  "A Simple Approach to Unhealthy Tasks: Flow Control": [
+   "stop sending traffic to a server that has too many requests in progress"
+  ],
+  "A Robust Approach to Unhealthy Tasks: Lame Duck State": [
+   "how do I shut down a server without cutting off people using it"
+  ],
+  "Limiting the Connections Pool with Subsetting": [
+   "each client connects to every server and that wastes memory"
+  ],
+  "Simple Round Robin": [
+   "taking turns between servers but some are way busier than others"
+  ],
+  "Least-Loaded Round Robin": [
+   "send the next request to whichever server has the least going on"
+  ],
+  "Weighted Round Robin": [
+   "servers report how loaded they are so traffic spreads better"
+  ]
+ },
+ "google-sre-book:sre.google_sre-book_load-balancing-frontend.html": {
+  "Load Balancing Using DNS": [
+   "one website name that points to several server addresses"
+  ],
+  "Load Balancing at the Virtual IP Address": [
+   "many machines share one address, how does traffic get to the right one"
+  ]
+ },
+ "google-sre-book:sre.google_sre-book_managing-critical-state.html": {
+  "Case Study 1: The Split-Brain Problem": [
+   "two servers both think they're in charge and mess up the data"
+  ],
+  "Case Study 2: Failover Requires Human Intervention": [
+   "a person has to step in whenever the main database fails"
+  ],
+  "How Distributed Consensus Works": [
+   "how do several computers agree on one answer when some might be broken"
+  ],
+  "Highly Available Processing Using Leader Election": [
+   "how do servers pick one of them to be the leader"
+  ],
+  "Number of Replicas": [
+   "how many copies do I need so it still works if two machines die"
+  ],
+  "Location of Replicas": [
+   "should I put my replicas in different cities"
+  ]
+ },
+ "google-sre-book:sre.google_sre-book_managing-incidents.html": {
+  "Unmanaged Incidents": [
+   "three people were fixing the same outage and made it worse"
+  ],
+  "Poor Communication": [
+   "the boss keeps asking for updates while we're fixing the outage"
+  ],
+  "Freelancing": [
+   "someone changed something during the emergency without telling anybody"
+  ],
+  "Recursive Separation of Responsibilities": [
+   "who does what when the site is down"
+  ],
+  "Live Incident State Document": [
+   "where do we write down what's happening while we fix it"
+  ],
+  "Clear, Live Handoff": [
+   "my shift is over but the outage isn't, how do I hand it off"
+  ],
+  "When to Declare an Incident": [
+   "how do I know if a problem is big enough to call an emergency"
+  ]
+ },
+ "google-sre-book:sre.google_sre-book_monitoring-distributed-systems.html": {
+  "Symptoms Versus Causes": [
+   "should I get alerted for users seeing errors or for a full disk"
+  ],
+  "Black-Box Versus White-Box": [
+   "checking a site from outside versus looking at its internal numbers"
+  ],
+  "The Four Golden Signals": [
+   "what are the few most important things to watch on my website"
+  ],
+  "Worrying About Your Tail (or, Instrumentation and Performance)": [
+   "average speed looks fine but some users say it's really slow"
+  ],
+  "Choosing an Appropriate Resolution for Measurements": [
+   "how often should I record cpu numbers"
+  ],
+  "As Simple as Possible, No Simpler": [
+   "my alert rules got super complicated"
+  ],
+  "Tying These Principles Together": [
+   "what questions should I ask before adding a new alert"
+  ],
+  "Bigtable SRE: A Tale of Over-Alerting": [
+   "we got so many alerts that we stopped looking at them"
+  ],
+  "Gmail: Predictable, Scriptable Responses from Humans": [
+   "the same alert always gets the same fix, should a person even do it"
+  ]
+ },
+ "google-sre-book:sre.google_sre-book_operational-overload.html": {
+  "Ops Mode Versus Nonlinear Scaling": [
+   "our team is drowning in problems, is hiring more people the answer"
+  ],
+  "Identify Kindling": [
+   "how do I spot small issues that will turn into big fires later"
+  ],
+  "Explain Your Reasoning": [
+   "how should I explain a decision so the team can make it themselves next time"
+  ]
+ },
+ "google-sre-book:sre.google_sre-book_postmortem-culture.html": {
+  "Google’s Postmortem Philosophy": [
+   "when do we need to write a report about something that broke"
+  ],
+  "Best Practice: Avoid Blame and Keep It Constructive": [
+   "how do I write about an outage without blaming the person who did it"
+  ],
+  "Best Practice: No Postmortem Left Unreviewed": [
+   "we write these outage reports and nobody reads them"
+  ],
+  "Best Practice: Visibly Reward People for Doing the Right Thing": [
+   "how do I get my team to be okay with admitting mistakes"
+  ]
+ },
+ "google-sre-book:sre.google_sre-book_practical-alerting.html": {
+  "Instrumentation of Applications": [
+   "how do I make my app report its own numbers for graphs"
+  ],
+  "Rule Evaluation": [
+   "turn raw counters into rates like errors per second"
+  ],
+  "Alerting": [
+   "my alert flips on and off every few seconds"
+  ]
+ },
+ "google-sre-book:sre.google_sre-book_production-environment.html": {
+  "Life of a Request": [
+   "what happens step by step when I type a search and hit enter"
+  ]
+ },
+ "google-sre-book:sre.google_sre-book_release-engineering.html": {
+  "Hermetic Builds": [
+   "two people build the same version and get different files"
+  ],
+  "Continuous Build and Deployment": [
+   "how does code go from being merged to running on servers automatically"
+  ],
+  "Branching": [
+   "make a separate line of code for a release and copy fixes into it"
+  ],
+  "Configuration Management": [
+   "should settings be packed with the program or kept separately"
+  ]
+ },
+ "google-sre-book:sre.google_sre-book_reliable-product-launches.html": {
+  "Developing a Launch Checklist": [
+   "how do I make my own checklist for launching things"
+  ],
+  "Failure Modes": [
+   "before launch, how do I think through what happens when each part breaks"
+  ],
+  "Client Behavior": [
+   "millions of phones all contact my server at the same moment"
+  ],
+  "Rollout Planning": [
+   "what should the plan for launch day include"
+  ],
+  "Gradual and Staged Rollouts": [
+   "give the new version to one percent of people first"
+  ],
+  "Feature Flag Frameworks": [
+   "turn a feature on for some users without releasing again"
+  ],
+  "Overload Behavior and Load Tests": [
+   "how do I find out how many visitors my site can handle before launch"
+  ]
+ },
+ "google-sre-book:sre.google_sre-book_service-best-practices.html": {
+  "Fail Sanely": [
+   "what should my program do when it gets a bad config file"
+  ],
+  "Monitoring": [
+   "which problems need someone right now and which can wait"
+  ],
+  "Capacity Planning": [
+   "how many spare servers should I have"
+  ]
+ },
+ "google-sre-book:sre.google_sre-book_service-level-objectives.html": {
+  "Indicators": [
+   "what numbers tell me if my service is actually good"
+  ],
+  "Objectives": [
+   "how do I set a goal for how fast and reliable my site should be"
+  ],
+  "The Global Chubby Planned Outage": [
+   "they shut a service down on purpose because it was too reliable"
+  ],
+  "Agreements": [
+   "what's the difference between a goal and a promise with a refund"
+  ],
+  "Aggregation": [
+   "should I look at the average or the slowest one percent of requests"
+  ],
+  "Choosing Targets": [
+   "should I set my target based on how well it does right now"
+  ],
+  "SLOs Set Expectations": [
+   "users expect more uptime than we ever promised"
+  ]
+ },
+ "google-sre-book:sre.google_sre-book_simplicity.html": {
+  "The Virtue of Boring": [
+   "why is boring code a good thing"
+  ],
+  "I Won’t Give Up My Code!": [
+   "should I keep commented out code in case I need it later"
+  ],
+  "The \"Negative Lines of Code\" Metric": [
+   "deleted a thousand lines today, is that progress"
+  ],
+  "Minimal APIs": [
+   "is it better for an API to have fewer functions"
+  ],
+  "Release Simplicity": [
+   "releasing a hundred changes at once makes it hard to see what broke"
+  ]
+ },
+ "google-sre-book:sre.google_sre-book_software-engineering-in-sre.html": {
+  "Brittle by nature": [
+   "our spreadsheet for planning server capacity is always out of date"
+  ],
+  "Our Solution: Intent-Based Capacity Planning": [
+   "say what I need and let software work out where servers go"
+  ],
+  "Raising Awareness and Driving Adoption": [
+   "I made a tool for coworkers, how do I get them to use it"
+  ]
+ },
+ "google-sre-book:sre.google_sre-book_testing-reliability.html": {
+  "Integration tests": [
+   "checking two parts work together using a pretend database"
+  ],
+  "System tests": [
+   "quick check that the most important stuff works before testing anything else"
+  ],
+  "Configuration test": [
+   "test that the settings on the live servers match what's in our repo"
+  ],
+  "Stress test": [
+   "how full can the database get before writes start failing"
+  ],
+  "Canary test": [
+   "try a new version on a few servers and wait to see if it breaks"
+  ],
+  "Creating a Test and Build Environment": [
+   "our project has no tests at all, where do I start"
+  ],
+  "Testing Disaster": [
+   "how do I test the tools we use to recover from a disaster"
+  ],
+  "Production Probes": [
+   "keep sending known requests to production to see if answers are right"
+  ]
+ },
+ "google-sre-book:sre.google_sre-book_tracking-outages.html": {
+  "Aggregation": [
+   "one failure sent me two hundred separate alerts"
+  ],
+  "Analysis": [
+   "how do I look for patterns across all our past outages"
+  ]
+ }
+}

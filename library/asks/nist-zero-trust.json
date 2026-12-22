@@ -1,0 +1,37 @@
+{
+ "nist-zero-trust:nvlpubs.nist.gov_nistpubs_SpecialPublications_NIST.SP.800-207.pdf": {
+  "Page 10": [
+   "why isn't a firewall around the office network enough anymore"
+  ],
+  "Page 13": [
+   "what does never trust, always verify mean for a network"
+  ],
+  "Page 14": [
+   "what decides if I'm allowed to open a file or app on a company network"
+  ],
+  "Page 16": [
+   "should my access depend on how healthy my laptop is"
+  ],
+  "Page 17": [
+   "should I treat my own home or office network as if a hacker is on it"
+  ],
+  "Page 26": [
+   "can I run just a few approved apps in a safe box on a device"
+  ],
+  "Page 27": [
+   "what facts does a system look at before it lets someone in"
+  ],
+  "Page 33": [
+   "our app is in one cloud and the data is in another, how do we secure that"
+  ],
+  "Page 37": [
+   "what happens if the part that approves access gets hacked"
+  ],
+  "Page 38": [
+   "does this approach help if someone's password is stolen"
+  ],
+  "Page 45": [
+   "do we have to rip out everything to move to zero trust"
+  ]
+ }
+}

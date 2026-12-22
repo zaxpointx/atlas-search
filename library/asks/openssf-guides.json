@@ -1,0 +1,386 @@
+{
+ "openssf-guides:docs/CRA-Brief-Guide-for-OSS-Developers.md": {
+  "The short version: CRA often does not apply to individual open source contributors": [
+   "I maintain a hobby project on GitHub, does the new EU cyber law apply to me"
+  ],
+  "CRA applies when open source is distributed as part of commercial activity": [
+   "when does giving away free software count as a business under EU rules"
+  ],
+  "If your Open Source Software (OSS) is used by a manufacturer": [
+   "a company put my free library in its product, what do I owe them"
+  ],
+  "Clearly state how to report vulnerabilities": [
+   "how should people tell me privately about a security bug in my project"
+  ]
+ },
+ "openssf-guides:docs/Compiler-Hardening-Guides/Compiler-Options-Hardening-Guide-for-C-and-C++.md": {
+  "TL;DR: What compiler options should I use?": [
+   "which gcc flags should I turn on to make my C program safer"
+  ],
+  "Why do we need compiler options hardening?": [
+   "can the compiler itself help stop hackers from abusing bugs in my C code"
+  ],
+  "Treat compiler warnings as errors": [
+   "should a warning be allowed to break my C build"
+  ]
+ },
+ "openssf-guides:docs/Concise-Guide-for-Collaborating-with-Open-Source-Projects.md": {
+  "1. Prepare by understanding how the project works": [
+   "what should I read before sending my first change to an open source project"
+  ],
+  "Previously undisclosed vulnerabilities (\"0-days\")": [
+   "I found a security hole nobody knows about in a library, what do I do"
+  ],
+  "Disagreements about the direction of a project": [
+   "the maintainers don't want my feature, what are my choices"
+  ]
+ },
+ "openssf-guides:docs/Concise-Guide-for-Developing-More-Secure-Software.md": {
+  "Concise Guide for Developing More Secure Software": [
+   "what are the basic security habits every new software project should have",
+   "is there a short list of security steps for my open source project"
+  ]
+ },
+ "openssf-guides:docs/Concise-Guide-for-Evaluating-Open-Source-Software.md": {
+  "Initial Assessment": [
+   "do I really need this library or can I get by without it"
+  ],
+  "Maintenance & Sustainability": [
+   "how can I tell if a package on GitHub has been abandoned"
+  ],
+  "Security Practices": [
+   "what signs show that an open source project takes security seriously"
+  ],
+  "Adoption & Licensing": [
+   "how do I know a library is popular enough and legal for me to use"
+  ],
+  "Practical Testing": [
+   "how do I safely try out a new package before I depend on it"
+  ]
+ },
+ "openssf-guides:docs/Correctly-Using-Regular-Expressions.md": {
+  "Guidance": [
+   "my pattern check lets bad input through when there's a newline at the end",
+   "why isn't a dollar sign enough to match the end of the input"
+  ]
+ },
+ "openssf-guides:docs/Secure-AI_ML-Driven-Software-Development.md": {
+  "Beware of the AI \"Lethal Trifecta\"": [
+   "what three things together make an AI agent dangerous to run"
+  ],
+  "Results: Slopsquatting is a new concern": [
+   "the AI told me to install a package that doesn't exist, is that risky"
+  ],
+  "What about \"vibe coding\"?": [
+   "what does it mean to build an app by only prompting and not reading the code"
+  ],
+  "Limit privilege of assistant": [
+   "how much access should I give my coding agent on my laptop",
+   "how do I keep an AI from wrecking my project or deleting my data"
+  ],
+  "Cautiously use external data": [
+   "can a web page or issue my coding agent reads give it bad orders"
+  ],
+  "Limit access to your private data": [
+   "how do I keep my AI helper away from my passwords and keys"
+  ],
+  "Limit ability to externally communicate": [
+   "how do I stop a coding agent from sending my files somewhere"
+  ],
+  "Logging": [
+   "should I keep a record of what my coding agent did"
+  ]
+ },
+ "openssf-guides:docs/Security-Focused-Guide-for-AI-Code-Assistant-Instructions.md": {
+  "TL;DR": [
+   "what should I put in my AI instructions file so it writes safer code"
+  ],
+  "Addressing Software Supply Chain Security": [
+   "how do I tell my coding assistant to be careful about which packages it adds"
+  ]
+ },
+ "openssf-guides:docs/Simplifying-Software-Component-Updates.md": {
+  "Component Users": [
+   "how do I make it less painful to update the libraries my app uses"
+  ],
+  "Component Creators": [
+   "how do I release a new version of my library without breaking everyone"
+  ]
+ },
+ "openssf-guides:docs/Vendored-Dependencies-Guide.md": {
+  "Best Practice: Vulnerabilities in Vendored Dependencies": [
+   "I copied a library's code into my repo, how do I handle its security bugs"
+  ]
+ },
+ "openssf-guides:docs/Secure-Coding-Guide-for-Python/07_concurrency/readme.md": {
+  "What is Multithreading in Python - Multithreading vs Multiprocessing": [
+   "should I use threads or separate processes to speed up my Python script"
+  ],
+  "Locks": [
+   "two threads change the same variable in Python, how do I keep it correct"
+  ],
+  "Deadlock": [
+   "my Python threads are all waiting on each other forever"
+  ],
+  "Global Interpreter Lock (GIL)": [
+   "why doesn't my Python program get faster when I add more threads"
+  ],
+  "CPU bound vs I/O bound threads": [
+   "are threads good for downloading files but bad for heavy math in Python"
+  ],
+  "Asynchronous I/O": [
+   "when is async a better pick than threads in Python"
+  ]
+ },
+ "openssf-guides:docs/Secure-Coding-Guide-for-Python/01_introduction/pyscg-0041/README.md": {
+  "pyscg-0041: Externalize Configuration and Secrets": [
+   "where should database passwords live in a Python app instead of the code"
+  ]
+ },
+ "openssf-guides:docs/Secure-Coding-Guide-for-Python/01_introduction/pyscg-0055/README.md": {
+  "Example Code Example": [
+   "I hide the admin button in my app, is that enough to keep people out"
+  ]
+ },
+ "openssf-guides:docs/Secure-Coding-Guide-for-Python/02_encoding_and_strings/pyscg-0043/README.md": {
+  "pyscg-0043: Specify Locale Explicitly": [
+   "my Python date code gives different results on a computer in another country"
+  ]
+ },
+ "openssf-guides:docs/Secure-Coding-Guide-for-Python/02_encoding_and_strings/pyscg-0044/README.md": {
+  "pyscg-0044: Canonicalize Input Before Validating": [
+   "someone got past my input filter using weird looking Unicode letters"
+  ]
+ },
+ "openssf-guides:docs/Secure-Coding-Guide-for-Python/02_encoding_and_strings/pyscg-0045/README.md": {
+  "pyscg-0045: Enforce Consistent Encoding": [
+   "my Python script crashes or garbles text when it reads files with odd characters"
+  ]
+ },
+ "openssf-guides:docs/Secure-Coding-Guide-for-Python/03_numbers/pyscg-0001/README.md": {
+  "pyscg-0001: Control Numeric Precision": [
+   "why does 0.1 plus 0.2 come out wrong when I add up money in Python"
+  ],
+  "Compliant Solution (Decimal)": [
+   "what number type should I use for prices in Python"
+  ]
+ },
+ "openssf-guides:docs/Secure-Coding-Guide-for-Python/03_numbers/pyscg-0002/README.md": {
+  "pyscg-0002: Guard Fixed-Width Numbers Against Overflow": [
+   "my numpy number suddenly turned negative when it got too big"
+  ]
+ },
+ "openssf-guides:docs/Secure-Coding-Guide-for-Python/03_numbers/pyscg-0004/README.md": {
+  "pyscg-0004: Use Integer Loop Counters": [
+   "my loop that counts by 0.1 never stops or runs one time too many"
+  ]
+ },
+ "openssf-guides:docs/Secure-Coding-Guide-for-Python/03_numbers/pyscg-0005/README.md": {
+  "pyscg-0005: Specify Rounding for Numeric Conversions": [
+   "why does turning 2.7 into an int give me 2 instead of 3"
+  ]
+ },
+ "openssf-guides:docs/Secure-Coding-Guide-for-Python/03_numbers/pyscg-0006/README.md": {
+  "pyscg-0006: Use an Appropriate Comparator for Numbers": [
+   "why does Python think the text \"10\" is less than \"9\""
+  ]
+ },
+ "openssf-guides:docs/Secure-Coding-Guide-for-Python/03_numbers/pyscg-0007/README.md": {
+  "pyscg-0007: Use String Literals for Decimal Construction": [
+   "Decimal(0.1) gives me a long ugly number, what did I do wrong"
+  ]
+ },
+ "openssf-guides:docs/Secure-Coding-Guide-for-Python/04_neutralization/pyscg-0008/README.md": {
+  "pyscg-0008: Prevent Format String Injection": [
+   "can letting users write their own format string leak secrets in Python"
+  ]
+ },
+ "openssf-guides:docs/Secure-Coding-Guide-for-Python/04_neutralization/pyscg-0009/README.md": {
+  "pyscg-0009: Prevent OS Command Injection": [
+   "is it safe to pass a filename from a user into os.system"
+  ]
+ },
+ "openssf-guides:docs/Secure-Coding-Guide-for-Python/04_neutralization/pyscg-0010/README.md": {
+  "pyscg-0010: Prevent SQL Injection": [
+   "how do I put user input in a sqlite query without getting hacked"
+  ]
+ },
+ "openssf-guides:docs/Secure-Coding-Guide-for-Python/04_neutralization/pyscg-0012/README.md": {
+  "pyscg-0012: Extract Archives Safely": [
+   "can unzipping an uploaded file overwrite files or fill up my disk"
+  ]
+ },
+ "openssf-guides:docs/Secure-Coding-Guide-for-Python/05_exception_handling/pyscg-0014/README.md": {
+  "pyscg-0014: Use Specific Exception Types": [
+   "why is raising a plain Exception in Python a bad idea"
+  ]
+ },
+ "openssf-guides:docs/Secure-Coding-Guide-for-Python/05_exception_handling/pyscg-0015/README.md": {
+  "pyscg-0015: Handle Error Conditions": [
+   "my Python script crashes when it deletes a file that isn't there"
+  ]
+ },
+ "openssf-guides:docs/Secure-Coding-Guide-for-Python/05_exception_handling/pyscg-0016/README.md": {
+  "pyscg-0016: Propagate Exceptions and Preserve Context": [
+   "is it bad to write except with nothing after it in Python"
+  ]
+ },
+ "openssf-guides:docs/Secure-Coding-Guide-for-Python/05_exception_handling/pyscg-0018/README.md": {
+  "pyscg-0018: Validate Numeric Data Beyond Type Checking": [
+   "a user typed nan as a number and broke my checks"
+  ]
+ },
+ "openssf-guides:docs/Secure-Coding-Guide-for-Python/06_logging/pyscg-0019/README.md": {
+  "pyscg-0019: Exclude Sensitive Data From Logs": [
+   "how do I stop passwords from ending up in my Python logs"
+  ]
+ },
+ "openssf-guides:docs/Secure-Coding-Guide-for-Python/06_logging/pyscg-0020/README.md": {
+  "pyscg-0020: Implement Informative Event Logging": [
+   "should I use print or a real logger to record errors in Python"
+  ]
+ },
+ "openssf-guides:docs/Secure-Coding-Guide-for-Python/06_logging/pyscg-0022/README.md": {
+  "pyscg-0022: Neutralize Untrusted Data in Logs": [
+   "can a user fake extra lines in my log file"
+  ]
+ },
+ "openssf-guides:docs/Secure-Coding-Guide-for-Python/06_logging/pyscg-0050/README.md": {
+  "pyscg-0050: Sanitize Error Output to Prevent Information Disclosure": [
+   "my Python error messages show file paths to users, is that a problem"
+  ]
+ },
+ "openssf-guides:docs/Secure-Coding-Guide-for-Python/04_neutralization/pyscg-0023/README.md": {
+  "pyscg-0023: Secure Deserialization": [
+   "is it dangerous to load a pickle file someone sent me"
+  ]
+ },
+ "openssf-guides:docs/Secure-Coding-Guide-for-Python/07_concurrency/pyscg-0025/README.md": {
+  "pyscg-0025: Configure Adequate Resource Pools": [
+   "starting a new thread for every message makes my server fall over"
+  ]
+ },
+ "openssf-guides:docs/Secure-Coding-Guide-for-Python/07_concurrency/pyscg-0027/README.md": {
+  "pyscg-0027: Prevent Race Conditions": [
+   "my counter ends up with the wrong total when several threads add to it"
+  ]
+ },
+ "openssf-guides:docs/Secure-Coding-Guide-for-Python/07_concurrency/pyscg-0030/README.md": {
+  "pyscg-0030: Ensure Thread Pool Tasks Do Not Fail Silently": [
+   "a job in my Python thread pool failed but I never saw an error"
+  ]
+ },
+ "openssf-guides:docs/Secure-Coding-Guide-for-Python/08_coding_standards/pyscg-0031/README.md": {
+  "pyscg-0031: Use Copies When Modifying Iterables": [
+   "removing items from a list while looping over it skips some of them"
+  ],
+  "Difference between copy() and deepcopy()": [
+   "what's the difference between copy and deepcopy in Python"
+  ]
+ },
+ "openssf-guides:docs/Secure-Coding-Guide-for-Python/08_coding_standards/pyscg-0032/README.md": {
+  "pyscg-0032: Avoid Redefining Built-in Functions or Standard Library Identifiers": [
+   "I named a variable list and now Python's list function is broken"
+  ]
+ },
+ "openssf-guides:docs/Secure-Coding-Guide-for-Python/08_coding_standards/pyscg-0033/README.md": {
+  "pyscg-0033: Implement Comparisons by Value Rather Than Reference": [
+   "when do I use is and when do I use == in Python"
+  ]
+ },
+ "openssf-guides:docs/Secure-Coding-Guide-for-Python/08_coding_standards/pyscg-0034/README.md": {
+  "pyscg-0034: Check for None Values": [
+   "my Python code says NoneType object has no attribute, how do I prevent that"
+  ]
+ },
+ "openssf-guides:docs/Secure-Coding-Guide-for-Python/08_coding_standards/pyscg-0035/README.md": {
+  "pyscg-0035: Complete Resource Cleanup": [
+   "what happens if I forget to close a file in Python"
+  ]
+ },
+ "openssf-guides:docs/Secure-Coding-Guide-for-Python/08_coding_standards/pyscg-0036/README.md": {
+  "pyscg-0036: Check Return Values": [
+   "I called replace on a string but it didn't change"
+  ]
+ },
+ "openssf-guides:docs/Secure-Coding-Guide-for-Python/08_coding_standards/pyscg-0037/README.md": {
+  "pyscg-0037: Presume Assertions May Be Disabled In Production": [
+   "can I use assert to check user input in a real Python app"
+  ]
+ },
+ "openssf-guides:docs/Secure-Coding-Guide-for-Python/09_cryptography/pyscg-0038/README.md": {
+  "pyscg-0038: Use Sufficiently Random Values": [
+   "is Python's random module ok for making password reset codes"
+  ]
+ },
+ "openssf-guides:docs/SCM-BestPractices/github/actions/actions_can_approve_pull_requests.md": {
+  "Description": [
+   "can a GitHub workflow approve its own pull request"
+  ]
+ },
+ "openssf-guides:docs/SCM-BestPractices/github/actions/all_github_actions_are_allowed.md": {
+  "Description": [
+   "should I let my GitHub org use any action from the marketplace"
+  ]
+ },
+ "openssf-guides:docs/SCM-BestPractices/github/member/organization_has_too_many_admins.md": {
+  "Description": [
+   "how many owners should our GitHub organization have"
+  ]
+ },
+ "openssf-guides:docs/SCM-BestPractices/github/organization/organization_webhook_no_secret.md": {
+  "Description": [
+   "how do I know a webhook message really came from GitHub"
+  ]
+ },
+ "openssf-guides:docs/SCM-BestPractices/github/organization/two_factor_authentication_not_required_for_org.md": {
+  "Description": [
+   "should our whole GitHub team be forced to use two step login"
+  ]
+ },
+ "openssf-guides:docs/SCM-BestPractices/github/repository/code_review_not_required.md": {
+  "Description": [
+   "do I really need someone to look at my code before it goes in main"
+  ]
+ },
+ "openssf-guides:docs/SCM-BestPractices/github/repository/dismisses_stale_reviews.md": {
+  "Description": [
+   "what stops someone from sneaking in changes after a pull request is approved"
+  ]
+ },
+ "openssf-guides:docs/SCM-BestPractices/github/repository/missing_default_branch_protection.md": {
+  "Description": [
+   "how do I stop people from pushing straight to the main branch"
+  ]
+ },
+ "openssf-guides:docs/SCM-BestPractices/github/repository/missing_default_branch_protection_force_push.md": {
+  "Description": [
+   "why shouldn't people be allowed to force push to main"
+  ]
+ },
+ "openssf-guides:docs/SCM-BestPractices/github/repository/no_signed_commits.md": {
+  "Description": [
+   "how can I prove a commit was really made by the person it says"
+  ]
+ },
+ "openssf-guides:docs/SCM-BestPractices/github/repository/requires_status_checks.md": {
+  "Description": [
+   "can I block a merge until the tests pass on GitHub"
+  ]
+ },
+ "openssf-guides:docs/SCM-BestPractices/github/repository/secret_scanning.md": {
+  "Description": [
+   "can GitHub warn me if I commit a password by accident"
+  ]
+ },
+ "openssf-guides:docs/SCM-BestPractices/github/repository/vulnerability_alerts_not_enabled.md": {
+  "Description": [
+   "can GitHub tell me when a library I use has a known hole"
+  ]
+ },
+ "openssf-guides:docs/SCM-BestPractices/github/runner_group/runner_group_can_be_used_by_public_repositories.md": {
+  "Description": [
+   "is it risky to let a public repo use my own build machine"
+  ]
+ }
+}

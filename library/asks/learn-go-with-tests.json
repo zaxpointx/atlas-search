@@ -1,0 +1,250 @@
+{
+ "learn-go-with-tests:anti-patterns.md": {
+  "Having tests that won't fail (or, evergreen tests)": [
+   "my test passes no matter what I do to the code, is it even checking anything"
+  ],
+  "Lots of assertions within a single scenario for unit tests": [
+   "one test checks fifteen things and I can't tell which one failed"
+  ],
+  "Excessive setup, too many test doubles, etc.": [
+   "I need 100 lines of setup before my test does anything, what is that telling me"
+  ]
+ },
+ "learn-go-with-tests:arrays-and-slices.md": {
+  "Arrays and slices": [
+   "how do I store a bunch of numbers in go and add them all up"
+  ],
+  "Arrays and their type": [
+   "why won't go let me pass a list of 4 numbers to a function that takes 5"
+  ]
+ },
+ "learn-go-with-tests:command-line.md": {
+  "package mypackage_test": [
+   "should my go tests live in the same package as the code or a separate one"
+  ]
+ },
+ "learn-go-with-tests:concurrency.md": {
+  "Concurrency": [
+   "my go program checks a list of websites one at a time and it is slow"
+  ],
+  "Channels": [
+   "two goroutines write to the same map and it crashes, how do they share results safely"
+  ]
+ },
+ "learn-go-with-tests:context-aware-reader.md": {
+  "Context aware reader?": [
+   "how do I stop reading a file or stream partway if the user cancels"
+  ]
+ },
+ "learn-go-with-tests:context.md": {
+  "Context": [
+   "the user closed the page but my go server keeps doing the slow work, how do I stop it"
+  ],
+  "What about context.Value ?": [
+   "is it a good idea to pass user info around inside a go context"
+  ]
+ },
+ "learn-go-with-tests:dependency-injection.md": {
+  "Dependency Injection": [
+   "my function prints straight to the screen, how can I test what it printed"
+  ]
+ },
+ "learn-go-with-tests:error-types.md": {
+  "Problems with this way of testing": [
+   "comparing error messages as text in my go tests feels wrong, what should I do instead"
+  ]
+ },
+ "learn-go-with-tests:generics.md": {
+  "The problem with interface{}": [
+   "what is the harm in making every go function accept any type at all"
+  ],
+  "Is a generic function with T any the same as interface{} ?": [
+   "what do generics give me that the empty interface does not"
+  ]
+ },
+ "learn-go-with-tests:hello-world.md": {
+  "The TDD process and _why_ the steps are important": [
+   "why do I have to watch the test fail first before I write the code"
+  ]
+ },
+ "learn-go-with-tests:html-templates.md": {
+  "Introducing templates": [
+   "how do I fill in a web page with my data in go without gluing strings together"
+  ],
+  "Introducing Approval Tests": [
+   "the html my code makes is too long to compare by hand in a test, is there a trick"
+  ]
+ },
+ "learn-go-with-tests:http-handlers-revisited.md": {
+  "What is a HTTP Handler and what should it do ?": [
+   "my web handler does everything and is a pain to test, what should it really be in charge of"
+  ]
+ },
+ "learn-go-with-tests:http-server.md": {
+  "Chicken and egg": [
+   "I need saving to test loading and loading to test saving, where do I start"
+  ]
+ },
+ "learn-go-with-tests:integers.md": {
+  "Testable Examples": [
+   "can the code examples in my go docs be checked so they never go out of date"
+  ]
+ },
+ "learn-go-with-tests:intro-to-acceptance-tests.md": {
+  "How to have grace": [
+   "how do I make a go server finish the requests it has before it shuts down"
+  ],
+  "What are they?": [
+   "how do I test the entire program the way a real user would use it"
+  ]
+ },
+ "learn-go-with-tests:io.md": {
+  "Another problem": [
+   "I overwrite a file with shorter data and leftovers from the old version stay at the end"
+  ],
+  "On testing private types": [
+   "is it ok to test something private in go if it is complicated"
+  ]
+ },
+ "learn-go-with-tests:iteration.md": {
+  "Benchmarking": [
+   "how do I measure how fast my go function runs"
+  ]
+ },
+ "learn-go-with-tests:json.md": {
+  "Embedding": [
+   "what does it do when I put a type inside a struct with no field name in go"
+  ],
+  "Why not test the JSON string?": [
+   "should my test compare the raw json text or turn it back into objects first"
+  ]
+ },
+ "learn-go-with-tests:maps.md": {
+  "Pointers, copies, et al": [
+   "I changed a map inside a go function and the original changed too, why"
+  ]
+ },
+ "learn-go-with-tests:math.md": {
+  "Floats are horrible": [
+   "why does my decimal math come out a tiny bit off and break my test"
+  ]
+ },
+ "learn-go-with-tests:mocking.md": {
+  "Mocking": [
+   "my code sleeps for three seconds, how do I test it without waiting"
+  ],
+  "But isn't mocking evil?": [
+   "people say faking parts of my code in tests is bad, is that true"
+  ]
+ },
+ "learn-go-with-tests:os-exec.md": {
+  "OS Exec": [
+   "how do I test code that runs another program and reads its output"
+  ]
+ },
+ "learn-go-with-tests:pointers-and-errors.md": {
+  "Pointers": [
+   "my go method changes a value but nothing changes afterward, what did I miss"
+  ],
+  "Adding context with error wrapping": [
+   "how do I add more detail to a go error without losing the original one"
+  ],
+  "nil": [
+   "my go program panics because something was empty, when should I check for that"
+  ]
+ },
+ "learn-go-with-tests:reading-files.md": {
+  "File system abstractions introduced in Go 1.16": [
+   "how can I test code that reads files without making real files on disk"
+  ]
+ },
+ "learn-go-with-tests:refactoring-checklist.md": {
+  "Refactoring vs other activities": [
+   "what counts as cleaning up code versus actually changing what it does"
+  ],
+  "Starting mental-checklist": [
+   "my test passes now, what little cleanups should I look for before moving on"
+  ]
+ },
+ "learn-go-with-tests:reflection.md": {
+  "Reflection": [
+   "how can go code look through the fields of a struct it knows nothing about"
+  ]
+ },
+ "learn-go-with-tests:revisiting-arrays-and-slices-with-generics.md": {
+  "My first-pass of Reduce": [
+   "I keep writing the same loop to boil a list down to one value, can I reuse it"
+  ]
+ },
+ "learn-go-with-tests:revisiting-time-with-synctest.md": {
+  "Revisiting time, with testing/synctest": [
+   "how do I test go timers without my tests really waiting for the clock"
+  ]
+ },
+ "learn-go-with-tests:roman-numerals.md": {
+  "An intro to property based tests": [
+   "how do I test a rule that should hold for every number, not only my examples"
+  ]
+ },
+ "learn-go-with-tests:scaling-acceptance-tests.md": {
+  "Anatomy of bad acceptance tests": [
+   "our full system tests are slow, flaky and everybody hates them, what went wrong"
+  ],
+  "Tight-coupling": [
+   "why do my big tests break every time the web page layout changes"
+  ]
+ },
+ "learn-go-with-tests:select.md": {
+  "select": [
+   "in go how do I wait for whichever of two things finishes first"
+  ],
+  "Slow tests": [
+   "my timeout test takes ten full seconds to run, how do I make it quick"
+  ]
+ },
+ "learn-go-with-tests:structs-methods-and-interfaces.md": {
+  "Decoupling": [
+   "how can one go function work with circles and rectangles without knowing which it got"
+  ]
+ },
+ "learn-go-with-tests:sync.md": {
+  "Sync": [
+   "many goroutines add to one counter and the total comes out wrong"
+  ],
+  "When to use locks over channels and goroutines?": [
+   "when should I use a lock in go and when should I use a channel"
+  ]
+ },
+ "learn-go-with-tests:time.md": {
+  "time.AfterFunc": [
+   "how do I make something happen after a delay in go"
+  ],
+  "More examples of good separation of concerns": [
+   "how do I keep game rules separate from the code that reads input and prints"
+  ]
+ },
+ "learn-go-with-tests:websockets.md": {
+  "WebSockets": [
+   "how can the server push messages to the browser without it asking over and over"
+  ],
+  "Handling code in tests that can be delayed or never finish": [
+   "how do I test something that might take a moment or never finish"
+  ]
+ },
+ "learn-go-with-tests:why.md": {
+  "Why is this happening?": [
+   "every time I tidy up my code half my tests break, what am I doing wrong"
+  ],
+  "Favour testing behaviour rather than implementation detail": [
+   "should I test what the code does or how it does it inside"
+  ]
+ },
+ "learn-go-with-tests:working-without-mocks.md": {
+  "The problem with stubs and mocks": [
+   "my fake responses pass but the real API acts differently, how do I avoid that"
+  ],
+  "Enter: Fakes": [
+   "what is a working pretend version of a service and why use it over canned answers"
+  ]
+ }
+}

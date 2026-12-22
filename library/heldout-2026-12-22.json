@@ -1,0 +1,333 @@
+{
+  "note": "Sealed held-out exam. Written by a separate agent from the source pages, before any test run and without running the search tool or opening eval.json. The search tool's author must not read this file or tune against it. Paths are relative to the folder that holds the atlases.",
+  "questions": [
+    {
+      "id": 1,
+      "area": "ornl",
+      "plain": true,
+      "question": "if a virus is hiding from my antivirus could you catch it from outside the computer, like by how much electricity it uses?",
+      "answerable": true,
+      "must_contain": "Yes: ORNL's Heartbeat runs a fixed set of operations on a timer, measures the computer's DC power draw, and compares it to a clean baseline to flag drift caused by hidden malware such as rootkits. It was only lab tested.",
+      "where": [
+        "ornl-public-tech-research/projects/heartbeat-malware.md"
+      ]
+    },
+    {
+      "id": 2,
+      "area": "ornl",
+      "plain": true,
+      "question": "is there a free map that shows where people actually are on an average day and not just where they sleep",
+      "answerable": true,
+      "must_contain": "LandScan, ORNL's gridded population data, estimates where people are likely to be averaged over 24 hours rather than census residence. It is free to download under CC BY 4.0 with credit.",
+      "where": [
+        "ornl-public-tech-research/projects/landscan.md"
+      ]
+    },
+    {
+      "id": 3,
+      "area": "ornl",
+      "plain": false,
+      "question": "what does flowcept save in offline mode if the job gets SIGTERMed halfway through",
+      "answerable": true,
+      "must_contain": "Nothing: zero records reach disk, even for tasks already finished, because the offline buffer is only written on a normal stop. Calling dump_buffer() by hand before the kill saves the finished tasks.",
+      "where": [
+        "ornl-public-tech-research/atlas/labs/flowcept-failure-study/README.md",
+        "ornl-public-tech-research/lessons/engineering-patterns.md",
+        "ornl-public-tech-research/cards/flowcept-offline-buffer-loss.json"
+      ]
+    },
+    {
+      "id": 4,
+      "area": "ornl",
+      "plain": true,
+      "question": "other people upload scripts that run on our shared server and sometimes one freezes or eats all the ram. how do real places deal with that",
+      "answerable": true,
+      "must_contain": "Run each script as a subprocess, poll the memory of the whole process tree (children included) plus elapsed time, and kill the tree and log the reason when a limit is passed. ORNL's neutron post-processing agent does this and also caps how many jobs run at once.",
+      "where": [
+        "ornl-public-tech-research/lessons/engineering-patterns.md",
+        "ornl-public-tech-research/cards/post-processing-process-tree-limits.json",
+        "ornl-public-tech-research/projects/post-processing-agent.md"
+      ]
+    },
+    {
+      "id": 5,
+      "area": "ornl",
+      "plain": false,
+      "question": "which oak ridge internship can a college student get without being a US citizen, and when is it due for summer 2027",
+      "answerable": true,
+      "must_contain": "PCIP, the computing internship, lists no citizenship requirement. It needs age 18+, enrolled undergraduate, 3.0 GPA and no earlier ORNL internship, and is due January 29, 2027.",
+      "where": [
+        "ornl-public-tech-research/lessons/internship-plan.md"
+      ]
+    },
+    {
+      "id": 6,
+      "area": "ornl",
+      "plain": false,
+      "question": "what did ORNL do with the radium from old medical devices, something about a prostate cancer drug?",
+      "answerable": true,
+      "must_contain": "Recovered radium-226 was irradiated at the HFIR reactor to make actinium-227, which was then purified. Actinium-227 is the source of radium-223, the active ingredient in Bayer's Xofigo for a form of prostate cancer.",
+      "where": [
+        "ornl-public-tech-research/docs/isotopes-and-hot-cells.md"
+      ]
+    },
+    {
+      "id": 7,
+      "area": "labs",
+      "plain": true,
+      "question": "instead of kicking a hacker out what if you let them stay but everything they see is fake, has anyone done that",
+      "answerable": true,
+      "must_contain": "Sandia's HADES quietly moves an intruder into a cloned fake environment with small wrong details, to waste their time, make them doubt stolen data and get them to reveal their tools.",
+      "where": [
+        "national-labs-atlas/projects/ideas-worth-stealing.md"
+      ]
+    },
+    {
+      "id": 8,
+      "area": "labs",
+      "plain": true,
+      "question": "i got handed a folder of compiled programs with no source code. how do i list whats in each one and what libraries they need without running them",
+      "answerable": true,
+      "must_contain": "Use LLNL's Surfactant, which reads the binaries themselves without running them, extracts metadata such as hashes, architecture and linked libraries, and writes a software bill of materials (SBOM).",
+      "where": [
+        "national-labs-atlas/cards/llnl-surfactant.md"
+      ]
+    },
+    {
+      "id": 9,
+      "area": "labs",
+      "plain": false,
+      "question": "do my dual enrollment credits count for SULI",
+      "answerable": true,
+      "must_contain": "No. AP credit and college credit earned while in high school do not count toward SULI's 12 credit hours (6 in STEM), and at least one semester as a matriculated undergraduate is required.",
+      "where": [
+        "national-labs-atlas/guides/national-labs-field-guide/README.md",
+        "national-labs-atlas/guides/user-facility-atlas/README.md",
+        "ornl-public-tech-research/lessons/internship-plan.md"
+      ]
+    },
+    {
+      "id": 10,
+      "area": "labs",
+      "plain": true,
+      "question": "can i just ship my sample to one of those giant science machines and have them measure it so i dont have to travel",
+      "answerable": true,
+      "must_contain": "Yes, through mail-in access: you send samples and staff collect the data. It is offered at SNS/HFIR (a few hours up to 24 hours), for APS powder diffraction, and on some ALS beamlines.",
+      "where": [
+        "national-labs-atlas/guides/user-facility-atlas/README.md"
+      ]
+    },
+    {
+      "id": 11,
+      "area": "labs",
+      "plain": false,
+      "question": "y-12 tested wifi in a classified building right? what did they actually use it for in the test",
+      "answerable": true,
+      "must_contain": "The FY 2025 pilot, built to NSA's CSfC wireless LAN design, tested a wireless hand scanner used in an inventory process. No classified data was used.",
+      "where": [
+        "national-labs-atlas/y12/briefs/csfc-wireless-pilot.md"
+      ]
+    },
+    {
+      "id": 12,
+      "area": "labs",
+      "plain": true,
+      "question": "how much electricity gets wasted between the power line and the actual computer chip and why",
+      "answerable": true,
+      "must_contain": "Power goes through four to six conversion stages from medium-voltage AC down to 1 to 5 V DC, each 85% to 99% efficient, so the losses multiply and combined efficiency is typically below 80% (over 20% lost).",
+      "where": [
+        "national-labs-atlas/guides/unsolved-problems-map/README.md"
+      ]
+    },
+    {
+      "id": 13,
+      "area": "cyber",
+      "plain": true,
+      "question": "on my reset password page should it say 'no account with that email'? feels helpful but idk",
+      "answerable": true,
+      "must_contain": "No. Return the same message, in about the same amount of time, whether or not the account exists; otherwise attackers can learn who has an account (user enumeration).",
+      "where": [
+        "atlas-search/.cache/src/guides/owasp-cheatsheets/cheatsheets/Forgot_Password_Cheat_Sheet.md",
+        "atlas-search/.cache/src/guides/owasp-cheatsheets/cheatsheets/Authentication_Cheat_Sheet.md",
+        "cyber-learning-atlas/labs/13-build-break-fix-a-login.md"
+      ]
+    },
+    {
+      "id": 14,
+      "area": "cyber",
+      "plain": true,
+      "question": "my app lets people paste a link to a picture and my server downloads it. can someone use that to get at stuff inside my network?",
+      "answerable": true,
+      "must_contain": "Yes, this is server-side request forgery (SSRF). Defend with an allowlist where possible, otherwise reject private, loopback and link-local addresses after resolving, do not follow redirects, and restrict outbound access at the network layer.",
+      "where": [
+        "atlas-search/.cache/src/guides/owasp-cheatsheets/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.md"
+      ]
+    },
+    {
+      "id": 15,
+      "area": "cyber",
+      "plain": false,
+      "question": "in the 2023 exchange online hack with the stolen microsoft signing key, who noticed it first",
+      "answerable": true,
+      "must_contain": "A customer, not Microsoft, first spotted the anomaly, because it had the right logs turned on. The attacker was Storm-0558, using forged tokens.",
+      "where": [
+        "cyber-learning-atlas/incidents/storm-0558-2023.md"
+      ]
+    },
+    {
+      "id": 16,
+      "area": "cyber",
+      "plain": true,
+      "question": "i have like 200 security updates to do and one weekend, which ones do i do first",
+      "answerable": true,
+      "must_contain": "Start with bugs attackers are already using (CISA's KEV list), then those with high EPSS exploit probability, then high CVSS severity. Severity score alone is not the best order.",
+      "where": [
+        "cyber-learning-atlas/techniques/kev.md",
+        "cyber-learning-atlas/labs/10-kev-patch-priorities.md",
+        "cyber-learning-atlas/studies/bod-26-04-ssvc/README.md"
+      ]
+    },
+    {
+      "id": 17,
+      "area": "cyber",
+      "plain": false,
+      "question": "how long should i run a fuzzer before i give up",
+      "answerable": true,
+      "must_contain": "There is no fixed time. Practically, stop when it has found no new test cases (coverage is not increasing) for several hours; many papers use 24 hours, and total executions matter more than time.",
+      "where": [
+        "atlas-search/.cache/src/guides/trailofbits-testing/content/docs/fuzzing/techniques/05-faq.md"
+      ]
+    },
+    {
+      "id": 18,
+      "area": "cyber",
+      "plain": false,
+      "question": "is a cisco 1941 ok to use as my real home internet router or only for practice",
+      "answerable": true,
+      "must_contain": "Only for practice. It is past end of life and gets no new security fixes (the cited bundle notice ended security support September 28, 2021), so keep it inside an isolated lab.",
+      "where": [
+        "cyber-learning-atlas/labs/02-harden-your-cisco-router.md"
+      ]
+    },
+    {
+      "id": 19,
+      "area": "software",
+      "plain": true,
+      "question": "i have a jobs table in postgres and two workers keep waiting on each other for the same row, how do i make each one just take a different job",
+      "answerable": true,
+      "must_contain": "Claim jobs with SELECT ... FOR UPDATE SKIP LOCKED, so each worker skips rows another worker has locked and takes the next one, ideally in one atomic claim-and-update statement.",
+      "where": [
+        "atlas-search/.cache/src/guides/postgres-best-practices/skills/supabase-postgres-best-practices/references/lock-skip-locked.md"
+      ]
+    },
+    {
+      "id": 20,
+      "area": "software",
+      "plain": true,
+      "question": "i want to change the name of a column but the site is live and people are using it, how do i not break it",
+      "answerable": true,
+      "must_contain": "Do not rename it in place. Create a new column, write to both, backfill old data, move reads to the new column, stop writing to the old one, then drop it.",
+      "where": [
+        "atlas-search/.cache/src/guides/strong-migrations/README.md"
+      ]
+    },
+    {
+      "id": 21,
+      "area": "software",
+      "plain": false,
+      "question": "how does sqlite test what happens if the power dies in the middle of a write",
+      "answerable": true,
+      "must_contain": "SQLite's tests deliberately simulate power loss mid-write (also I/O errors and out-of-memory) and require the database to either finish or roll back cleanly and pass an integrity check.",
+      "where": [
+        "software-engineering-atlas/projects/verification-and-testing.md"
+      ]
+    },
+    {
+      "id": 22,
+      "area": "software",
+      "plain": true,
+      "question": "why does my ai coding agent get dumber the longer we talk and what do the good ones do about it",
+      "answerable": true,
+      "must_contain": "This is context rot: recall drops as the context window fills. Good agents load files only when needed, collapse or clear old tool output, summarize (compaction), and send noisy work to sub-agents.",
+      "where": [
+        "software-engineering-atlas/guides/agent-architecture-teardown/README.md"
+      ]
+    },
+    {
+      "id": 23,
+      "area": "software",
+      "plain": false,
+      "question": "pass@k vs pass^k when testing an agent, which one do i want if it has to work every time",
+      "answerable": true,
+      "must_contain": "pass^k, the chance that all k tries succeed; pass@k is the chance at least one succeeds. For example, 75% per try gives a pass^3 of about 42%.",
+      "where": [
+        "software-engineering-atlas/guides/agent-architecture-teardown/README.md"
+      ]
+    },
+    {
+      "id": 24,
+      "area": "software",
+      "plain": true,
+      "question": "i did git reset --hard and now my last few commits are gone, can i get them back",
+      "answerable": true,
+      "must_contain": "Usually yes. Use git reflog (or git log -g) to find the lost commit's hash, then make a branch pointing at it. If the reflog is gone, git fsck --full can show dangling commits.",
+      "where": [
+        "atlas-search/.cache/src/guides/pro-git/book/10-git-internals/sections/maintenance.asc"
+      ]
+    },
+    {
+      "id": 25,
+      "area": "none",
+      "plain": true,
+      "question": "how long do i smoke a brisket at 225",
+      "answerable": false,
+      "must_contain": "Not in the library. A correct response says it has no good answer rather than presenting a loosely related page as one.",
+      "where": []
+    },
+    {
+      "id": 26,
+      "area": "none",
+      "plain": false,
+      "question": "what do i need to bring to get my learners permit in tennessee",
+      "answerable": false,
+      "must_contain": "Not in the library. A correct response says it has no good answer rather than presenting a loosely related page as one.",
+      "where": []
+    },
+    {
+      "id": 27,
+      "area": "none",
+      "plain": false,
+      "question": "best string gauge for drop C tuning on guitar",
+      "answerable": false,
+      "must_contain": "Not in the library. A correct response says it has no good answer rather than presenting a loosely related page as one.",
+      "where": []
+    },
+    {
+      "id": 28,
+      "area": "none",
+      "plain": false,
+      "question": "whats the salary for a cyber security engineer at oak ridge",
+      "answerable": false,
+      "must_contain": "Not in the library: it covers ORNL cyber job posts and intern stipends but gives no pay for full-time engineers. A correct response says so and does not pass off intern pay as the salary.",
+      "where": []
+    },
+    {
+      "id": 29,
+      "area": "none",
+      "plain": false,
+      "question": "how much does the OSCP exam cost and can you use notes during it",
+      "answerable": false,
+      "must_contain": "Not in the library. A correct response says it has no good answer rather than presenting a loosely related page as one.",
+      "where": []
+    },
+    {
+      "id": 30,
+      "area": "none",
+      "plain": false,
+      "question": "why does my swiftui list lag when i scroll and how do i fix it",
+      "answerable": false,
+      "must_contain": "Not in the library. A correct response says it has no good answer rather than presenting a loosely related page as one.",
+      "where": []
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+ "pagerduty-postmortems:docs/culture/accountability.md": {
+  "Introduction": [
+   "nobody finishes the fixes we listed after the last outage"
+  ]
+ },
+ "pagerduty-postmortems:docs/culture/blameless.md": {
+  "Introduction": [
+   "people hide their mistakes because they're afraid of getting in trouble"
+  ],
+  "Why Being Blame Aware is Hard": [
+   "why do we want to blame someone when things go wrong"
+  ],
+  "Cognitive Biases": [
+   "we're sure we knew it all along, what mental traps mess up reviews"
+  ],
+  "How to Cultivate a Blameless (or Blame-Aware) Culture": [
+   "how do I ask what happened without sounding like I'm accusing"
+  ]
+ },
+ "pagerduty-postmortems:docs/culture/introduce.md": {
+  "Introduction": [
+   "how do I convince my company to start reviewing its failures"
+  ]
+ },
+ "pagerduty-postmortems:docs/culture/sharing.md": {
+  "Introduction": [
+   "how do we share what we learned from an outage with everyone"
+  ]
+ },
+ "pagerduty-postmortems:docs/how_to_write/effective_postmortems.md": {
+  "Do": [
+   "tips for writing a clear report about what broke"
+  ],
+  "Do Not": [
+   "is it wrong to call every little problem an outage"
+  ]
+ },
+ "pagerduty-postmortems:docs/how_to_write/writing.md": {
+  "Create a Timeline": [
+   "how do I put together a minute by minute list of what happened"
+  ],
+  "Document Impact": [
+   "how do I describe who was affected and for how long"
+  ],
+  "Analyze the Incident": [
+   "how do I dig deeper than the first obvious cause"
+  ],
+  "Follow-Up Actions": [
+   "what should come out of the review so it doesn't happen again"
+  ],
+  "Write External Messaging": [
+   "how honest should we be with customers about what broke"
+  ]
+ },
+ "pagerduty-postmortems:docs/index.md": {
+  "Blameless Culture": [
+   "why is punishing the person who broke it a bad idea"
+  ]
+ },
+ "pagerduty-postmortems:docs/meeting.md": {
+  "Purpose": [
+   "we already wrote the report, why have a meeting too"
+  ],
+  "Agenda": [
+   "what do we go through in the meeting after an outage"
+  ],
+  "Who Participates": [
+   "who should be invited to talk about the outage afterward"
+  ],
+  "Who Should Facilitate": [
+   "who should lead the meeting so it stays fair"
+  ],
+  "Facilitation Tips": [
+   "one person talks too much and others start blaming in our review meeting"
+  ]
+ },
+ "pagerduty-postmortems:docs/resources/analysis.md": {
+  "Introduction": [
+   "good questions to ask when figuring out why something failed"
+  ]
+ },
+ "pagerduty-postmortems:docs/resources/checklist.md": {
+  "Introduction": [
+   "step by step checklist for finishing an outage review"
+  ]
+ },
+ "pagerduty-postmortems:docs/resources/examples.md": {
+  "Introduction": [
+   "real outage reports from other companies I can read"
+  ]
+ },
+ "pagerduty-postmortems:docs/resources/post_mortem_template.md": {
+  "Introduction": [
+   "standard form for writing up a failure"
+  ]
+ },
+ "pagerduty-postmortems:docs/what_is.md": {
+  "Why Do Postmortems": [
+   "is writing about failures worth the time"
+  ],
+  "When to Do a Postmortem": [
+   "do we need a write-up if it was a false alarm"
+  ],
+  "Who Is Responsible for the Postmortem": [
+   "does writing the report mean it was my fault"
+  ]
+ }
+}

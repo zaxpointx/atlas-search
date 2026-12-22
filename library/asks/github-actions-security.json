@@ -1,0 +1,178 @@
+{
+ "github-actions-security:content/actions/concepts/security/artifact-attestations.md": {
+  "When to generate attestations": [
+   "does signing my builds do anything if nobody checks the signature",
+   "which files are worth signing and which ones aren't"
+  ],
+  "Verifying artifact attestations": [
+   "if a download has a valid build signature does that mean it is safe"
+  ],
+  "SLSA levels for artifact attestations": [
+   "what security level do I get just by turning on build signing in GitHub"
+  ]
+ },
+ "github-actions-security:content/actions/concepts/security/compromised-runners.md": {
+  "Accessing secrets": [
+   "can a pull request from a stranger's fork steal my repo secrets"
+  ],
+  "Exfiltrating data from a runner": [
+   "GitHub hides secrets in logs, so can they still leak out"
+  ],
+  "Stealing the job's GITHUB_TOKEN": [
+   "what can someone do with my workflow's token before the job ends"
+  ],
+  "Cross-repository access": [
+   "why can't my workflow's token push to a different repo"
+  ]
+ },
+ "github-actions-security:content/actions/concepts/security/github_token.md": {
+  "About the GITHUB_TOKEN": [
+   "where does the token in my GitHub workflow come from, I never made one"
+  ],
+  "When GITHUB_TOKEN triggers workflow runs": [
+   "my bot's pull requests need approval before workflows run, which token avoids that"
+  ]
+ },
+ "github-actions-security:content/actions/concepts/security/openid-connect.md": {
+  "Overview of OpenID Connect (OIDC)": [
+   "how can GitHub Actions deploy to my cloud without storing a cloud password"
+  ],
+  "Benefits of using OIDC": [
+   "why are short lived cloud tokens better than saving keys as GitHub secrets"
+  ],
+  "Understanding the OIDC token": [
+   "how does the cloud know the request really came from my GitHub workflow"
+  ],
+  "Establishing OIDC trust with your cloud provider": [
+   "how do I stop other people's repos from using my cloud login setup"
+  ]
+ },
+ "github-actions-security:content/actions/concepts/security/script-injections.md": {
+  "Understanding the risk of script injections": [
+   "can the title of an issue or a branch name run code in my workflow"
+  ],
+  "Example of a script injection attack": [
+   "how can a pull request title hack my build"
+  ]
+ },
+ "github-actions-security:content/actions/concepts/security/secrets.md": {
+  "About secrets": [
+   "where should I put an API key that my GitHub workflow needs"
+  ],
+  "How secrets work": [
+   "is my secret encrypted before it even reaches GitHub"
+  ],
+  "Organization-level secrets": [
+   "how do I share one secret with only some of our repos"
+  ],
+  "Limiting credential permissions": [
+   "should I use my personal token in a workflow or something with less access"
+  ],
+  "Automatically redacted secrets": [
+   "does GitHub blank out my passwords if a workflow prints them"
+  ]
+ },
+ "github-actions-security:content/actions/concepts/security/workflow-dependency-lockfiles.md": {
+  "Why lock workflow dependencies?": [
+   "is it risky to use an action with a tag like v3"
+  ],
+  "How does the lockfile work?": [
+   "is there something like package-lock but for the actions my workflows use"
+  ],
+  "How do lockfiles compare with SHA pinning?": [
+   "do I still need to pin actions to a long commit hash"
+  ]
+ },
+ "github-actions-security:content/actions/how-tos/secure-your-work/lock-workflow-dependencies.md": {
+  "3. Generate the lockfile": [
+   "what command locks the versions of every action in my repo"
+  ],
+  "5. Keep the lockfile current": [
+   "when do I need to run the actions lock command again"
+  ],
+  "Reviewing lockfile changes": [
+   "the owner id changed in my actions lock file, should I be worried"
+  ]
+ },
+ "github-actions-security:content/actions/how-tos/secure-your-work/security-harden-deployments/oidc-in-aws.md": {
+  "Overview": [
+   "how do I deploy to AWS from GitHub without saving AWS keys"
+  ],
+  "Configuring the role and trust policy": [
+   "how do I limit which repo and branch can use my AWS role"
+  ]
+ },
+ "github-actions-security:content/actions/how-tos/secure-your-work/security-harden-deployments/oidc-in-azure.md": {
+  "Adding the federated credentials to Azure": [
+   "how do I set up Azure to accept logins from my GitHub workflow"
+  ]
+ },
+ "github-actions-security:content/actions/how-tos/secure-your-work/security-harden-deployments/oidc-in-cloud-providers.md": {
+  "Using custom actions": [
+   "my cloud has no official GitHub login action, how do I get the token myself"
+  ]
+ },
+ "github-actions-security:content/actions/how-tos/secure-your-work/security-harden-deployments/oidc-in-docker.md": {
+  "Overview": [
+   "can I push to Docker Hub from a workflow without storing my Docker password"
+  ],
+  "Prerequisites": [
+   "does passwordless Docker login from GitHub need a paid Docker plan"
+  ]
+ },
+ "github-actions-security:content/actions/how-tos/secure-your-work/security-harden-deployments/oidc-in-google-cloud-platform.md": {
+  "Adding a Google Cloud Workload Identity Provider": [
+   "how do I connect GitHub Actions to Google Cloud without a key file"
+  ]
+ },
+ "github-actions-security:content/actions/how-tos/secure-your-work/security-harden-deployments/oidc-in-hashicorp-vault.md": {
+  "Revoking the access token": [
+   "how do I kill the Vault token as soon as my job finishes"
+  ]
+ },
+ "github-actions-security:content/actions/how-tos/secure-your-work/security-harden-deployments/oidc-in-pypi.md": {
+  "Overview": [
+   "how do I publish a Python package from GitHub without a PyPI token"
+  ],
+  "Adding the identity provider to PyPI": [
+   "where in PyPI do I say which repo is allowed to publish my package"
+  ]
+ },
+ "github-actions-security:content/actions/how-tos/secure-your-work/security-harden-deployments/workload-federation-in-github-apps.md": {
+  "Overview": [
+   "can a workflow act as a GitHub App without me storing its private key"
+  ],
+  "Troubleshooting": [
+   "my workflow gets a 401 federated credential error, what should I check"
+  ]
+ },
+ "github-actions-security:content/actions/how-tos/secure-your-work/use-artifact-attestations/enforce-artifact-attestations.md": {
+  "Enable the policy in your namespace": [
+   "I installed the image signature policy in my cluster but nothing gets blocked, why"
+  ]
+ },
+ "github-actions-security:content/actions/how-tos/secure-your-work/use-artifact-attestations/manage-attestations.md": {
+  "Deleting attestations": [
+   "what breaks if I delete a build signature people already rely on"
+  ]
+ },
+ "github-actions-security:content/actions/how-tos/secure-your-work/use-artifact-attestations/use-artifact-attestations.md": {
+  "Generating build provenance for binaries": [
+   "what do I add to my workflow so people can check where a program was built"
+  ],
+  "Generating build provenance for container images": [
+   "how do I sign a docker image that my workflow builds"
+  ],
+  "Verifying an artifact attestation for binaries": [
+   "what command checks that a downloaded file really came from that GitHub repo"
+  ],
+  "Verifying an artifact attestation for container images": [
+   "how do I check that a container image was really built by its repo"
+  ]
+ },
+ "github-actions-security:content/actions/how-tos/secure-your-work/use-artifact-attestations/verify-attestations-offline.md": {
+  "Step 3: Perform offline verification": [
+   "can I check a build signature on a computer with no internet"
+  ]
+ }
+}

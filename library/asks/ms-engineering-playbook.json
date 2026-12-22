@@ -1,0 +1,1209 @@
+{
+ "ms-engineering-playbook:docs/CI-CD/README.md": {
+  "Why CI/CD": [
+   "why should building and releasing software be automatic"
+  ]
+ },
+ "ms-engineering-playbook:docs/CI-CD/continuous-delivery.md": {
+  "Release Strategy Principles": [
+   "how should we plan which version goes to which environment and when"
+  ],
+  "Criteria for a Production-Like Environment": [
+   "how close to the real thing does my test environment have to be"
+  ],
+  "Live Release Warm Up": [
+   "first visitors after a release get a slow page, can I warm it up"
+  ],
+  "Rolling-Back Releases": [
+   "the new release is broken, how do I go back, especially with database changes"
+  ],
+  "Zero Downtime Releases": [
+   "update my website without anyone noticing it was down"
+  ],
+  "Blue-Green Deployments": [
+   "run two copies of the live site and switch between them on release day"
+  ],
+  "Canary Releasing": [
+   "send the update to a few users before everyone gets it"
+  ]
+ },
+ "ms-engineering-playbook:docs/CI-CD/continuous-integration.md": {
+  "Build Script Target": [
+   "one command that builds the whole project anywhere"
+  ],
+  "Automated Local Environment Setup": [
+   "setting up the project on a new laptop takes two days"
+  ],
+  "Infrastructure as Code": [
+   "describe our servers in files instead of clicking around a portal"
+  ],
+  "Developer Read-Only Access to Cloud Resources": [
+   "should developers be able to change cloud stuff by hand"
+  ],
+  "Why Validate Application Configuration as a Separate Step?": [
+   "check that a settings file is valid before the app uses it"
+  ],
+  "What is Json Schema?": [
+   "describe what a json file is allowed to contain"
+  ],
+  "Reporting Build Failures": [
+   "how should people find out the build is broken"
+  ],
+  "Avoid Commenting Out Failing Tests": [
+   "a test keeps failing so can I just comment it out"
+  ],
+  "Everyone Commits to the Git Repository Each Day": [
+   "how often should I push my work to the shared repo"
+  ],
+  "Build Status Badge in the Project Readme": [
+   "little green passing badge on the project page"
+  ]
+ },
+ "ms-engineering-playbook:docs/CI-CD/dev-sec-ops/README.md": {
+  "The Concept of DevSecOps": [
+   "when should we think about security, at the end or while building"
+  ]
+ },
+ "ms-engineering-playbook:docs/CI-CD/dev-sec-ops/evaluate-open-source-software.md": {
+  "Why Evaluate Open Source Software": [
+   "is it safe to use a random free library from the internet"
+  ],
+  "Applying Open Source Software Evaluation": [
+   "what should I check about a library before I install it"
+  ]
+ },
+ "ms-engineering-playbook:docs/CI-CD/dev-sec-ops/penetration-testing.md": {
+  "Why Penetration Testing": [
+   "pay someone to pretend to hack my app and find problems"
+  ]
+ },
+ "ms-engineering-playbook:docs/CI-CD/dev-sec-ops/secrets-management/README.md": {
+  "General Approach": [
+   "where do I put my passwords so they don't end up in the repo"
+  ],
+  "Keeping Secrets Secret": [
+   "how do I use an api key in my code without it showing in logs"
+  ],
+  "Python": [
+   "load a password from a dot env file in python"
+  ],
+  "Node": [
+   "how do I read secret settings in a node app"
+  ]
+ },
+ "ms-engineering-playbook:docs/CI-CD/dev-sec-ops/secrets-management/credential_scanning.md": {
+  "Why Credential Scanning": [
+   "someone pushed a password to the code, how can we catch that automatically"
+  ]
+ },
+ "ms-engineering-playbook:docs/CI-CD/dev-sec-ops/secrets-management/recipes/detect-secrets.md": {
+  "Pre-Commit Hook": [
+   "block me from committing a password by accident"
+  ]
+ },
+ "ms-engineering-playbook:docs/CI-CD/dev-sec-ops/secrets-management/secrets_rotation.md": {
+  "Why Secrets Rotation": [
+   "why should I change my api keys every so often"
+  ],
+  "Managed Identity": [
+   "let my cloud app log in to other services without any password"
+  ]
+ },
+ "ms-engineering-playbook:docs/CI-CD/dev-sec-ops/secrets-management/static-code-analysis.md": {
+  "Why Static Code Analysis": [
+   "tool that reads my code and points out security mistakes without running it"
+  ]
+ },
+ "ms-engineering-playbook:docs/CI-CD/gitops/deploying-with-gitops.md": {
+  "Why should I use GitOps?": [
+   "what's good about letting a repo control what runs on my servers"
+  ],
+  "Deploying Using GitOps": [
+   "deploy by changing files in git and letting the cluster update itself"
+  ]
+ },
+ "ms-engineering-playbook:docs/CI-CD/gitops/secret-management/README.md": {
+  "Encrypted Secrets in Git Repositories": [
+   "can I keep encrypted passwords right in my git repo"
+  ],
+  "Reference to Secrets Stored in an External Key Vault (Recommended)": [
+   "keep passwords in a vault and just point to them from the repo"
+  ]
+ },
+ "ms-engineering-playbook:docs/CI-CD/gitops/secret-management/secret-rotation-in-pods.md": {
+  "Mapping Secrets via secretKeyRef with Environment Variables": [
+   "I changed a password but the running kubernetes app still uses the old one"
+  ]
+ },
+ "ms-engineering-playbook:docs/CI-CD/recipes/ci-pipeline-for-better-documentation.md": {
+  "Introduction": [
+   "automatically check our markdown docs for broken links and style"
+  ]
+ },
+ "ms-engineering-playbook:docs/CI-CD/recipes/ci-with-jupyter-notebooks.md": {
+  "Problem Statement": [
+   "how do I test code that lives in notebooks"
+  ]
+ },
+ "ms-engineering-playbook:docs/CI-CD/recipes/github-actions/runtime-variables/README.md": {
+  "Commit Message Variables": [
+   "change what the pipeline does by typing something in the commit message"
+  ],
+  "Skipping Long CI processes": [
+   "skip the slow parts of the build while I'm testing one step"
+  ]
+ },
+ "ms-engineering-playbook:docs/CI-CD/recipes/reusing-devcontainers-within-a-pipeline.md": {
+  "Reusing Dev Containers Within a Pipeline": [
+   "use the same container on my laptop and in the build server"
+  ]
+ },
+ "ms-engineering-playbook:docs/CI-CD/recipes/terraform/share-common-variables-naming-conventions.md": {
+  "What are we Trying to Solve?": [
+   "every infrastructure module names things differently, how do we share names"
+  ]
+ },
+ "ms-engineering-playbook:docs/CI-CD/recipes/terraform/terraform-structure-guidelines.md": {
+  "Structuring the Terraform Configuration": [
+   "how should I organize my terraform folders"
+  ],
+  "Testing the Configuration": [
+   "how do I test my terraform code"
+  ]
+ },
+ "ms-engineering-playbook:docs/UI-UX/recommended-technologies.md": {
+  "TypeScript": [
+   "should I use typescript or plain javascript for the front end"
+  ],
+  "Vite": [
+   "what should I use to start a new react project now"
+  ],
+  "1. Do Not Store Sensitive Data in Local Storage": [
+   "is it safe to keep login tokens in the browser's local storage"
+  ],
+  "2. Avoid Using dangerouslySetInnerHTML": [
+   "is it dangerous to insert raw html into a react page"
+  ],
+  "3. Do Not Expose API Keys in the Frontend": [
+   "can people see an api key I put in my website's javascript"
+  ]
+ },
+ "ms-engineering-playbook:docs/agile-development/advanced-topics/backlog-management/minimal-slices.md": {
+  "Always Deliver Your Work Using Minimal Valuable Slices": [
+   "how do I break a big feature into pieces that are useful on their own"
+  ],
+  "Bad Approach": [
+   "I worked three weeks on one giant change, what should I have done"
+  ]
+ },
+ "ms-engineering-playbook:docs/agile-development/advanced-topics/backlog-management/risk-management.md": {
+  "General Guidance": [
+   "how do we keep track of things that might go wrong in the project"
+  ]
+ },
+ "ms-engineering-playbook:docs/agile-development/advanced-topics/collaboration/pair-programming-tools.md": {
+  "Effortless Pair Programming with GitHub Codespaces and VSCode": [
+   "two people coding together from different houses"
+  ]
+ },
+ "ms-engineering-playbook:docs/agile-development/advanced-topics/collaboration/social-question.md": {
+  "Social Question of the Day": [
+   "icebreaker questions to help a remote team get to know each other"
+  ]
+ },
+ "ms-engineering-playbook:docs/agile-development/advanced-topics/collaboration/virtual-collaboration.md": {
+  "Virtual Collaboration and Pair Programming": [
+   "split roles while pairing so one writes tests and the other writes code"
+  ]
+ },
+ "ms-engineering-playbook:docs/agile-development/advanced-topics/collaboration/why-collaboration.md": {
+  "How to Pair Program": [
+   "how do two people actually share the work when coding together"
+  ],
+  "When to Swarm Program": [
+   "when should the whole team jump on one problem at once"
+  ]
+ },
+ "ms-engineering-playbook:docs/agile-development/async-collaboration-checklist.md": {
+  "Async standup template": [
+   "daily update template for a team in different time zones"
+  ],
+  "PR and review expectations": [
+   "how fast should people respond to review requests in a remote team"
+  ]
+ },
+ "ms-engineering-playbook:docs/agile-development/branching-and-cicd.md": {
+  "Example branch protection rules": [
+   "stop people from pushing straight to the main branch"
+  ],
+  "Sample minimal GitHub Actions CI gate (example)": [
+   "smallest github actions setup that blocks merging when tests fail"
+  ],
+  "Merge policy checklist (suggested)": [
+   "what must be true before a change is allowed to merge"
+  ]
+ },
+ "ms-engineering-playbook:docs/agile-development/ceremonies.md": {
+  "Sprint Planning": [
+   "how do we plan the next two weeks of work"
+  ],
+  "Estimation": [
+   "how do we guess how long a task will take"
+  ],
+  "Example 3: Planning Poker": [
+   "the card game teams use to agree on how big a task is"
+  ],
+  "Retrospectives": [
+   "meeting to talk about what went well and what to change"
+  ],
+  "5 Whys": [
+   "keep asking why until we find the real cause"
+  ],
+  "Sprint Demo": [
+   "how do we show finished work to the customer"
+  ],
+  "Stand-Up": [
+   "our daily meeting drags on forever, what should it cover"
+  ]
+ },
+ "ms-engineering-playbook:docs/agile-development/roles.md": {
+  "Agile/Scrum Roles": [
+   "what does a scrum master or product owner actually do"
+  ]
+ },
+ "ms-engineering-playbook:docs/agile-development/team-agreements/definition-of-done.md": {
+  "Definition of Done": [
+   "how do we agree when a task is really finished"
+  ]
+ },
+ "ms-engineering-playbook:docs/agile-development/team-agreements/definition-of-ready.md": {
+  "What it is": [
+   "people start tasks that aren't explained well enough"
+  ]
+ },
+ "ms-engineering-playbook:docs/agile-development/team-agreements/team-manifesto.md": {
+  "Introduction": [
+   "write down what our team believes in before starting together"
+  ]
+ },
+ "ms-engineering-playbook:docs/agile-development/team-agreements/working-agreement.md": {
+  "Communication": [
+   "what should we agree on about chat, meetings and working hours"
+  ],
+  "Code Management": [
+   "rules our team should set for branches and merging"
+  ]
+ },
+ "ms-engineering-playbook:docs/automated-testing/README.md": {
+  "Build for Testing": [
+   "how do I build my app so it's easy to test"
+  ],
+  "Map of Outcomes to Testing Techniques": [
+   "which kind of test should I use for which kind of problem"
+  ]
+ },
+ "ms-engineering-playbook:docs/automated-testing/cdc-testing/README.md": {
+  "Consumer-Driven Contract Testing (CDC)": [
+   "the other team changed their api and our app broke, how do we catch that"
+  ],
+  "Why Consumer-Driven Contract Testing": [
+   "testing all our services together is slow and breaks constantly"
+  ]
+ },
+ "ms-engineering-playbook:docs/automated-testing/e2e-testing/README.md": {
+  "Why E2E Testing": [
+   "test the whole flow the way a real user would click through it"
+  ],
+  "Pre-requisite": [
+   "what do I need to have ready before testing the full app"
+  ]
+ },
+ "ms-engineering-playbook:docs/automated-testing/e2e-testing/recipes/gauge-framework.md": {
+  "What is a Specification": [
+   "write tests in plain english that anyone can read"
+  ]
+ },
+ "ms-engineering-playbook:docs/automated-testing/e2e-testing/recipes/postman-testing.md": {
+  "Postman and Newman": [
+   "run my saved postman requests from the command line"
+  ],
+  "What is a Collection": [
+   "group api requests together so I can run them as a test"
+  ],
+  "Use Case - E2E Testing with Continuous Integration and Newman": [
+   "run postman tests automatically on every build"
+  ]
+ },
+ "ms-engineering-playbook:docs/automated-testing/e2e-testing/testing-comparison.md": {
+  "Unit vs Integration vs System vs E2E Testing": [
+   "what's the difference between all the kinds of tests"
+  ]
+ },
+ "ms-engineering-playbook:docs/automated-testing/fault-injection-testing/README.md": {
+  "Fault Injection Testing": [
+   "purposely cause errors to see if my app can handle them"
+  ],
+  "Best Practices and Advice": [
+   "tips so breaking things on purpose doesn't get out of hand"
+  ],
+  "Fuzzing": [
+   "throw random garbage input at my program to find crashes"
+  ]
+ },
+ "ms-engineering-playbook:docs/automated-testing/integration-testing/README.md": {
+  "Why Integration Testing": [
+   "each part works alone but do they work together"
+  ],
+  "Big Bang": [
+   "test all the parts together at once or add them one at a time"
+  ],
+  "Things to Avoid": [
+   "what mistakes do people make when testing parts together"
+  ]
+ },
+ "ms-engineering-playbook:docs/automated-testing/performance-testing/README.md": {
+  "Load Testing": [
+   "can my site handle the number of users we expect"
+  ],
+  "Stress Testing": [
+   "find the point where my app falls over"
+  ],
+  "Endurance Testing": [
+   "does my app slow down after running for days"
+  ],
+  "Spike Testing": [
+   "what if a thousand people show up in the same minute"
+  ],
+  "Identify the Acceptance Criteria for the Tests": [
+   "how fast is fast enough before I start speed testing"
+  ]
+ },
+ "ms-engineering-playbook:docs/automated-testing/performance-testing/load-testing.md": {
+  "Planning": [
+   "how do I plan a test with lots of pretend users"
+  ],
+  "Load Generation Testing Frameworks and Tools": [
+   "tools that simulate many users hitting my site"
+  ]
+ },
+ "ms-engineering-playbook:docs/automated-testing/shadow-testing/README.md": {
+  "When to Use": [
+   "try the new version on real traffic but don't show users its answers"
+  ]
+ },
+ "ms-engineering-playbook:docs/automated-testing/smoke-testing/README.md": {
+  "Smoke Testing": [
+   "quick test to see if the build is even worth testing more"
+  ]
+ },
+ "ms-engineering-playbook:docs/automated-testing/synthetic-monitoring-tests/README.md": {
+  "Why Synthetic Monitoring Tests": [
+   "how do I notice the live site is broken before customers tell me"
+  ],
+  "Synthetic Monitoring and Real User Monitoring": [
+   "pretend users versus watching real users, which should I monitor"
+  ]
+ },
+ "ms-engineering-playbook:docs/automated-testing/test-planning.md": {
+  "Building test cases for a user story": [
+   "how do I turn a feature description into a list of tests"
+  ],
+  "Examples of Test Cases using the Given-When-Then Format": [
+   "example of a test written as given, when, then"
+  ],
+  "Smoke Test plan": [
+   "which tests should run right after a deployment"
+  ]
+ },
+ "ms-engineering-playbook:docs/automated-testing/ui-testing/README.md": {
+  "Writing Tests": [
+   "how do I write tests that click buttons without breaking on every redesign"
+  ],
+  "Common Issues": [
+   "my browser tests are slow and flaky"
+  ]
+ },
+ "ms-engineering-playbook:docs/automated-testing/unit-testing/README.md": {
+  "Dependency Injection": [
+   "how do I pull the database out of my function so I can test it",
+   "this class touches files directly and I can't test it"
+  ],
+  "Arrange/Act/Assert": [
+   "how do I split up the parts inside a test"
+  ],
+  "Using a Standard Naming Convention for All Unit Tests": [
+   "how should everybody name their tests the same way"
+  ],
+  "Things to Avoid": [
+   "is it bad to use sleep in a test"
+  ],
+  "Transferring Responsibility to Integration Tests": [
+   "when is a small test the wrong tool and I need a bigger one"
+  ]
+ },
+ "ms-engineering-playbook:docs/automated-testing/unit-testing/mocking.md": {
+  "Stubs": [
+   "give my test a canned answer instead of calling the real service"
+  ],
+  "Downsides to Mocking": [
+   "what's bad about using mocks everywhere"
+  ],
+  "Fakes": [
+   "use an in-memory database instead of the real one in tests"
+  ]
+ },
+ "ms-engineering-playbook:docs/automated-testing/unit-testing/tdd-example.md": {
+  "Test-Driven Development Example": [
+   "show me an example of writing the test before the code"
+  ]
+ },
+ "ms-engineering-playbook:docs/automated-testing/unit-testing/why-unit-tests.md": {
+  "Reduce Costs": [
+   "tests take forever to write, are they really worth it"
+  ],
+  "Documentation as Code": [
+   "can tests show other people how to use my code"
+  ]
+ },
+ "ms-engineering-playbook:docs/code-reviews/faq.md": {
+  "What Makes a Code Review Different from a PR?": [
+   "is a pull request the same thing as a code review"
+  ],
+  "PRs are Too Large, How can we Fix This?": [
+   "our pull requests are way too big, how do we fix it"
+  ],
+  "We Pair or Mob. How Should This Reflect in our Code Reviews?": [
+   "we already wrote it together, do we still need someone to review"
+  ]
+ },
+ "ms-engineering-playbook:docs/code-reviews/inclusion-in-code-review.md": {
+  "Types and Examples of Non-Inclusive Code Review Behavior": [
+   "examples of review comments that make people feel bad"
+  ],
+  "Dealing with the Impostor Phenomenon": [
+   "I feel like a fraud when people review my code"
+  ]
+ },
+ "ms-engineering-playbook:docs/code-reviews/process-guidance/README.md": {
+  "Code Reviews Shouldn't Include too Many Lines of Code": [
+   "how many lines of code can one person review before missing bugs"
+  ],
+  "Automate Whenever Reasonable": [
+   "stop wasting review time on formatting"
+  ]
+ },
+ "ms-engineering-playbook:docs/code-reviews/process-guidance/author-guidance.md": {
+  "Properly Describe Your Pull Request (PR)": [
+   "what should I write in my pull request so reviewers get it"
+  ],
+  "Use Checklists": [
+   "checklist to go through before asking for review"
+  ],
+  "Code Should Have Annotations Before the Review": [
+   "my change has to be big, how do I help the reviewer follow it"
+  ]
+ },
+ "ms-engineering-playbook:docs/code-reviews/process-guidance/reviewer-guidance.md": {
+  "Understand the Code You are Reviewing": [
+   "how do I review code I don't understand"
+  ],
+  "Be Considerate": [
+   "how do I point out tiny nitpicks without being annoying"
+  ],
+  "Complexity": [
+   "how do I tell if code I'm reviewing is too complicated"
+  ],
+  "Tests": [
+   "what should I check about the tests in someone's change"
+  ]
+ },
+ "ms-engineering-playbook:docs/code-reviews/pull-request-template.md": {
+  "Pull Request Template": [
+   "fill in the blank form for describing a pull request"
+  ]
+ },
+ "ms-engineering-playbook:docs/code-reviews/recipes/bash.md": {
+  "Code Analysis / Linting": [
+   "tool that finds mistakes in my shell script"
+  ],
+  "Code Review Checklist": [
+   "what should I look for when reviewing a bash script"
+  ]
+ },
+ "ms-engineering-playbook:docs/code-reviews/recipes/csharp.md": {
+  "Code Review Checklist": [
+   "what to look for when reviewing c sharp code"
+  ]
+ },
+ "ms-engineering-playbook:docs/code-reviews/recipes/go.md": {
+  "Code Review Checklist": [
+   "what to look for when reviewing go code"
+  ]
+ },
+ "ms-engineering-playbook:docs/code-reviews/recipes/java.md": {
+  "Code Review Checklist": [
+   "what to look for when reviewing java code"
+  ]
+ },
+ "ms-engineering-playbook:docs/code-reviews/recipes/javascript-and-typescript.md": {
+  "Setting up Prettier": [
+   "make everybody's javascript format itself the same way"
+  ],
+  "Pre-Commit Hooks": [
+   "check my javascript automatically before each commit"
+  ],
+  "Javascript / Typescript Checklist": [
+   "what to look for when reviewing typescript code"
+  ]
+ },
+ "ms-engineering-playbook:docs/code-reviews/recipes/markdown.md": {
+  "markdownlint": [
+   "tool that checks my markdown files for mistakes"
+  ],
+  "Document Organization": [
+   "how should I organize a long markdown page"
+  ]
+ },
+ "ms-engineering-playbook:docs/code-reviews/recipes/python.md": {
+  "Black": [
+   "format python code automatically without arguing about style"
+  ],
+  "Bandit": [
+   "scan python code for security problems"
+  ],
+  "Code Review Checklist": [
+   "what to look for when reviewing python code"
+  ]
+ },
+ "ms-engineering-playbook:docs/code-reviews/recipes/terraform.md": {
+  "Terraform State": [
+   "where should I store the terraform state file for a team"
+  ],
+  "Variables": [
+   "how should I set up variables in terraform"
+  ]
+ },
+ "ms-engineering-playbook:docs/design/design-patterns/data-heavy-design-guidance.md": {
+  "Isolation": [
+   "two people update the same row and one change disappears"
+  ],
+  "Data Tiering (Data Quality)": [
+   "raw data, cleaned data and final data, how should I keep them separate"
+  ],
+  "Idempotent Data Pipelines": [
+   "make my data job safe to run again after it fails"
+  ]
+ },
+ "ms-engineering-playbook:docs/design/design-patterns/non-functional-requirements-capture-guide.md": {
+  "Documenting Non-Functional Requirements - Best Practices": [
+   "how do I write down that the app must be fast without being vague"
+  ]
+ },
+ "ms-engineering-playbook:docs/design/design-patterns/rest-api-design-guidance.md": {
+  "Design-First Approach": [
+   "should I design the api first or just write the code"
+  ],
+  "Code-First Approach": [
+   "generate the api description from code I already wrote"
+  ]
+ },
+ "ms-engineering-playbook:docs/design/design-reviews/README.md": {
+  "Cost of Change": [
+   "is it cheaper to change my mind before we start building"
+  ],
+  "Async Design Reviews via Pull-Requests": [
+   "review a design through a pull request instead of a meeting"
+  ]
+ },
+ "ms-engineering-playbook:docs/design/design-reviews/decision-log/README.md": {
+  "Why is it Important to Track Design Decisions": [
+   "nobody remembers why we picked this database"
+  ],
+  "Architecture Decision Record (ADR)": [
+   "how do I write a one page record of a technical decision"
+  ]
+ },
+ "ms-engineering-playbook:docs/design/design-reviews/recipes/async-design-reviews.md": {
+  "Tips for Faster Review Cycles": [
+   "our design reviews take weeks of back and forth"
+  ]
+ },
+ "ms-engineering-playbook:docs/design/design-reviews/recipes/engineering-feasibility-spikes.md": {
+  "What is a Pre-Mortem?": [
+   "imagine the project already failed and list the reasons why"
+  ],
+  "Creating Code Samples to Prove Out Ideas": [
+   "build a tiny throwaway version to see if the idea works"
+  ]
+ },
+ "ms-engineering-playbook:docs/design/design-reviews/recipes/preferred-diagram-tooling.md": {
+  ".drawio.png": [
+   "save a diagram as an image that I can still edit later"
+  ]
+ },
+ "ms-engineering-playbook:docs/design/design-reviews/recipes/technical-spike.md": {
+  "Technical Spike": [
+   "spend a couple days figuring out if something is possible before committing"
+  ]
+ },
+ "ms-engineering-playbook:docs/design/design-reviews/trade-studies/README.md": {
+  "When to Use": [
+   "how do I compare a few technologies fairly before choosing one"
+  ]
+ },
+ "ms-engineering-playbook:docs/design/design-reviews/trade-studies/template.md": {
+  "Trade Study Template": [
+   "template for comparing options and writing down which one won"
+  ]
+ },
+ "ms-engineering-playbook:docs/design/diagram-types/README.md": {
+  "Diagram Types": [
+   "our diagrams are always out of date, how do we fix that"
+  ],
+  "Sample Design Diagrams": [
+   "which kind of diagram should I draw for my project"
+  ]
+ },
+ "ms-engineering-playbook:docs/design/diagram-types/sequence-diagrams.md": {
+  "Purpose": [
+   "draw the order in which parts of my app talk to each other"
+  ],
+  "Handling Large Number of Failure Situations": [
+   "my flow has tons of ways to fail, how do I draw all that"
+  ]
+ },
+ "ms-engineering-playbook:docs/design/exception-handling.md": {
+  "Exception Constructs": [
+   "should I catch every error or let it crash"
+  ],
+  "Custom Exceptions": [
+   "when should I make my own error types"
+  ],
+  "Error Details in API Response": [
+   "what should my api send back when something goes wrong"
+  ]
+ },
+ "ms-engineering-playbook:docs/design/sustainability/README.md": {
+  "Sustainable Engineering Checklist": [
+   "how can I make my software use less energy"
+  ]
+ },
+ "ms-engineering-playbook:docs/design/sustainability/sustainable-engineering-principles.md": {
+  "Energy Proportionality": [
+   "is a half idle server wasting electricity"
+  ],
+  "Demand Shaping": [
+   "run heavy jobs when clean power is available"
+  ]
+ },
+ "ms-engineering-playbook:docs/developer-experience/README.md": {
+  "Time to First E2E Result (aka F5 Contract)": [
+   "how long should it take a new person to get the project running"
+  ],
+  "Create an Onboarding Guide": [
+   "what should I give a new teammate on their first day"
+  ],
+  "Minimize the Number of Repositories": [
+   "is it annoying to split one project across many repos"
+  ],
+  "Use an Emulator": [
+   "fake version of a cloud service to run on my laptop"
+  ],
+  "Use DI + Toggle to Mock Remote Dependencies": [
+   "switch between the real service and a pretend one while developing"
+  ]
+ },
+ "ms-engineering-playbook:docs/developer-experience/client-app-inner-loop.md": {
+  "Separating Client Apps from the Services They Consume During Development": [
+   "I'm building the app but the backend isn't ready yet"
+  ],
+  "Stub / Fake Services": [
+   "fake json server so I can work on the front end"
+  ],
+  "How to Decide": [
+   "which way of faking the backend should I choose"
+  ]
+ },
+ "ms-engineering-playbook:docs/developer-experience/copilots.md": {
+  "GitHub Copilot Extension": [
+   "can ai help me write code inside my editor"
+  ],
+  "Prompt Engineering": [
+   "how do I ask an ai chatbot better coding questions"
+  ],
+  "Considerations": [
+   "is it okay to paste private company code into an ai tool"
+  ],
+  "Attributing AI-Assisted Code Authorship": [
+   "how do I note that ai helped write this commit"
+  ]
+ },
+ "ms-engineering-playbook:docs/developer-experience/cross-platform-tasks.md": {
+  "Cross Platform Tasks": [
+   "my build script works on mac but not on windows"
+  ]
+ },
+ "ms-engineering-playbook:docs/developer-experience/devcontainers-getting-started.md": {
+  "What are Dev Containers?": [
+   "put my whole coding setup in a container so everybody has the same one"
+  ]
+ },
+ "ms-engineering-playbook:docs/developer-experience/execute-local-pipeline-with-docker.md": {
+  "Abstract": [
+   "run the build pipeline on my own computer before pushing"
+  ]
+ },
+ "ms-engineering-playbook:docs/developer-experience/fake-services-inner-loop.md": {
+  "Introduction": [
+   "make a fake api from a description file for local testing"
+  ]
+ },
+ "ms-engineering-playbook:docs/developer-experience/onboarding-guide-template.md": {
+  "Onboarding Guide Template": [
+   "template for a welcome guide for new people on the project"
+  ]
+ },
+ "ms-engineering-playbook:docs/documentation/README.md": {
+  "Challenges": [
+   "why does nobody keep the docs up to date"
+  ],
+  "What Documentation Should Exist": [
+   "what docs should every project have"
+  ]
+ },
+ "ms-engineering-playbook:docs/documentation/best-practices/automation.md": {
+  "Replacing Documentation with Automation": [
+   "replace setup instructions with something that just runs"
+  ]
+ },
+ "ms-engineering-playbook:docs/documentation/best-practices/good-documentation.md": {
+  "Creating Good Documentation": [
+   "how do I write docs that are actually useful"
+  ]
+ },
+ "ms-engineering-playbook:docs/documentation/guidance/code.md": {
+  "Implementation Comments": [
+   "when should I leave a comment in my code"
+  ],
+  "Documentation Comments": [
+   "write comments that turn into documentation pages"
+  ]
+ },
+ "ms-engineering-playbook:docs/documentation/guidance/project-and-repositories.md": {
+  "Documentation Specific to a Repository": [
+   "what files should every repo have, like a readme"
+  ]
+ },
+ "ms-engineering-playbook:docs/documentation/guidance/rest-apis.md": {
+  "REST APIs": [
+   "how should I document my api for other developers"
+  ]
+ },
+ "ms-engineering-playbook:docs/documentation/guidance/work-items.md": {
+  "Bugs": [
+   "what should a good bug report include"
+  ]
+ },
+ "ms-engineering-playbook:docs/documentation/recipes/static-website-with-mkdocs.md": {
+  "How to Create a Static Website for Your Documentation Based on mkdocs and mkdocs-material": [
+   "turn my markdown files into a nice website"
+  ]
+ },
+ "ms-engineering-playbook:docs/documentation/tools/automation.md": {
+  "How to Automate Simple Checks": [
+   "automatically check spelling and links in my docs"
+  ]
+ },
+ "ms-engineering-playbook:docs/documentation/tools/languages.md": {
+  "Markdown": [
+   "what format should I write my docs in"
+  ],
+  "Mermaid": [
+   "make diagrams by typing text instead of drawing"
+  ]
+ },
+ "ms-engineering-playbook:docs/documentation/tools/wikis.md": {
+  "Wikis vs. Digital Notebooks (e.g., OneNote)": [
+   "should team notes go in a wiki or a notebook app"
+  ]
+ },
+ "ms-engineering-playbook:docs/engineering-fundamentals-checklist.md": {
+  "Source Control": [
+   "checklist to see if my project follows good engineering habits"
+  ],
+  "Security": [
+   "quick security checklist for a software project"
+  ]
+ },
+ "ms-engineering-playbook:docs/ml-and-ai-projects/agile-development-considerations-for-ml-projects.md": {
+  "Agile Process During Exploration and Experimentation": [
+   "how do you plan work when you don't know if the model will even work"
+  ]
+ },
+ "ms-engineering-playbook:docs/ml-and-ai-projects/envisioning-and-problem-formulation.md": {
+  "Listening to the End User": [
+   "did anyone ask the people who will actually use the ai"
+  ],
+  "Problem Framing": [
+   "is this problem even something machine learning should solve"
+  ]
+ },
+ "ms-engineering-playbook:docs/ml-and-ai-projects/feasibility-studies.md": {
+  "When are Feasibility Studies Useful?": [
+   "how do I find out if we have enough data before building a model"
+  ]
+ },
+ "ms-engineering-playbook:docs/ml-and-ai-projects/ml-fundamentals-checklist.md": {
+  "Data Quality and Governance": [
+   "checklist for whether my training data is good enough"
+  ]
+ },
+ "ms-engineering-playbook:docs/ml-and-ai-projects/ml-model-checklist.md": {
+  "Will Your Model Performance be Different in Production than During the Training Phase": [
+   "my model did great in training but badly with real users"
+  ],
+  "Is there a Well-Defined Baseline? Is the Model Performing Better than the Baseline?": [
+   "how do I know my fancy model beats a simple guess"
+  ],
+  "Can Ground Truth be Obtained or Inferred in Production?": [
+   "how will I know if predictions were right once it's live"
+  ],
+  "How Will Drift in Data Characteristics be Monitored?": [
+   "user behavior changed and now the model's predictions are off"
+  ]
+ },
+ "ms-engineering-playbook:docs/ml-and-ai-projects/model-experimentation.md": {
+  "Virtual Environments": [
+   "my python packages clash between projects"
+  ],
+  "Types of Experiment Tracking Frameworks": [
+   "how do I keep track of which model settings gave which results"
+  ],
+  "Model Evaluation": [
+   "how should I compare different models fairly"
+  ]
+ },
+ "ms-engineering-playbook:docs/ml-and-ai-projects/profiling-ml-and-mlops-code.md": {
+  "Generic Python Profiling": [
+   "which part of my python script is slow"
+  ],
+  "PyTorch Model Training Profiling": [
+   "why is my pytorch training so slow"
+  ]
+ },
+ "ms-engineering-playbook:docs/ml-and-ai-projects/proposed-ml-process.md": {
+  "Baseline Model Experimentation": [
+   "build the simplest model first before anything fancy"
+  ]
+ },
+ "ms-engineering-playbook:docs/ml-and-ai-projects/responsible-ai.md": {
+  "Microsoft's Responsible AI principles": [
+   "what should we think about so our ai treats people fairly"
+  ]
+ },
+ "ms-engineering-playbook:docs/ml-and-ai-projects/testing-data-science-and-mlops-code.md": {
+  "Example: Verify that a Load Function Calls read_csv if the File Exists": [
+   "test code that reads a csv without needing the real file"
+  ],
+  "Model Load or Predict": [
+   "how do I test a model's predict function"
+  ],
+  "Data Validation": [
+   "check that incoming data has the right columns and values"
+  ]
+ },
+ "ms-engineering-playbook:docs/ml-and-ai-projects/tpm-considerations-for-ml-projects.md": {
+  "Notebooks != ML Production": [
+   "my notebook works, can I just put it in production"
+  ]
+ },
+ "ms-engineering-playbook:docs/non-functional-requirements/accessibility.md": {
+  "Getting Started": [
+   "how do I make my website work for blind users"
+  ],
+  "Accessibility Testing": [
+   "how do I test if people with disabilities can use my app"
+  ]
+ },
+ "ms-engineering-playbook:docs/non-functional-requirements/availability.md": {
+  "Implementations": [
+   "what can I do so my app stays up when a server dies"
+  ]
+ },
+ "ms-engineering-playbook:docs/non-functional-requirements/data-integrity.md": {
+  "Implementations": [
+   "how do I stop wrong or duplicate data getting in my database"
+  ]
+ },
+ "ms-engineering-playbook:docs/non-functional-requirements/disaster-recovery.md": {
+  "Implementations": [
+   "what do we do if our whole data center burns down"
+  ]
+ },
+ "ms-engineering-playbook:docs/non-functional-requirements/internationalization.md": {
+  "Internationalization and Localization": [
+   "what does i18n mean and why would I need it"
+  ],
+  "Main Characteristics of Internationalization": [
+   "make my app ready for other languages and date formats"
+  ]
+ },
+ "ms-engineering-playbook:docs/non-functional-requirements/maintainability.md": {
+  "Implementations": [
+   "how do I write code that's easy to change next year"
+  ]
+ },
+ "ms-engineering-playbook:docs/non-functional-requirements/portability.md": {
+  "Containerization": [
+   "make my app run the same on any cloud or computer"
+  ]
+ },
+ "ms-engineering-playbook:docs/non-functional-requirements/privacy/data-handling.md": {
+  "5 W's of Data Handling": [
+   "what questions should I ask before I collect people's data"
+  ]
+ },
+ "ms-engineering-playbook:docs/non-functional-requirements/privacy/privacy-frameworks.md": {
+  "Data De-Identification": [
+   "remove names from a dataset so people can't be identified"
+  ],
+  "Synthetic Data Generation": [
+   "make up fake data that acts like the real thing"
+  ],
+  "Differential Privacy": [
+   "share statistics without revealing any single person"
+  ],
+  "Federated Learning": [
+   "train a model on people's phones without collecting their data"
+  ]
+ },
+ "ms-engineering-playbook:docs/non-functional-requirements/reliability.md": {
+  "Remove \"Foot-Guns\"": [
+   "make it hard for my team to break production by accident"
+  ],
+  "Load shedding & DOS Protection": [
+   "our own app accidentally flooded our own server"
+  ],
+  "Backup Data": [
+   "the database got wiped, how could we have been ready"
+  ],
+  "Run Maintenance Exercises": [
+   "play out a pretend disaster with the team like a board game"
+  ]
+ },
+ "ms-engineering-playbook:docs/non-functional-requirements/scalability.md": {
+  "Scalability": [
+   "what happens to my app if ten times more people use it"
+  ]
+ },
+ "ms-engineering-playbook:docs/non-functional-requirements/usability.md": {
+  "Implementations": [
+   "how do I find out if my app is confusing to use"
+  ]
+ },
+ "ms-engineering-playbook:docs/observability/README.md": {
+  "Observability": [
+   "how can I tell what my app is doing while it's running"
+  ]
+ },
+ "ms-engineering-playbook:docs/observability/alerting.md": {
+  "Best Practices": [
+   "what makes an alert worth waking up for"
+  ]
+ },
+ "ms-engineering-playbook:docs/observability/correlation-id.md": {
+  "The Need": [
+   "one click goes through six services and I can't follow what happened"
+  ],
+  "Solution": [
+   "give each request an id so I can find all its log lines"
+  ]
+ },
+ "ms-engineering-playbook:docs/observability/diagnostic-tools.md": {
+  "Profiling": [
+   "find which function is eating all the cpu"
+  ],
+  "Memory Analyzers": [
+   "my program's memory keeps growing until it crashes"
+  ],
+  "Diagnostics in Containers": [
+   "how do I debug a program running inside a container"
+  ]
+ },
+ "ms-engineering-playbook:docs/observability/log-vs-metric-vs-trace.md": {
+  "Traces": [
+   "see each step a request took and how long each one lasted"
+  ],
+  "Usage Guidance": [
+   "should I log it or count it"
+  ]
+ },
+ "ms-engineering-playbook:docs/observability/logs-privacy.md": {
+  "Recommended Practices": [
+   "how do I keep people's personal info out of my logs"
+  ]
+ },
+ "ms-engineering-playbook:docs/observability/ml-observability.md": {
+  "Model Performance Over Time: Data Drift": [
+   "how do I notice my model getting worse over time"
+  ]
+ },
+ "ms-engineering-playbook:docs/observability/observability-as-code.md": {
+  "Why": [
+   "stop building dashboards by hand for every environment"
+  ]
+ },
+ "ms-engineering-playbook:docs/observability/pillars/dashboard.md": {
+  "Best Practices": [
+   "what should I put on a dashboard so people actually use it"
+  ]
+ },
+ "ms-engineering-playbook:docs/observability/pillars/logging.md": {
+  "Best Practices": [
+   "am I logging too much or too little"
+  ],
+  "Having Problems Identifying What to Log?": [
+   "I have no idea what events my program should log"
+  ]
+ },
+ "ms-engineering-playbook:docs/observability/pillars/metrics.md": {
+  "What Should be Tracked?": [
+   "which numbers from my app are worth tracking"
+  ],
+  "Dimension Labels": [
+   "add labels to my numbers so I can split them by region"
+  ]
+ },
+ "ms-engineering-playbook:docs/observability/pitfalls.md": {
+  "Metric Fatigue": [
+   "we collect a thousand graphs and nobody looks at them"
+  ],
+  "Context": [
+   "my log just says error and gives no clue what happened"
+  ],
+  "Personally Identifiable Information": [
+   "should I log a customer's email address"
+  ]
+ },
+ "ms-engineering-playbook:docs/observability/profiling.md": {
+  "How to Profile your Applications": [
+   "how do I start measuring where my app spends its time"
+  ]
+ },
+ "ms-engineering-playbook:docs/observability/tools/OpenTelemetry.md": {
+  "Why use OpenTelemetry": [
+   "one standard way to collect logs and traces without being tied to a company"
+  ],
+  "What to Watch Out for": [
+   "any downsides to switching my app to opentelemetry"
+  ]
+ },
+ "ms-engineering-playbook:docs/observability/tools/Prometheus.md": {
+  "Why Prometheus?": [
+   "free tool that collects numbers from my servers over time"
+  ]
+ },
+ "ms-engineering-playbook:docs/observability/tools/README.md": {
+  "Service Mesh": [
+   "get metrics from all my services without changing their code"
+  ]
+ },
+ "ms-engineering-playbook:docs/observability/tools/loki.md": {
+  "Why use Loki": [
+   "cheaper way to store and search tons of logs"
+  ]
+ },
+ "ms-engineering-playbook:docs/security/threat-modelling-example.md": {
+  "Threats": [
+   "example list of ways someone could attack a web app and the fixes"
+  ]
+ },
+ "ms-engineering-playbook:docs/security/threat-modelling.md": {
+  "Threat Modeling Phases": [
+   "how do I think through what could be attacked in my design"
+  ]
+ },
+ "ms-engineering-playbook:docs/source-control/README.md": {
+  "General Guidance": [
+   "what should a team agree on about branches before coding"
+  ],
+  "Creating a New Repository": [
+   "I'm starting a new repo, what should I set up first"
+  ]
+ },
+ "ms-engineering-playbook:docs/source-control/component-versioning.md": {
+  "Semantic Versioning": [
+   "when do I bump the first, second or third version number"
+  ],
+  "Challenges with Versioning in a Monorepo Structure": [
+   "one repo has many packages, should they all share a version"
+  ],
+  "semantic-release Package for Versioning": [
+   "pick the next version number automatically from my commit messages"
+  ]
+ },
+ "ms-engineering-playbook:docs/source-control/git-guidance/README.md": {
+  "Basic Workflow": [
+   "simple everyday steps for using git on a team"
+  ],
+  "Merge Conflicts": [
+   "two of us edited the same file and git is complaining"
+  ],
+  "Stashing Changes": [
+   "I need to switch branches but I'm not done with my changes"
+  ],
+  "Recovering Lost Commits": [
+   "I messed up a rebase and my commit is gone"
+  ],
+  "Commit Message Structure": [
+   "how do I write a good commit message"
+  ],
+  "Reverting and Deleting Commits": [
+   "how do I undo a commit I already pushed"
+  ],
+  "Working with Images, Video and Other Binary Content": [
+   "should I put big images and videos in git"
+  ]
+ },
+ "ms-engineering-playbook:docs/source-control/git-guidance/git-lfs-and-vfs.md": {
+  "Git LFS": [
+   "my repo is huge because of big binary files"
+  ],
+  "Cons of Git LFS": [
+   "downsides of using git lfs for my big files"
+  ]
+ },
+ "ms-engineering-playbook:docs/source-control/merge-strategies.md": {
+  "Rebase Topic Branch Before Merging into Main": [
+   "keep the git history in a straight clean line"
+  ],
+  "Rebase Topic Branch Before Squash Merge into Main": [
+   "combine all my little commits into one when merging"
+  ]
+ },
+ "ms-engineering-playbook:docs/source-control/naming-branches.md": {
+  "Naming Branches": [
+   "what should I name my branches"
+  ]
+ },
+ "ms-engineering-playbook:docs/source-control/secrets-management.md": {
+  "Working with Secrets in Source Control": [
+   "I don't want my password file to get committed"
+  ]
+ },
+ "ms-engineering-playbook:docs/the-first-week-of-an-ise-project.md": {
+  "Day 1": [
+   "it's day one of a new project, what should the team do"
+  ]
+ },
+ "ms-engineering-playbook:docs/code-reviews/pull-requests.md": {
+  "Pull Requests": [
+   "should tests run automatically every time code is pushed"
+  ]
+ },
+ "ms-engineering-playbook:docs/CI-CD/dev-sec-ops/dependency-and-container-scanning.md": {
+  "Applying Dependency and Container Scanning": [
+   "how do I find out if the packages I use have known holes"
+  ]
+ }
+}

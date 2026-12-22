@@ -1,0 +1,130 @@
+{
+ "mozilla-infosec:docs/fundamentals/security_principles.md": {
+  "Do not expose unnecessary services": [
+   "why should I turn off server programs I'm not using"
+  ],
+  "Do not grant or retain permissions that are no longer needed": [
+   "someone left the team, what should happen to their access"
+  ],
+  "Do not allow lateral movement": [
+   "how do I stop a hacker who got into one server from reaching the others"
+  ],
+  "Patch Systems": [
+   "how do I keep servers updated without it being a scramble"
+  ],
+  "Inventory the Landscape": [
+   "why do I need a list of all my servers and services"
+  ],
+  "KISS - Keep It Simple and thus Secure": [
+   "is a simpler setup really more secure"
+  ],
+  "Use central identity management (Single Sign-On)": [
+   "why do companies use one login for everything"
+  ]
+ },
+ "mozilla-infosec:docs/guidelines/assessing_security_risk.md": {
+  "What is risk?": [
+   "how do I work out how risky something is"
+  ],
+  "Risk likelihood": [
+   "how can I guess the chance that someone will exploit a bug"
+  ]
+ },
+ "mozilla-infosec:docs/guidelines/aws_security.md": {
+  "Root User": [
+   "should I use my main AWS account login every day"
+  ],
+  "Avoid creating API keys for the root user": [
+   "is it ok to make access keys for the AWS root account"
+  ],
+  "Do not leave DNS records in Route53 that resolve to third party services which you are no longer using": [
+   "I deleted my Heroku app but its DNS record is still there"
+  ],
+  "Avoid unintentionally granting public access to non-public S3 data": [
+   "how do people end up with a storage bucket the whole world can read"
+  ],
+  "Disallow inbound network access by default": [
+   "which ports should I open on a new AWS server"
+  ]
+ },
+ "mozilla-infosec:docs/guidelines/iam/openid_connect.md": {
+  "OIDC in a nutshell": [
+   "how does the sign in with Google button work behind the scenes"
+  ],
+  "ID Token": [
+   "what do I need to check on the token I get after a login"
+  ]
+ },
+ "mozilla-infosec:docs/guidelines/key_management.md": {
+  "Recommended - generally valid for up to 10 years (default)": [
+   "what key type and size should I pick for something that lasts years"
+  ],
+  "Protection of user keys": [
+   "how do I look after my own private key"
+  ]
+ },
+ "mozilla-infosec:docs/guidelines/openssh.md": {
+  "Modern (OpenSSH 6.7+)": [
+   "what should go in my SSH server config file to make it strong"
+  ],
+  "Key generation": [
+   "how do I make a good SSH key"
+  ],
+  "SSH agent forwarding": [
+   "is ssh -A dangerous when I hop through another server"
+  ],
+  "OpenSSH >=7.3": [
+   "how do I reach a server behind another server with ssh"
+  ],
+  "Protection of machine keys": [
+   "can a script have an SSH key with no passphrase"
+  ]
+ },
+ "mozilla-infosec:docs/guidelines/phishing.md": {
+  "Background": [
+   "what is a phishing email trying to get me to do"
+  ],
+  "Email Headers": [
+   "how can I see who really sent an email"
+  ],
+  "Links": [
+   "how do I check where a link in an email actually goes"
+  ],
+  "Attachments": [
+   "should I open a file someone emailed me"
+  ],
+  "Password Manager Behavior": [
+   "my password manager won't fill in the login page, is that a warning sign"
+  ]
+ },
+ "mozilla-infosec:docs/guidelines/risk/rapid_risk_assessment.md": {
+  "Rapid Risk Assessment": [
+   "is there a quick way to talk through security risks in half an hour"
+  ],
+  "Sample use scenario": [
+   "what questions should I ask about what happens if our data leaks"
+  ]
+ },
+ "mozilla-infosec:docs/guidelines/web_security.md": {
+  "Web Security Cheat Sheet": [
+   "which website security fixes give the most benefit for the least work"
+  ],
+  "HTTP Redirections": [
+   "should my site still answer on plain http"
+  ],
+  "Subresource Integrity": [
+   "how do I make sure a script from a CDN hasn't been changed"
+  ],
+  "robots.txt": [
+   "does robots.txt hide secret pages on my site"
+  ],
+  "Referrer Policy": [
+   "what does my site tell other sites when someone clicks a link"
+  ]
+ },
+ "mozilla-infosec:docs/fundamentals/rationales.md": {
+  "Rationales": [
+   "why is it bad for a team to share one login"
+  ]
+ }
+}

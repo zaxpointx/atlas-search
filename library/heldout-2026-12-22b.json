@@ -1,0 +1,340 @@
+{
+  "note": "Sealed held-out exam, second set. Written by a separate agent from the source pages, before any test run and without running the search tool. The search tool's author must not read this file or tune against it. Paths are relative to the folder that holds the atlases.",
+  "questions": [
+    {
+      "id": 1,
+      "area": "ornl",
+      "plain": true,
+      "question": "is there a way to look up what the weather was every day at my exact house back to the 80s even tho theres no weather station near me",
+      "answerable": true,
+      "must_contain": "Yes: Daymet, distributed by the ORNL DAAC, estimates daily weather for every 1 km square of continental North America and Hawaii from 1980 on (Puerto Rico from 1950) by filling gaps from nearby stations. Its Single Pixel Extraction Tool gives one location's time series.",
+      "where": [
+        "ornl-public-tech-research/projects/daymet.md"
+      ]
+    },
+    {
+      "id": 2,
+      "area": "ornl",
+      "plain": true,
+      "question": "if a storm takes out the gas plant what else goes down after that, like is there something that can predict the whole chain of stuff breaking",
+      "answerable": true,
+      "must_contain": "ORNL's URBAN-NET joins power, gas, communications, water and transport into one dependency network and traces how a failure cascades (gas plant, then power plants, then substations, then customers). No public code was found; ORNL said in 2022 it would go into EAGLE-I.",
+      "where": [
+        "ornl-public-tech-research/projects/urban-net-toolkit.md"
+      ]
+    },
+    {
+      "id": 3,
+      "area": "ornl",
+      "plain": true,
+      "question": "my little ai model gives super confident wrong answers when the numbers are way different from what it learned on. how do i stop that",
+      "answerable": true,
+      "must_contain": "Ship the training range with the model, check every input against it on every call, and stop with an error when something is outside instead of guessing or clamping. DEDFoam does this for its TensorFlow Lite powder catchment model.",
+      "where": [
+        "ornl-public-tech-research/lessons/engineering-patterns.md",
+        "ornl-public-tech-research/projects/dedfoam.md"
+      ]
+    },
+    {
+      "id": 4,
+      "area": "ornl",
+      "plain": true,
+      "question": "could a school make ice at night when power is cheap and use it for the ac in the afternoon? is there anything free to test if thats worth it",
+      "answerable": true,
+      "must_contain": "Yes: Stor4Build, an open source (BSD-3-Clause) Python tool from ORNL and NREL, simulates ice or other thermal storage in standard building models with weather and utility rates, and shows how much peak cooling power shifts. It is simulation only.",
+      "where": [
+        "ornl-public-tech-research/projects/stor4build.md"
+      ]
+    },
+    {
+      "id": 5,
+      "area": "ornl",
+      "plain": false,
+      "question": "what does CAN-D actually give you at the end and can i download the code",
+      "answerable": true,
+      "must_contain": "It turns raw CAN bus logs from a car into a .dbc file listing the signal definitions (boundaries, byte order, sign, and what some signals mean). No public code was found, though the paper is free on arXiv.",
+      "where": [
+        "ornl-public-tech-research/projects/can-d.md"
+      ]
+    },
+    {
+      "id": 6,
+      "area": "ornl",
+      "plain": false,
+      "question": "whats wrong with how chathpc scores itself while its training",
+      "answerable": true,
+      "must_contain": "Its evaluation dataset is the training file loaded a second time, and its verify step is a near-exact text match, so those scores measure memorization. Hold out a real test set and read the paper's separate test prompts instead.",
+      "where": [
+        "ornl-public-tech-research/lessons/engineering-patterns.md",
+        "ornl-public-tech-research/projects/chathpc.md"
+      ]
+    },
+    {
+      "id": 7,
+      "area": "labs",
+      "plain": true,
+      "question": "why do phone and car batteries get worse the more you charge them, and is there free data i could use to guess when one will die",
+      "answerable": true,
+      "must_contain": "The interfaces between electrodes and electrolyte change with each charge and discharge, which often leads to degradation. Sandia's Battery Archive has free downloadable cycling data; the suggested project is fitting capacity fade and predicting cycle life from the first 100 cycles.",
+      "where": [
+        "national-labs-atlas/guides/unsolved-problems-map/README.md"
+      ]
+    },
+    {
+      "id": 8,
+      "area": "labs",
+      "plain": true,
+      "question": "i have a program running on a ton of computers at once and its just frozen. how do i find the one thats messed up without checking every single one",
+      "answerable": true,
+      "must_contain": "Ask every process what it is doing, group the matching answers, and look at the odd one out. LLNL's open source STAT does this for jobs on up to a million cores.",
+      "where": [
+        "national-labs-atlas/projects/ideas-worth-stealing.md"
+      ]
+    },
+    {
+      "id": 9,
+      "area": "labs",
+      "plain": true,
+      "question": "a few places want to train one ai together but nobody is allowed to share their files with the others, can you even do that",
+      "answerable": true,
+      "must_contain": "Yes: keep the data at each site and move only the model's weights. Sandia, Los Alamos and Livermore trained a shared prototype language model this way with the open source NVFlare. Weights can still leak some information, so risk is lowered, not removed.",
+      "where": [
+        "national-labs-atlas/projects/ideas-worth-stealing.md"
+      ]
+    },
+    {
+      "id": 10,
+      "area": "labs",
+      "plain": true,
+      "question": "if someone hacks a water plant and tells it to dump in way too much chemical how do you make it so that just cant hurt anybody",
+      "answerable": true,
+      "must_contain": "Design the harm out: put a physical limit on the tank so a harmful amount is never available, whatever the controller says, and keep manual controls. This is cyber-informed engineering, from DOE's 2022 National CIE Strategy.",
+      "where": [
+        "national-labs-atlas/guides/unsolved-problems-map/README.md"
+      ]
+    },
+    {
+      "id": 11,
+      "area": "labs",
+      "plain": false,
+      "question": "can i run malcolm on my mac mini and how much ram does it want",
+      "answerable": true,
+      "must_contain": "Partly: there are ARM64 container images for Apple Silicon, but Malcolm wants at least 8 CPU cores and 24 GB of RAM. If the Mac can't spare that, the advice is not to run it and to use Zeek and Suricata from Lab 5 instead.",
+      "where": [
+        "national-labs-atlas/cards/inl-malcolm.md",
+        "national-labs-atlas/projects/ics-and-grid.md",
+        "cyber-learning-atlas/research/findings/government.md"
+      ]
+    },
+    {
+      "id": 12,
+      "area": "labs",
+      "plain": false,
+      "question": "why cant a quantum repeater just boost the signal like a normal one does",
+      "answerable": true,
+      "must_contain": "A quantum repeater does not amplify photons in an entangled state; it relies on entanglement swapping and related operations. It is needed because loss in fiber grows exponentially with distance.",
+      "where": [
+        "national-labs-atlas/guides/unsolved-problems-map/README.md"
+      ]
+    },
+    {
+      "id": 13,
+      "area": "cyber",
+      "plain": true,
+      "question": "somebody got my friends phone number moved to their own phone and then got all the login codes. what should we use instead of texts",
+      "answerable": true,
+      "must_contain": "That is SIM swapping. Text-message codes are better than nothing but weak; use an authenticator app or, better, a security key.",
+      "where": [
+        "cyber-learning-atlas/incidents/lapsus-2022.md",
+        "atlas-search/.cache/src/guides/owasp-cheatsheets/cheatsheets/Multifactor_Authentication_Cheat_Sheet.md",
+        "atlas-search/.cache/src/guides/owasp-wstg/document/08-Authentication/10-Multi-Factor_Authentication.md",
+        "atlas-search/.cache/src/guides/mdn-web/files/en-us/web/security/authentication/otp/index.md"
+      ]
+    },
+    {
+      "id": 14,
+      "area": "cyber",
+      "plain": true,
+      "question": "remember when all the airport computers went blue screen the same day, was that a hack or what happened",
+      "answerable": true,
+      "must_contain": "Not a hack. On July 19, 2024 a bad CrowdStrike Falcon content update crashed about 8.5 million Windows devices: a template expected 21 input fields but the sensor code supplied 20, causing an out-of-bounds memory read that validation missed.",
+      "where": [
+        "cyber-learning-atlas/incidents/crowdstrike-outage-2024.md"
+      ]
+    },
+    {
+      "id": 15,
+      "area": "cyber",
+      "plain": true,
+      "question": "can someone load my website invisible on top of theirs so people click my buttons without knowing? how do i block it",
+      "answerable": true,
+      "must_contain": "Yes, that is clickjacking. Stop other sites framing yours with the Content-Security-Policy frame-ancestors directive (plus X-Frame-Options for older browsers); SameSite cookies help as another layer.",
+      "where": [
+        "atlas-search/.cache/src/guides/owasp-cheatsheets/cheatsheets/Clickjacking_Defense_Cheat_Sheet.md",
+        "atlas-search/.cache/src/guides/owasp-wstg/document/15-Client-side/08-Clickjacking.md",
+        "atlas-search/.cache/src/guides/mozilla-infosec/docs/guidelines/web_security.md",
+        "atlas-search/.cache/src/guides/project-codeguard/skills/codeguard/references/client-side-web-security.md"
+      ]
+    },
+    {
+      "id": 16,
+      "area": "cyber",
+      "plain": true,
+      "question": "everything inside my docker container runs as root, is that actually bad if its stuck in a container anyway",
+      "answerable": true,
+      "must_contain": "Yes, it is still a risk. Containers share the host's kernel, so an attacker who breaks out of a root container is in a much stronger position. Create and switch to an unprivileged user in the image (USER) or at run time (-u), and block privilege escalation with no-new-privileges.",
+      "where": [
+        "atlas-search/.cache/src/guides/owasp-cheatsheets/cheatsheets/Docker_Security_Cheat_Sheet.md",
+        "atlas-search/.cache/src/guides/owasp-cheatsheets/cheatsheets/NodeJS_Docker_Cheat_Sheet.md",
+        "atlas-search/.cache/src/guides/node-best-practices/sections/security/non-root-user.md"
+      ]
+    },
+    {
+      "id": 17,
+      "area": "cyber",
+      "plain": false,
+      "question": "how long were the hackers inside change healthcare before the ransomware went off",
+      "answerable": true,
+      "must_contain": "Nine days: they logged in with stolen credentials on February 12, 2024, through a Citrix portal without multi-factor authentication, and deployed ransomware on February 21.",
+      "where": [
+        "cyber-learning-atlas/incidents/change-healthcare-2024.md"
+      ]
+    },
+    {
+      "id": 18,
+      "area": "cyber",
+      "plain": false,
+      "question": "if volt typhoon didnt really use malware how are you supposed to catch them",
+      "answerable": true,
+      "must_contain": "Know what normal looks like and watch for ordinary admin tools and valid accounts used at strange times or from strange places. They lived off the land with built-in tools, so a baseline of normal activity is the signal.",
+      "where": [
+        "cyber-learning-atlas/incidents/volt-typhoon-2024.md",
+        "cyber-learning-atlas/labs/07-endpoint-visibility-wazuh-osquery.md"
+      ]
+    },
+    {
+      "id": 19,
+      "area": "software",
+      "plain": true,
+      "question": "my bash script messes up on one line and then just keeps going and wrecks more stuff, how do i make it quit right there",
+      "answerable": true,
+      "must_contain": "Put set -e near the top so it aborts on a failing command, usually as set -euo pipefail so unset variables and failures inside pipes count too. A trap on ERR can print a message.",
+      "where": [
+        "atlas-search/.cache/src/guides/art-of-command-line/README.md",
+        "atlas-search/.cache/src/guides/missing-semester/_2026/course-shell.md"
+      ]
+    },
+    {
+      "id": 20,
+      "area": "software",
+      "plain": true,
+      "question": "only one guy on our team knows how the main part works and if he quits were screwed. whats the fix",
+      "answerable": true,
+      "must_contain": "That is a low bus factor. Spread the knowledge: share work early instead of alone, keep documentation, and give each area a primary and a secondary owner.",
+      "where": [
+        "atlas-search/.cache/src/guides/swe-at-google/abseil.io_resources_swe-book_html_ch02.html",
+        "atlas-search/.cache/src/guides/swe-at-google/abseil.io_resources_swe-book_html_ch03.html"
+      ]
+    },
+    {
+      "id": 21,
+      "area": "software",
+      "plain": true,
+      "question": "i have a bunch of things adding 1 to the same number at the same time and the total comes out different every run",
+      "answerable": true,
+      "must_contain": "That is a race condition. Guard the counter with a lock so only one thread or goroutine changes it at a time; in Go, use a sync.Mutex and lock and unlock around the increment.",
+      "where": [
+        "atlas-search/.cache/src/guides/learn-go-with-tests/sync.md"
+      ]
+    },
+    {
+      "id": 22,
+      "area": "software",
+      "plain": true,
+      "question": "how do i send stuff from the server to the page right when it happens without the page asking over and over",
+      "answerable": true,
+      "must_contain": "Keep a connection open and let the server push. Use Server-Sent Events for one-way updates (a long-lived text/event-stream response read with EventSource, which reconnects by itself) or a WebSocket when both sides need to send.",
+      "where": [
+        "atlas-search/.cache/src/guides/owasp-wstg/document/15-Client-side/20-Server-Sent_Events.md",
+        "atlas-search/.cache/src/guides/owasp-wstg/document/15-Client-side/09-WebSockets.md",
+        "atlas-search/.cache/src/guides/learn-go-with-tests/websockets.md"
+      ]
+    },
+    {
+      "id": 23,
+      "area": "software",
+      "plain": false,
+      "question": "how much does the guy who made TeX pay if you find a bug",
+      "answerable": true,
+      "must_contain": "$327.68 (0x$80.00) for a bug in TeX or METAFONT, paid as a reward check from the 'Bank of San Serriffe'. Reports are vetted by volunteers.",
+      "where": [
+        "software-engineering-atlas/projects/classic-code-reading.md"
+      ]
+    },
+    {
+      "id": 24,
+      "area": "software",
+      "plain": false,
+      "question": "what are the main rules in tigerbeetles code style, like how long can a function be",
+      "answerable": true,
+      "must_contain": "A hard limit of 70 lines per function, at least two assertions per function on average, no recursion, a fixed upper bound on every loop and queue, all memory allocated at startup, and a zero technical debt policy.",
+      "where": [
+        "software-engineering-atlas/projects/databases-and-storage.md"
+      ]
+    },
+    {
+      "id": 25,
+      "area": "none",
+      "plain": true,
+      "question": "how long do i boil eggs if i want the middle still runny",
+      "answerable": false,
+      "must_contain": "Not in the library. A correct response says it has no good answer rather than presenting a loosely related page.",
+      "where": []
+    },
+    {
+      "id": 26,
+      "area": "none",
+      "plain": false,
+      "question": "how do i get grass stains out of white baseball pants",
+      "answerable": false,
+      "must_contain": "Not in the library. A correct response says it has no good answer rather than presenting a loosely related page.",
+      "where": []
+    },
+    {
+      "id": 27,
+      "area": "none",
+      "plain": false,
+      "question": "whats a good bench press for a 150 pound junior",
+      "answerable": false,
+      "must_contain": "Not in the library. A correct response says it has no good answer rather than presenting a loosely related page.",
+      "where": []
+    },
+    {
+      "id": 28,
+      "area": "none",
+      "plain": false,
+      "question": "what do interns at oak ridge have to wear, is there a dress code",
+      "answerable": false,
+      "must_contain": "Not in the library. A correct response says it has no good answer rather than presenting a loosely related page.",
+      "where": []
+    },
+    {
+      "id": 29,
+      "area": "none",
+      "plain": false,
+      "question": "best laptop under 800 for a cyber security major",
+      "answerable": false,
+      "must_contain": "Not in the library. A correct response says it has no good answer rather than presenting a loosely related page.",
+      "where": []
+    },
+    {
+      "id": 30,
+      "area": "none",
+      "plain": false,
+      "question": "how do i make a discord bot that plays music in voice chat",
+      "answerable": false,
+      "must_contain": "Not in the library. A correct response says it has no good answer rather than presenting a loosely related page.",
+      "where": []
+    }
+  ]
+}

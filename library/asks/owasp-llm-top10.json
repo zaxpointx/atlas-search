@@ -1,0 +1,214 @@
+{
+ "owasp-llm-top10:2_0_vulns/LLM01_PromptInjection.md": {
+  "Description": [
+   "how can someone make a chatbot ignore the rules its developer gave it",
+   "can hidden text that people can't even see still change what an AI does"
+  ],
+  "Direct Prompt Injections": [
+   "can a normal user accidentally trigger weird chatbot behavior just by typing something"
+  ],
+  "Indirect Prompt Injections": [
+   "can a website or file my AI assistant reads secretly give it orders"
+  ],
+  "Prevention and Mitigation Strategies": [
+   "is there any foolproof way to stop people from tricking a chatbot with clever text"
+  ],
+  "4. Enforce privilege control and least privilege access": [
+   "should I hand my API tokens to the AI model or keep them in my own code"
+  ],
+  "6. Segregate and identify external content": [
+   "should I mark which parts of the prompt came from somewhere I don't trust"
+  ],
+  "Scenario #2: Indirect Injection": [
+   "I asked an AI to summarize a web page, could that page steal my chat"
+  ],
+  "Scenario #3: Unintentional Injection": [
+   "how did a job posting catch applicants who used AI on their resume by accident"
+  ],
+  "Scenario #6: Payload Splitting": [
+   "could someone split a sneaky command into pieces inside a resume to fool an AI screener"
+  ],
+  "Scenario #7: Multimodal Injection": [
+   "can a picture contain instructions that hijack an AI that looks at images"
+  ],
+  "Scenario #9: Multilingual/Obfuscated Attack": [
+   "do people hide commands to an AI in base64 or emojis to get past filters"
+  ]
+ },
+ "owasp-llm-top10:2_0_vulns/LLM02_SensitiveInformationDisclosure.md": {
+  "Description": [
+   "what kinds of private stuff could an AI app end up leaking to people"
+  ],
+  "1. Integrate Data Sanitization Techniques": [
+   "how do I keep customer info from ending up inside a model I train"
+  ],
+  "2. Incorporate Differential Privacy": [
+   "why would you add random noise to data before letting a model use it"
+  ],
+  "2. Ensure Transparency in Data Usage": [
+   "should users be able to opt out of having their chats used for training"
+  ],
+  "Scenario 1: Unintentional Data Exposure": [
+   "why would a chatbot show me somebody else's personal details"
+  ]
+ },
+ "owasp-llm-top10:2_0_vulns/LLM03_SupplyChain.md": {
+  "Description": [
+   "why is using someone else's pretrained model a security risk"
+  ],
+  "4. Vulnerable Pre-Trained Model": [
+   "can I look inside a downloaded model file to check that it's safe",
+   "could a free model I downloaded have a hidden backdoor in it"
+  ],
+  "5. Weak Model Provenance": [
+   "does a model card prove who really made the model"
+  ],
+  "6. Vulnerable LoRA adapters": [
+   "is it risky to bolt a random fine-tuned adapter onto my base model"
+  ],
+  "9. Unclear T&Cs and Data Privacy Policies": [
+   "could an AI provider train on my app's private data because of its terms of service"
+  ],
+  "Prevention and Mitigation Strategies": [
+   "what should I check before I use a third party model or dataset in my app"
+  ],
+  "Scenario #2: Direct Tampering": [
+   "has anyone actually uploaded a model edited to spread fake news"
+  ],
+  "Scenario #9: WizardLM": [
+   "has anyone uploaded a fake copy of a popular AI model with malware in it"
+  ]
+ },
+ "owasp-llm-top10:2_0_vulns/LLM04_DataModelPoisoning.md": {
+  "Description": [
+   "what happens if bad people sneak junk into the data an AI learns from"
+  ],
+  "Prevention and Mitigation Strategies": [
+   "how can I tell if my training data has been messed with"
+  ],
+  "Scenario #5": [
+   "can a model be trained to act normal until it sees a secret trigger"
+  ]
+ },
+ "owasp-llm-top10:2_0_vulns/LLM05_ImproperOutputHandling.md": {
+  "Description": [
+   "why can't I just trust whatever text the AI gives back and pass it to my code"
+  ],
+  "Common Examples of Vulnerability": [
+   "what goes wrong if I run the AI's output straight in a shell or eval",
+   "can showing an AI's markdown answer on my page let someone run scripts in the browser"
+  ],
+  "Prevention and Mitigation Strategies": [
+   "how should I clean up AI output before my backend uses it"
+  ],
+  "Scenario #3": [
+   "my app turns chat messages into database queries, could it wipe my tables"
+  ],
+  "Scenario #4": [
+   "can a prompt make an AI output javascript that runs in another user's browser"
+  ]
+ },
+ "owasp-llm-top10:2_0_vulns/LLM06_ExcessiveAgency.md": {
+  "Description": [
+   "what's the danger of giving an AI agent too much power"
+  ],
+  "1. Excessive Functionality": [
+   "my agent only needs to read files but the plugin can also delete them, is that bad"
+  ],
+  "5. Excessive Permissions": [
+   "my AI tool logs in with one admin account for every user, why is that a problem"
+  ],
+  "6. Excessive Autonomy": [
+   "should an AI be able to delete my documents without asking me first"
+  ],
+  "2. Minimize extension functionality": [
+   "if an assistant only summarizes my email should it also be able to send mail"
+  ],
+  "3. Avoid open-ended extensions": [
+   "should I give my agent a run any shell command tool or something narrower"
+  ],
+  "4. Minimize extension permissions": [
+   "what database access should a shopping recommendation bot get"
+  ],
+  "5. Execute extensions in user's context": [
+   "how do I make sure an agent only touches the files of the person using it"
+  ],
+  "6. Require user approval": [
+   "when should a person have to click yes before the AI posts something"
+  ]
+ },
+ "owasp-llm-top10:2_0_vulns/LLM07_SystemPromptLeakage.md": {
+  "Description": [
+   "is it a big deal if someone gets my bot to reveal its hidden instructions"
+  ],
+  "1. Separate Sensitive Data from System Prompts": [
+   "is it ok to put an API key in the instructions I give the model"
+  ],
+  "2. Avoid Reliance on System Prompts for Strict Behavior Control": [
+   "can I stop bad behavior just by telling the model not to do it"
+  ],
+  "3. Implement Guardrails": [
+   "what else can catch bad AI answers besides asking the model nicely"
+  ],
+  "4. Ensure that security controls are enforced independently from the LLM": [
+   "should the AI decide who is allowed to see what in my app"
+  ],
+  "Scenario #1": [
+   "what could happen if the hidden instructions with a tool password in them leak"
+  ]
+ },
+ "owasp-llm-top10:2_0_vulns/LLM08_VectorAndEmbeddingWeaknesses.md": {
+  "Description": [
+   "what security problems come with letting an AI search my documents to answer questions"
+  ],
+  "2. Cross-Context Information Leaks and Federation Knowledge Conflict": [
+   "if many customers share one vector database can their data mix together"
+  ],
+  "3. Embedding Inversion Attacks": [
+   "can someone turn those number vectors back into the original text"
+  ],
+  "5. Behavior Alteration": [
+   "why did my chatbot get colder and less caring after I hooked up a document search"
+  ],
+  "1. Permission and access control": [
+   "how do I keep one group's documents out of another group's AI answers"
+  ],
+  "Scenario #1: Data Poisoning": [
+   "could white text on a white background in a resume trick a hiring AI"
+  ]
+ },
+ "owasp-llm-top10:2_0_vulns/LLM09_Misinformation.md": {
+  "Description": [
+   "why does AI state wrong things so confidently and why is that a security issue"
+  ],
+  "1. Factual Inaccuracies": [
+   "did a company ever get sued because its chatbot told a customer something false"
+  ],
+  "2. Unsupported Claims": [
+   "did a chatbot really make up fake court cases that a lawyer used"
+  ],
+  "1. Retrieval-Augmented Generation (RAG)": [
+   "does letting the AI look things up in trusted sources cut down on made up answers"
+  ],
+  "3. Cross-Verification and Human Oversight": [
+   "who should double check AI answers when the stakes are high"
+  ],
+  "7. User Interface Design": [
+   "how should I design my app so people know the AI might be wrong"
+  ],
+  "Scenario #1": [
+   "the AI told me to install a package that doesn't exist, how could attackers use that"
+  ]
+ },
+ "owasp-llm-top10:2_0_vulns/LLM10_UnboundedConsumption.md": {
+  "Description": [
+   "what can happen if anyone can send unlimited requests to my AI feature"
+  ],
+  "2. Denial of Wallet (DoW)": [
+   "could someone run up a giant AI bill on my account on purpose"
+  ],
+  "5. Model Extraction via API": [
+   "can someone copy my model just by asking it tons of questions"
+  ]
+ }
+}

@@ -1,0 +1,151 @@
+{
+ "owasp-api-top10:editions/2023/en/0x11-t10.md": {
+  "OWASP Top 10 API Security Risks – 2023": [
+   "what are the most common ways APIs get hacked",
+   "give me a quick list of API security mistakes to check for in my project"
+  ]
+ },
+ "owasp-api-top10:editions/2023/en/0xa1-broken-object-level-authorization.md": {
+  "Is the API Vulnerable?": [
+   "if I change the id number in the request I can see another person's order, why",
+   "is comparing the logged in user id to the id in the request enough protection"
+  ],
+  "Scenario #2": [
+   "could somebody control another person's car through its phone app"
+  ],
+  "How To Prevent": [
+   "how do I stop users from opening records that belong to other users",
+   "should I use random ids instead of 1, 2, 3 for my records"
+  ]
+ },
+ "owasp-api-top10:editions/2023/en/0xa2-broken-authentication.md": {
+  "Is the API Vulnerable?": [
+   "how do I know if the login part of my API is weak"
+  ],
+  "Scenario #1": [
+   "how do attackers get around login rate limits by packing many tries into one GraphQL request"
+  ],
+  "Scenario #2": [
+   "why should changing an account email ask for the current password again"
+  ],
+  "How To Prevent": [
+   "are API keys ok for logging users in",
+   "should password reset pages get the same protection as the login page"
+  ]
+ },
+ "owasp-api-top10:editions/2023/en/0xa3-broken-object-property-level-authorization.md": {
+  "Is the API Vulnerable?": [
+   "my endpoint returns the whole user object including private fields, is that a problem"
+  ],
+  "Scenario #2": [
+   "could a user add an extra price field to a request and change what someone pays"
+  ],
+  "Scenario #3": [
+   "can someone unblock their own video by sending a field the app never shows"
+  ],
+  "How To Prevent": [
+   "is it bad to just dump my database object with to_json in the response",
+   "how do I stop people from setting fields they shouldn't when they send JSON"
+  ]
+ },
+ "owasp-api-top10:editions/2023/en/0xa4-unrestricted-resource-consumption.md": {
+  "Is the API Vulnerable?": [
+   "what limits should every API have so one user can't overload it"
+  ],
+  "Scenario #1": [
+   "could someone spam my forgot password text messages and cost me money"
+  ],
+  "Scenario #2": [
+   "can uploading lots of pictures at once run my server out of memory"
+  ],
+  "Scenario #3": [
+   "how did a file bigger than the cache limit cause a surprise cloud bill"
+  ],
+  "How To Prevent": [
+   "how do I cap how big or how often requests can be",
+   "should I set a spending alert on the paid services my API calls"
+  ]
+ },
+ "owasp-api-top10:editions/2023/en/0xa5-broken-function-level-authorization.md": {
+  "Is the API Vulnerable?": [
+   "can a regular user reach admin features just by guessing the URL",
+   "what if someone changes GET to DELETE on my endpoint"
+  ],
+  "Scenario #1": [
+   "how could an invite link request be changed to make a new admin account"
+  ],
+  "How To Prevent": [
+   "should my app block everything by default and then allow specific roles"
+  ]
+ },
+ "owasp-api-top10:editions/2023/en/0xa6-unrestricted-access-to-sensitive-business-flows.md": {
+  "Is the API Vulnerable?": [
+   "my API has no bugs but bots are abusing it, what kind of problem is that"
+  ],
+  "Scenario #1": [
+   "how do scalpers use bots to buy every console before real people can"
+  ],
+  "Scenario #2": [
+   "how could someone book most of a plane and cancel to get cheap tickets"
+  ],
+  "Scenario #3": [
+   "people are making fake accounts to farm referral credit, how does that work"
+  ],
+  "How To Prevent": [
+   "how can I slow down bots buying out my store"
+  ]
+ },
+ "owasp-api-top10:editions/2023/en/0xa7-server-side-request-forgery.md": {
+  "Is the API Vulnerable?": [
+   "my server downloads whatever link a user gives it, what could go wrong"
+  ],
+  "Scenario #1": [
+   "can a profile picture URL be used to scan my internal network"
+  ],
+  "Scenario #2": [
+   "how can a webhook test button leak cloud credentials"
+  ],
+  "How To Prevent": [
+   "how do I safely let users give me a URL to fetch"
+  ]
+ },
+ "owasp-api-top10:editions/2023/en/0xa8-security-misconfiguration.md": {
+  "Is the API Vulnerable?": [
+   "what setup mistakes leave an API open even when the code is fine"
+  ],
+  "Scenario #2": [
+   "why would private messages get saved in the browser cache"
+  ],
+  "How To Prevent": [
+   "how do I keep my API settings locked down over time and not just once"
+  ]
+ },
+ "owasp-api-top10:editions/2023/en/0xa9-improper-inventory-management.md": {
+  "Is the API Vulnerable?": [
+   "why is it risky to leave old API versions running"
+  ],
+  "Scenario #1": [
+   "how did a forgotten beta site let someone reset anyone's password"
+  ],
+  "How To Prevent": [
+   "what should I write down about every API I have running",
+   "is it safe to use real production data on a test server"
+  ]
+ },
+ "owasp-api-top10:editions/2023/en/0xaa-unsafe-consumption-of-apis.md": {
+  "Is the API Vulnerable?": [
+   "should I trust data that comes back from a big company's API"
+  ],
+  "Scenario #3": [
+   "can a repo with a weird name break the app that connects to it"
+  ],
+  "How To Prevent": [
+   "how do I safely use somebody else's API inside my app"
+  ]
+ },
+ "owasp-api-top10:editions/2023/en/0xb0-next-devs.md": {
+  "What's Next For Developers": [
+   "where can I learn to build safer APIs for free"
+  ]
+ }
+}

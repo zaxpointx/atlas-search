@@ -1,0 +1,43 @@
+{
+ "strong-migrations:README.md": {
+  "How It Works": [
+   "can something warn me before I run a database change that would lock up my live site"
+  ],
+  "Removing a column": [
+   "how do I drop a column in rails without the running app throwing errors"
+  ],
+  "Changing the type of a column": [
+   "I need to change a column from one type to another on a table that is in use"
+  ],
+  "Renaming a column": [
+   "renaming a column on a live app without breaking it"
+  ],
+  "Renaming a table": [
+   "how do I rename a table while the site is still running"
+  ],
+  "Adding a foreign key": [
+   "adding a link between two big tables froze writes, what is the safe way"
+  ],
+  "Backfilling data": [
+   "how do I fill in a new column for millions of old rows without locking everything"
+  ],
+  "Adding an index non-concurrently": [
+   "creating an index blocked everyone from saving data, how do I avoid that"
+  ],
+  "Adding a column with a volatile default value": [
+   "is adding a column with a random or generated default value dangerous on a big table"
+  ],
+  "Setting NOT NULL on an existing column": [
+   "how do I make an existing column required without freezing the table"
+  ],
+  "Assuring Safety": [
+   "I checked this change and I know it is fine, how do I tell the checker to let it through"
+  ],
+  "Migration Timeouts": [
+   "my schema change got stuck waiting and then every other query piled up behind it"
+  ],
+  "Invalid Indexes": [
+   "an index build failed halfway, what is left behind and how do I deal with it"
+  ]
+ }
+}

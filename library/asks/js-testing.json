@@ -1,0 +1,73 @@
+{
+ "js-testing:readme.md": {
+  "⚪️ 0 The Golden Rule: Design for lean testing": [
+   "my tests are harder to understand than the code, how simple should they be"
+  ],
+  "⚪ ️ 1.1 Include 3 parts in each test name": [
+   "what should I name a test so I know what broke just by reading it"
+  ],
+  "⚪ ️ 1.2 Structure tests by the AAA pattern": [
+   "is there a standard layout for what goes inside one test"
+  ],
+  "⚪ ️1.3 Describe expectations in a product language: use BDD-style assertions": [
+   "how do I write checks that read almost like plain english"
+  ],
+  "⚪ ️ 1.4 Stick to black-box testing: Test only public methods": [
+   "should I write tests for private functions"
+  ],
+  "⚪ ️ ️1.5 Choose the right test doubles: Avoid mocks in favor of stubs and spies": [
+   "what is the difference between a mock, a stub and a spy and which one should I use"
+  ],
+  "⚪ ️1.6 Don’t “foo”, use realistic input data": [
+   "my tests use \"foo\" and \"123\" and passed, but real names broke the app"
+  ],
+  "⚪ ️ 1.7 Test many input combinations using Property-based testing": [
+   "how can I test hundreds of random inputs without writing each case by hand"
+  ],
+  "⚪ ️ 1.8 If needed, use only short & inline snapshots": [
+   "snapshot tests fail on every tiny change, are they worth it"
+  ],
+  "⚪ ️ 1.9 Copy code, but only what's neccessary": [
+   "how much setup should I repeat in each test so it is easy to read"
+  ],
+  "⚪ ️ 1.10 Don’t catch errors, expect them": [
+   "how do I check that something throws without wrapping it all in try catch"
+  ],
+  "⚪ ️ 1.11 Tag your tests": [
+   "how do I run only the quick tests while typing and the slow ones later"
+  ],
+  "⚪ ️2.1 Enrich your testing portfolio: Look beyond unit tests and the pyramid": [
+   "are unit tests enough or do I need other kinds too"
+  ],
+  "⚪ ️2.2 Component testing might be your best affair": [
+   "what kind of test gives me the most confidence for the least effort on a backend"
+  ],
+  "⚪ ️2.3 Ensure new releases don’t break the API using contract tests": [
+   "another team changed their API and broke my app, how can tests catch that before release"
+  ],
+  "⚪ ️2.7 Avoid global test fixtures and seeds, add data per-test": [
+   "tests pass alone but fail together because they share the same database rows"
+  ],
+  "⚪ ️2.8 Choose a clear data clean-up strategy: After-all (recommended) or after-each": [
+   "should I wipe the test database after each test or once at the end"
+  ],
+  "⚪ ️2.9 Isolate the component from the world using HTTP interceptor": [
+   "how do I test my code when it calls somebody else's web service"
+  ],
+  "⚪ ️2.10 Test the response schema, mostly when there are auto-generated fields": [
+   "how do I check a response when some fields, like the id, change every time"
+  ],
+  "⚪ ️2.11 Check integrations corner cases and chaos": [
+   "how do I test what my app does when the other service is slow or down"
+  ],
+  "⚪ ️2.12 Test the five potential outcomes": [
+   "what are the different things that can happen after an API call that I should test for"
+  ],
+  "⚪ ️ 3.1 Separate UI from functionality": [
+   "my interface tests break whenever the design changes, how do I separate looks from logic"
+  ],
+  "⚪ ️ 3.2 Query HTML elements based on attributes that are unlikely to change": [
+   "which selector should I use to find a button so tests don't break when styles change"
+  ]
+ }
+}

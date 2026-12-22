@@ -1,0 +1,89 @@
+{
+ "twelve-factor-agents:README.md": {
+  "Agents as loops": [
+   "what is an AI agent really doing under the hood when it runs in a loop"
+  ],
+  "Why 12-factor agents?": [
+   "my agent works about 80 percent of the time in demos, why is it so hard to make it reliable"
+  ]
+ },
+ "twelve-factor-agents:content/appendix-13-pre-fetch.md": {
+  "Factor 13 - pre-fetch all the context you might need": [
+   "the model always calls the same tool first, can I just fetch that data ahead of time"
+  ]
+ },
+ "twelve-factor-agents:content/brief-history-of-software.md": {
+  "The problem with this \"loop until you solve it\" pattern": [
+   "my agent gets lost after many steps and keeps trying the same broken thing"
+  ],
+  "What actually works - micro agents": [
+   "what kinds of AI agents actually work in real products"
+  ]
+ },
+ "twelve-factor-agents:content/factor-01-natural-language-to-tool-calls.md": {
+  "1. Natural Language to Tool Calls": [
+   "how do I turn a plain sentence from a user into an action my program can run"
+  ]
+ },
+ "twelve-factor-agents:content/factor-02-own-your-prompts.md": {
+  "2. Own your prompts": [
+   "should I let a framework write my prompts or write them myself"
+  ]
+ },
+ "twelve-factor-agents:content/factor-03-own-your-context-window.md": {
+  "3. Own your context window": [
+   "what should I put in front of the model at each step so it makes a good decision"
+  ],
+  "Standard vs Custom Context Formats": [
+   "do I have to use the normal chat message format or can I pack the info my own way"
+  ]
+ },
+ "twelve-factor-agents:content/factor-04-tools-are-structured-outputs.md": {
+  "4. Tools are just structured outputs": [
+   "what does it really mean when a model calls a tool"
+  ]
+ },
+ "twelve-factor-agents:content/factor-05-unify-execution-state.md": {
+  "5. Unify execution state and business state": [
+   "where do I keep track of what step my agent is on and what it is waiting for"
+  ]
+ },
+ "twelve-factor-agents:content/factor-06-launch-pause-resume.md": {
+  "6. Launch/Pause/Resume with simple APIs": [
+   "how do I stop an agent partway and pick it back up later"
+  ]
+ },
+ "twelve-factor-agents:content/factor-07-contact-humans-with-tools.md": {
+  "7. Contact humans with tool calls": [
+   "how can my agent ask a person for approval before it does something risky"
+  ]
+ },
+ "twelve-factor-agents:content/factor-08-own-your-control-flow.md": {
+  "8. Own your control flow": [
+   "how do I step in between the model choosing an action and the action running"
+  ]
+ },
+ "twelve-factor-agents:content/factor-09-compact-errors.md": {
+  "9. Compact Errors into Context Window": [
+   "when a tool fails should I show the error to the model and let it try again"
+  ]
+ },
+ "twelve-factor-agents:content/factor-10-small-focused-agents.md": {
+  "10. Small, Focused Agents": [
+   "is one agent that does everything worse than several little ones"
+  ],
+  "What if LLMs get smarter?": [
+   "will I still need to keep agents small once models get smarter"
+  ]
+ },
+ "twelve-factor-agents:content/factor-11-trigger-from-anywhere.md": {
+  "11. Trigger from anywhere, meet users where they are": [
+   "how do I let people start my agent from slack or email instead of only a chat page"
+  ]
+ },
+ "twelve-factor-agents:content/factor-12-stateless-reducer.md": {
+  "12. Make your agent a stateless reducer": [
+   "can I think of an agent as a function that takes the history and returns the next step"
+  ]
+ }
+}

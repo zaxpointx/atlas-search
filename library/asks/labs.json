@@ -1,0 +1,1212 @@
+{
+ "labs:cards/README.md": {
+  "Study cards: how lab code works inside": [
+   "which national lab security tools have a beginner explanation of how the code works",
+   "is there a list of lab software someone already took apart and explained"
+  ],
+  "Next cards to write": [
+   "what lab tools let you run what-if hacking experiments on hundreds of fake computers",
+   "is there a pretend factory controller I can run at home for practice"
+  ]
+ },
+ "labs:cards/inl-icsnpp.md": {
+  "ICSNPP: Zeek parsers for industrial control protocols (INL and CISA)": [
+   "what can read the messages that power plants and factories send between their machines",
+   "how do I get my network monitor to understand factory and building equipment",
+   "does Zeek have add-ons for BACnet, DNP3 or OPC UA"
+  ],
+  "Why it's special": [
+   "why isn't a normal network monitor enough for watching a power plant",
+   "how can you tell someone changed a value on a plant controller and not just that traffic happened"
+  ],
+  "How it works (the mechanism)": [
+   "how do you teach a network monitor a protocol it has never seen before",
+   "what is the difference between adding a script and writing a whole new parser for Zeek",
+   "how does a tool pull extra detail out of traffic the monitor already half understands"
+  ],
+  "What you learn": [
+   "what does normal Modbus traffic look like so I can spot weird stuff",
+   "how do network tools test themselves by replaying recorded traffic"
+  ],
+  "Try it": [
+   "where can I get a sample recording of factory traffic to practice on",
+   "how do I install the Modbus add-on for Zeek and try it"
+  ],
+  "Watch out": [
+   "am I allowed to record network traffic at my school or a real plant",
+   "which industrial Zeek plugin is easiest to start with"
+  ]
+ },
+ "labs:cards/inl-malcolm.md": {
+  "Malcolm: a full network traffic analysis stack (INL, published by CISA)": [
+   "free all-in-one tool where I drop in a network recording and get dashboards",
+   "is there a ready-made bundle that puts Zeek, Suricata and search together",
+   "what did the Idaho lab build for looking through captured network traffic"
+  ],
+  "Why it's special": [
+   "what does a home network monitoring setup look like when it is turned into a real product"
+  ],
+  "How it works (the mechanism)": [
+   "how do the pieces of a big traffic analysis system fit together from recording to dashboard",
+   "what happens to a network capture after you upload it to Malcolm",
+   "which part cleans up and adds extra info to network logs before they get stored"
+  ],
+  "What you learn": [
+   "what makes security alerts actually useful instead of just noise"
+  ],
+  "Try it": [
+   "my laptop doesn't have enough memory for a big network analysis stack, what should I do instead",
+   "how can I add device names and roles to my network logs so they make sense"
+  ],
+  "Watch out": [
+   "what happens if I install Malcolm on a computer that is too small"
+  ]
+ },
+ "labs:cards/llnl-surfactant.md": {
+  "Surfactant: build a software bill of materials from files (LLNL)": [
+   "how do I find out what is inside a piece of software without running it",
+   "tool that lists every component in an installer or firmware image",
+   "can I make an ingredients list for a program when I only have the files"
+  ],
+  "Why it's special": [
+   "I got handed a device with no source code, how do I know what software it uses",
+   "why do most software ingredient lists miss things that are baked into compiled files"
+  ],
+  "How it works (the mechanism)": [
+   "how does a program figure out what type a file is when the extension is wrong",
+   "how can a tool work out which program depends on which library just from files",
+   "what are the steps for turning a folder of binaries into an SBOM"
+  ],
+  "What we saw when we ran it (2026-11-24)": [
+   "why does one Mac program contain two versions of itself",
+   "what information can you pull out of a Mac system program without opening it",
+   "does Surfactant work on macOS binaries and how long does it take"
+  ],
+  "Try it": [
+   "how do I make a software ingredients list for a folder on Linux",
+   "what does an SBOM catch that scanning for leaked passwords does not"
+  ],
+  "Watch out": [
+   "is it normal that Surfactant shows warnings the first time I run it"
+  ]
+ },
+ "labs:guides/national-labs-field-guide/README.md": {
+  "National Labs Field Guide": [
+   "where can I read about every US national lab in one place",
+   "guide to national labs for high school students and early college"
+  ],
+  "The 17 labs at a glance": [
+   "how many national labs does the US have and what is each one famous for",
+   "what happened to NREL and why did its name change",
+   "which national lab is the biggest and how many people work there",
+   "where did NREL's code go, their GitHub looks empty",
+   "which labs work on nuclear weapons and which just do science"
+  ],
+  "Where a cyber, AI or Linux person fits": [
+   "which national lab should I aim for if I like hacking and Linux",
+   "I like AI and computers, which government labs would actually want me",
+   "why are most lab summer programs only for kids who live nearby",
+   "where can I find real security data to practice on from a government lab"
+  ],
+  "SULI: Science Undergraduate Laboratory Internships": [
+   "paid summer research job at a national lab for college students",
+   "do my AP or dual enrollment credits count toward a national lab internship",
+   "how much does the SULI internship pay and when is it due",
+   "what grades do I need to intern at a government science lab in college",
+   "can I do a lab internship the summer after freshman year"
+  ],
+  "CCI: Community College Internships": [
+   "I'm starting at community college, can I still intern at a national lab",
+   "lab internship with a lower GPA requirement for two-year college students",
+   "can part-time community college students get into a DOE internship"
+  ],
+  "HERE at ORNL: Higher Education Research Experiences": [
+   "is the HERE program at Oak Ridge still open",
+   "Oak Ridge research jobs for people who just finished an associate's degree"
+  ],
+  "DOE National Science Bowl": [
+   "national science quiz competition for high school teams run by the energy department",
+   "science contest any US high schooler can enter no matter where they live",
+   "how many people are on a Science Bowl team and when are regionals"
+  ],
+  "DOE CyberForce Program": [
+   "college competition where teams defend a fake power system from hackers",
+   "can high schoolers join the CyberForce competition",
+   "hacking contest focused on energy and physical equipment for college students"
+  ],
+  "The Genesis Mission (DOE's AI initiative)": [
+   "what is the government's big plan to use AI for science at the labs",
+   "why does the energy department call AI super intelligence",
+   "did the government publish free guidance for building safe AI agents"
+  ],
+  "Two catalogs that cover every lab": [
+   "how do I find software from a lab that has no GitHub page",
+   "is there one catalog of all software paid for by the energy department"
+  ],
+  "Ames National Laboratory": [
+   "which national lab is on a college campus in Iowa",
+   "lab that works on rare earth metals and recycling minerals from old electronics",
+   "summer data science workshop for early college students at a small lab"
+  ],
+  "Argonne National Laboratory": [
+   "what is the Aurora supercomputer and where is it",
+   "which lab has robots running experiments by themselves with public code",
+   "summer research near Chicago for seniors who just graduated high school",
+   "does Argonne share any AI agent projects I can read"
+  ],
+  "Brookhaven National Laboratory": [
+   "what is replacing the big particle collider on Long Island",
+   "summer program for students who finished 11th grade at Brookhaven",
+   "Python code that controls real X-ray machine motors and detectors",
+   "when does the Brookhaven high school program open and do they give housing"
+  ],
+  "Fermi National Accelerator Laboratory (Fermilab)": [
+   "where do scientists shoot neutrinos through the ground to South Dakota",
+   "paid physics summer school for Illinois high school seniors",
+   "what happened to Fermilab's TARGET program",
+   "how do physicists log in and run jobs across thousands of shared computers"
+  ],
+  "Idaho National Laboratory": [
+   "which national lab is best for protecting power plants from hackers",
+   "how many nuclear reactors has Idaho built",
+   "research program for high schoolers in southeastern Idaho",
+   "does the Idaho lab hire high school students"
+  ],
+  "Lawrence Berkeley National Laboratory": [
+   "what is the oldest national lab",
+   "paid summer internship for 11th and 12th graders in Northern California science labs",
+   "which lab makes container tools for supercomputers",
+   "can emailing a mentor get you kicked out of a lab internship application",
+   "has a national lab built something that lets AI assistants run building energy software"
+  ],
+  "Lawrence Livermore National Laboratory": [
+   "who has the world's strongest laser and did it make fusion work",
+   "what is the fastest supercomputer in the US right now",
+   "internship where I learn to build and run a Linux cluster",
+   "college summer program with malware analysis and a capture the flag",
+   "free two week biology and DNA program for high school students in California"
+  ],
+  "Los Alamos National Laboratory": [
+   "real login records from a big organization that I can download for free",
+   "how do high schoolers in New Mexico get a job at Los Alamos",
+   "what data can I use to detect someone moving around inside a network",
+   "how many people work at the lab where the atomic bomb was designed"
+  ],
+  "National Energy Technology Laboratory": [
+   "which lab studies coal, gas and capturing carbon",
+   "government site with millions of fossil energy data files",
+   "is there a national lab run directly by the government instead of a contractor"
+  ],
+  "National Laboratory of the Rockies (formerly NREL)": [
+   "where can I download hourly sunlight data for my area",
+   "what's the most popular code project from the renewable energy lab",
+   "summer battery and fuel cell program for Denver or Bay Area high schoolers",
+   "free simulator for how much energy a building uses"
+  ],
+  "Oak Ridge National Laboratory": [
+   "paid summer internship for high school students near Knoxville Tennessee",
+   "how do I get into the Oak Ridge student internship and what counties count",
+   "summer science camp for 14 to 17 year olds at Oak Ridge",
+   "practice environment for training AI to defend or attack a network from Oak Ridge",
+   "what is Frontier and how fast is it"
+  ],
+  "Pacific Northwest National Laboratory": [
+   "can high schoolers work at the lab in Richland Washington",
+   "which lab in Washington state works on power grid and cybersecurity",
+   "how many hours can a student work at PNNL during the school year"
+  ],
+  "Princeton Plasma Physics Laboratory": [
+   "which lab only works on fusion energy",
+   "how is a spherical fusion machine different from a doughnut shaped one",
+   "can AI predict when a fusion plasma is about to go wrong",
+   "fusion summer school for New Jersey high school students"
+  ],
+  "Sandia National Laboratories": [
+   "which national lab takes high school interns from other states",
+   "what is the machine that makes huge electrical bursts and X-rays",
+   "tool that tunnels network traffic without needing admin rights",
+   "can a 16 year old with a 3.0 GPA work at Sandia"
+  ],
+  "Savannah River National Laboratory": [
+   "national lab in South Carolina that cleans up nuclear waste",
+   "which small lab wants people who can secure control systems",
+   "does Savannah River have internships for college students"
+  ],
+  "SLAC National Accelerator Laboratory": [
+   "what is the first X-ray laser and how many flashes a second can it do",
+   "who built the giant camera for the Rubin telescope",
+   "lab for people who like hardware, chips and FPGA code",
+   "does SLAC take 18 year old high school students for the summer"
+  ],
+  "Thomas Jefferson National Accelerator Facility (Jefferson Lab)": [
+   "where in Virginia do they shoot electrons to study what atoms are made of",
+   "does Jefferson Lab still have its high school summer program",
+   "which lab will store data for the government's AI science project"
+  ],
+  "Example timeline from high school to college": [
+   "I am still in high school, what should I do each year to get into a national lab",
+   "when should I start applying for lab internships as a high school junior",
+   "what do I need to finish first semester of college to qualify for lab internships"
+  ],
+  "Open gaps": [
+   "what couldn't be confirmed about national lab student programs"
+  ]
+ },
+ "labs:guides/unsolved-problems-map/README.md": {
+  "Unsolved problems map": [
+   "what problems do national labs admit they still can't solve",
+   "list of open science problems I could work on without a PhD"
+  ],
+  "How to read each entry": [
+   "how did someone decide which big science problems are doable from home"
+  ],
+  "The map at a glance": [
+   "what big energy and science problems could a student actually start on with public data"
+  ],
+  "The source documents in one place": [
+   "where does the energy department publish its list of research needs",
+   "what is a Basic Research Needs report"
+  ],
+  "Patterns across the map": [
+   "what do all these unsolved science problems have in common",
+   "why does knowing when a model is wrong matter so much across science fields"
+  ],
+  "Gaps in this guide": [
+   "which big AI for science reports did this problem list leave out"
+  ],
+  "2. Keep scientific software alive and trustworthy after the exascale push > First step": [
+   "who keeps science software working after a huge project runs out of money",
+   "how can I help a government science code as a beginner programmer",
+   "test whether an AI agent can fix real issues in a science library"
+  ],
+  "2. Keep scientific software alive and trustworthy after the exascale push > Why it is hard": [
+   "why does research code stop working a few years later",
+   "why don't scientists take care of their old code"
+  ],
+  "2. Keep scientific software alive and trustworthy after the exascale push > What the source says": [
+   "what happened to all the software from the big exascale supercomputer project"
+  ],
+  "3. Predict fusion plasma behavior from scarce, messy data > First step": [
+   "where can I get real fusion reactor data to train a model on",
+   "do I need to download hundreds of gigabytes to start with fusion data"
+  ],
+  "3. Predict fusion plasma behavior from scarce, messy data > Why it is hard": [
+   "why won't an AI trained on one fusion machine work on another"
+  ],
+  "3. Predict fusion plasma behavior from scarce, messy data > What the source says": [
+   "how is AI being used to speed up fusion energy research"
+  ],
+  "4. Understand software nobody can read > First step": [
+   "how could I practice figuring out what a program does when nobody has the source code",
+   "can a chatbot correctly explain what a compiled program does"
+  ],
+  "4. Understand software nobody can read > Why it is hard": [
+   "why is it so hard to tell what the software inside a device really does"
+  ],
+  "4. Understand software nobody can read > What the source says": [
+   "why isn't testing enough to trust old software in critical systems"
+  ],
+  "5. Figure out why batteries die > Why it is hard": [
+   "why do batteries slowly die as you charge them",
+   "how can messy battery data fool me into thinking I found a breakthrough"
+  ],
+  "5. Figure out why batteries die > First step": [
+   "where can I get data to study how batteries wear out",
+   "can I guess how long a battery will last from its first 100 charges"
+  ],
+  "5. Figure out why batteries die > What the source says": [
+   "what do scientists still need to learn to make batteries last longer"
+  ],
+  "6. Design materials from the property backward, and replace critical minerals > First step": [
+   "how do I find a replacement for a rare mineral using free data"
+  ],
+  "6. Design materials from the property backward, and replace critical minerals > Why it is hard": [
+   "why can't a computer just invent a material with the properties I want"
+  ],
+  "6. Design materials from the property backward, and replace critical minerals > Accessibility": [
+   "can I discover a new material at home without a lab"
+  ],
+  "6. Design materials from the property backward, and replace critical minerals > What the source says": [
+   "how could AI help us stop depending on hard to get minerals"
+  ],
+  "7. Engineer cyber risk out of grid control systems > What the source says": [
+   "how do you design a water plant so a hacker can't poison anyone",
+   "why is security usually added to power equipment too late"
+  ],
+  "7. Engineer cyber risk out of grid control systems > First step": [
+   "where can I get data from cyberattacks on power systems",
+   "my attack detector scores almost perfectly, could the dataset be the reason"
+  ],
+  "7. Engineer cyber risk out of grid control systems > Why it is hard": [
+   "is spotting an attack enough to keep a power plant or water tank safe"
+  ],
+  "8. Solve the grid's giant optimization problem fast enough > First step": [
+   "can I try to solve the cheapest way to run a power grid on my laptop"
+  ],
+  "8. Solve the grid's giant optimization problem fast enough > Why it is hard": [
+   "what makes it so hard to decide which power plants should run",
+   "why can't grid operators just trust a fast AI answer"
+  ],
+  "8. Solve the grid's giant optimization problem fast enough > What the source says": [
+   "how much faster does the government want power grid decisions to get"
+  ],
+  "9. Build quantum repeaters and routing for a quantum internet > First step": [
+   "how could I simulate sending quantum signals over long distances"
+  ],
+  "9. Build quantum repeaters and routing for a quantum internet > Why it is hard": [
+   "why can't you just boost a quantum signal like a normal one",
+   "are satellites better than fiber for a quantum internet"
+  ],
+  "9. Build quantum repeaters and routing for a quantum internet > What the source says": [
+   "what steps are left before there is a real quantum internet"
+  ],
+  "10. Find quantum algorithms worth running, and control noisy qubits > First step": [
+   "how do I test whether noise changes which quantum circuit is best",
+   "can I try quantum computing for free without a real quantum computer"
+  ],
+  "10. Find quantum algorithms worth running, and control noisy qubits > Why it is hard": [
+   "why is it so hard to keep a quantum computer tuned",
+   "what does it take to prove a quantum computer beats a normal one"
+  ],
+  "10. Find quantum algorithms worth running, and control noisy qubits > What the source says": [
+   "could AI come up with new quantum algorithms that people wouldn't think of"
+  ],
+  "11. Close the loop: self-driving laboratories > First step": [
+   "can I build a tiny self-driving lab on my desk with an LED and a sensor",
+   "how can a program pick the next experiment to run by itself"
+  ],
+  "11. Close the loop: self-driving laboratories > Why it is hard": [
+   "what goes wrong when a robot runs science experiments on its own"
+  ],
+  "11. Close the loop: self-driving laboratories > What the source says": [
+   "why do labs want AI and robots to run experiments"
+  ],
+  "12. Defend the grid without breaking its real-time guarantees > First step": [
+   "how much delay can security checks add before the power grid's protection fails"
+  ],
+  "12. Defend the grid without breaking its real-time guarantees > What the source says": [
+   "why can't power companies just install normal security software",
+   "how fast does grid protection equipment have to react"
+  ],
+  "12. Defend the grid without breaking its real-time guarantees > Why it is hard": [
+   "why can't you just update power grid equipment every month"
+  ],
+  "13. Find materials that survive fusion neutrons and breed fuel > What the source says": [
+   "why can't we test fusion reactor materials in a normal nuclear reactor"
+  ],
+  "13. Find materials that survive fusion neutrons and breed fuel > Why it is hard": [
+   "how do scientists plan to make enough tritium fuel for fusion"
+  ],
+  "13. Find materials that survive fusion neutrons and breed fuel > First step": [
+   "simulate how much fuel a fusion reactor could make for itself",
+   "does a thicker steel wall hurt how much fuel a fusion reactor makes"
+  ],
+  "14. Stop wasting power between the wall and the chip > What the source says": [
+   "how much electricity gets wasted between the power line and a computer chip"
+  ],
+  "14. Stop wasting power between the wall and the chip > Why it is hard": [
+   "why does changing voltage many times waste so much power"
+  ],
+  "14. Stop wasting power between the wall and the chip > First step": [
+   "how do I calculate the power a data center loses before it reaches the chips",
+   "which step should I improve first to save the most power in a data center"
+  ],
+  "1. Make scientific machine learning trustworthy > First step": [
+   "weekend project to test if a neural network really learned physics",
+   "where can I get ready-made data and baselines for physics equation solvers",
+   "what happens when you test a model on a setting it never trained on"
+  ],
+  "1. Make scientific machine learning trustworthy > Why it is hard": [
+   "why is an AI that is right on average still dangerous for a reactor",
+   "why do neural networks that solve physics equations fail on unusual cases"
+  ],
+  "1. Make scientific machine learning trustworthy > What the source says": [
+   "what does the government think is missing before we can trust AI in science",
+   "how do you put the laws of physics into a machine learning model"
+  ],
+  "1. Make scientific machine learning trustworthy > Accessibility": [
+   "do I need a supercomputer to work on trustworthy science AI"
+  ]
+ },
+ "labs:guides/user-facility-atlas/README.md": {
+  "User Facility Atlas": [
+   "can a regular person ask to use a government supercomputer or X-ray machine",
+   "who gets to use the giant shared science machines and does it cost money"
+  ],
+  "1. The deal: what a \"user facility\" promises": [
+   "is it really free to use a national lab's equipment if I publish my results",
+   "do I have to be American to use a DOE research facility",
+   "what if a company wants to keep its results secret at a government lab"
+  ],
+  "2. The atlas: all 28 facilities and how busy they are": [
+   "how many people use the energy department's big science machines each year",
+   "list of all the shared science facilities the government runs",
+   "which national research facility has the most users"
+  ],
+  "What's in the machine room (as of 2026)": [
+   "what supercomputers does the energy department have open to researchers",
+   "which is faster or better for AI, Frontier or Aurora"
+  ],
+  "Who decides who gets time": [
+   "how do they split up time on the biggest supercomputers",
+   "who decides which projects get to run on Frontier"
+  ],
+  "INCITE: the big leagues": [
+   "how do I get a huge amount of supercomputer time for a big project",
+   "how many hours does an INCITE project get",
+   "can researchers outside the US apply for time on American supercomputers"
+  ],
+  "ALCC: DOE mission and \"broadening the community\"": [
+   "supercomputer time for risky projects or national emergencies",
+   "what is the difference between INCITE and ALCC"
+  ],
+  "Director's Discretionary: the on-ramp": [
+   "easiest way to get a small starter amount of supercomputer time",
+   "can I get supercomputer hours without government funding if I'm new to it"
+  ],
+  "NERSC: the everyday DOE computer": [
+   "how do I get an account on the Berkeley supercomputer",
+   "does it cost money to use NERSC"
+  ],
+  "ESnet": [
+   "what network connects all the national labs together",
+   "can I experiment on the government's super fast science network"
+  ],
+  "The policy backdrop: Genesis Mission": [
+   "did the president sign something to connect lab supercomputers with AI",
+   "how do outside people join the Genesis Mission through the labs"
+  ],
+  "4. Light sources: ALS, APS, LCLS, NSLS-II, SSRL": [
+   "what does a light source do and why would a battery scientist want one",
+   "how do scientists see the atoms inside a protein or a battery"
+  ],
+  "Advanced Photon Source (APS), Argonne": [
+   "how do you ask for time on the big X-ray machine near Chicago",
+   "what happens to my beam time proposal if it doesn't get picked the first time"
+  ],
+  "National Synchrotron Light Source II (NSLS-II), Brookhaven": [
+   "can a grad student lead a proposal for X-ray time at Brookhaven",
+   "how fast can I get X-ray time for something urgent at NSLS-II"
+  ],
+  "Advanced Light Source (ALS), Berkeley Lab": [
+   "when is the Berkeley X-ray machine shutting down for its upgrade",
+   "is there a program for AI-run experiments at a light source"
+  ],
+  "Linac Coherent Light Source (LCLS), SLAC": [
+   "how do I apply to use the X-ray laser at Stanford",
+   "how long is a typical experiment slot at the X-ray laser"
+  ],
+  "SSRL, SLAC": [
+   "when are the deadlines to apply for X-ray time at SSRL"
+  ],
+  "5. Neutron sources: SNS and HFIR": [
+   "why would someone shoot neutrons at a battery or a weld",
+   "what can neutrons see that X-rays can't",
+   "how do I apply for neutron beam time at Oak Ridge"
+  ],
+  "6. Nanoscale Science Research Centers": [
+   "where can I use fancy microscopes and clean rooms for nanotech for free",
+   "how long does a nanoscience center project last"
+  ],
+  "Joint Genome Institute (JGI)": [
+   "can a lab sequence DNA for my project at no cost",
+   "does the genome institute take people who have never led a project there"
+  ],
+  "Environmental Molecular Sciences Laboratory (EMSL), PNNL": [
+   "free chemistry and biology instruments at the Pacific Northwest lab, how do I apply",
+   "how do I get into the EMSL user portal"
+  ],
+  "Atmospheric Radiation Measurement (ARM)": [
+   "where can I download free weather and cloud measurements from the government",
+   "how much atmosphere data is collected every month and who can use it"
+  ],
+  "8. Fusion, particle and nuclear physics facilities": [
+   "can one person apply to use a particle accelerator or do you need a big team",
+   "what share of requested time does the rare isotope facility actually grant"
+  ],
+  "9. The common proposal lifecycle": [
+   "what are the steps from idea to running an experiment at a national lab",
+   "who should I talk to before I write a proposal for lab equipment time"
+  ],
+  "Recent big computing awards": [
+   "what kinds of projects win millions of hours on supercomputers",
+   "are companies using government supercomputers to design drugs"
+  ],
+  "Everything else: the FY 2025 user database": [
+   "where can I see who uses national lab facilities and for what",
+   "how many users of lab machines are students"
+  ],
+  "11. The calendar, as of 2026-12-19": [
+   "what lab deadlines are coming up in early 2027"
+  ],
+  "Ladder, from easiest to hardest": [
+   "how can someone without a PhD get into using national lab facilities",
+   "where can students get free supercomputing training",
+   "what is the easiest first step toward using a big science facility"
+  ],
+  "What reviewers seem to want": [
+   "how do I write a proposal that reviewers will like for lab time",
+   "what do judges look for when they hand out supercomputer hours"
+  ],
+  "13. Open data you can use today, no proposal needed": [
+   "free science datasets I can download right now without asking anyone",
+   "where can I get data on material properties for a coding project"
+  ],
+  "14. Three concrete pitches a builder could make": [
+   "what could I build with public lab data to prove I'm serious",
+   "project ideas for a programmer who wants to impress a research facility"
+  ],
+  "15. Gaps and unknowns": [
+   "is there a minimum age for a supercomputer account"
+  ]
+ },
+ "labs:projects/control-systems.md": {
+  "Control systems": [
+   "software that runs huge physical machines in real time"
+  ],
+  "EPICS: control system software for accelerators and telescopes": [
+   "how do they control thousands of magnets and motors in a particle accelerator",
+   "free software that telescopes and accelerators use to talk to their hardware",
+   "can I run accelerator control software on my own laptop"
+  ]
+ },
+ "labs:projects/deception-and-ranges.md": {
+  "Deception, ranges and challenges": [
+   "fake networks and decoys made by national labs"
+  ],
+  "Sandia Emulytics and minimega: building whole fake networks to study cyber attacks": [
+   "how do researchers build an entire pretend internet to test cyber attacks",
+   "free tool from Sandia for launching lots of virtual machines as a network",
+   "can you repeat a hacking experiment exactly the same way many times"
+  ],
+  "Shadow Figment: PNNL's physics-aware decoy for control systems": [
+   "fake power plant that fools hackers into thinking it's real",
+   "how can a decoy act like real physical equipment when a hacker turns a knob"
+  ]
+ },
+ "labs:projects/every-lab.md": {
+  "Every lab on one page": [
+   "one interesting thing from every national lab"
+  ],
+  "Projects from labs that had no entry before": [
+   "which small national labs have cool projects nobody mentions"
+  ],
+  "NetPIPE: find the odd sizes where a network trips": [
+   "how do I test my network speed and find weird slow spots",
+   "why is my network slow only at certain message sizes"
+  ],
+  "IDAES diagnostics: errors that tell you what to do next": [
+   "my math model won't solve and the error message makes no sense",
+   "software that tells you what to try next when a simulation fails",
+   "how do you check a big model for problems before running it"
+  ],
+  "COMPASS: catch an AI making up quotes": [
+   "how do I stop an AI from inventing quotes when it summarizes documents",
+   "check whether text an AI pulled out really appears in the source document",
+   "using AI to read thousands of town rules about wind and solar"
+  ],
+  "RGDX: run a real plasma experiment from your browser": [
+   "can I control a real physics experiment over the internet",
+   "glowing plasma tube you can run from a web page"
+  ],
+  "ALTEMIS: watch the cheap signal that moves first": [
+   "cheap way to notice groundwater pollution is changing before lab tests show it",
+   "sensors that give early warning at old nuclear sites"
+  ],
+  "Hydra: an AI that watches the plots people get tired of": [
+   "AI that looks at charts so people don't have to stare at them all day",
+   "how can a computer spot a broken detector from its plots"
+  ]
+ },
+ "labs:projects/hpc-performance-portability.md": {
+  "HPC and performance portability": [
+   "write code once and have it run on any brand of graphics card"
+  ],
+  "Kokkos: performance portability in C++": [
+   "do I have to rewrite my C++ program for NVIDIA, AMD and Intel separately",
+   "C++ library for running the same code on processors and GPUs",
+   "why does the best data layout change between a CPU and a GPU"
+  ]
+ },
+ "labs:projects/ics-and-grid.md": {
+  "ICS and the grid": [
+   "free resources for protecting power and water systems from hackers"
+  ],
+  "Cyber-Informed Engineering (CIE): engineering out cyber risk instead of patching it": [
+   "how can you design a plant so a hacker can't cause real damage",
+   "is there a way to make hacking harmless instead of just patching everything",
+   "what is the energy department's strategy for building safety against hackers into equipment"
+  ],
+  "CyOTE: catching attacks on energy control systems earlier, with real incident case studies": [
+   "how do you tell if a weird alarm at a power plant is actually a hacker",
+   "real case studies of attacks on energy equipment and the early signs"
+  ],
+  "Malcolm, INL and CISA's network traffic analysis suite with deep industrial protocol support": [
+   "which free network analyzer understands industrial equipment",
+   "how much memory does Malcolm need to run"
+  ]
+ },
+ "labs:projects/idaho-argonne-brookhaven.md": {
+  "Idaho, Argonne and Brookhaven": [
+   "clever tricks from Idaho, Argonne and Brookhaven code I could reuse"
+  ],
+  "CIVET: ask a person before running a stranger's code": [
+   "is it safe to automatically test code that a stranger sends to my project",
+   "how do I make my build server wait for approval before running outside code"
+  ],
+  "Buggy Program Program: make broken programs on purpose": [
+   "where can I get lots of small programs with a known bug to practice finding",
+   "how do you create fake buggy code to train a bug finder"
+  ],
+  "Pulse: shrink a chart without losing the spike": [
+   "my chart has half a million points and the important spike disappears when I shrink it",
+   "how do I reduce sensor data without smoothing away the weird parts"
+  ],
+  "SZ3: throw away data, but promise how much": [
+   "how can I shrink huge arrays of numbers if tiny errors are ok",
+   "compression where you choose how wrong each value is allowed to be"
+  ],
+  "Darshan: record a long job in a tiny, fixed space": [
+   "how do I log a program that runs for hours without the log growing forever",
+   "why is my supercomputer job slow at reading and writing files",
+   "keep a timeline that never takes more space no matter how long it runs"
+  ],
+  "Waggle: sensors that decide what to run next": [
+   "how can a camera box out in the field decide by itself which program to run",
+   "run a job on a sensor only when a certain condition happens"
+  ],
+  "Two-person login: nobody gets admin power alone": [
+   "make it so one admin can't do something dangerous without a second person",
+   "how do I require two people to log in for root on Linux"
+  ],
+  "wrangle-ai: the website gets a button, not the keys": [
+   "how do I let a website trigger AI jobs without putting my API key on the web server",
+   "where should secret keys live if my site is public",
+   "website puts jobs in a list and another machine does the work"
+  ],
+  "Bluesky: write the experiment as a list you can check first": [
+   "how can I preview what a robot or experiment will do before it moves",
+   "Python tool for running lab experiments step by step on real hardware",
+   "separate the plan from the part that actually does it"
+  ],
+  "ADVANCE: test data the way you test code": [
+   "how do you automatically check data files every time someone changes them",
+   "can you run tests on a dataset like you do on code"
+  ],
+  "Checked and left out": [
+   "which lab projects were looked at but not picked, and why"
+  ]
+ },
+ "labs:projects/ideas-worth-stealing.md": {
+  "Ideas worth stealing": [
+   "hidden cool projects from national labs that most people never heard of"
+  ],
+  "Osprey: an AI agent at a particle accelerator": [
+   "AI agent that controls real machinery but asks a human first",
+   "how do you make an AI show its whole plan before doing anything risky"
+  ],
+  "GUFI: search a supercomputer with tiny databases": [
+   "search billions of files fast without showing people files they can't open",
+   "how can search respect folder permissions automatically"
+  ],
+  "STAT: find one stuck program among a million": [
+   "one copy out of thousands of my program is stuck, how do I find which",
+   "how do you debug a job that is running on a million processors",
+   "group similar log lines to find the odd one out"
+  ],
+  "ALOHA: rebuild a cyberattack from a plain-English description": [
+   "can AI recreate a cyberattack just from reading a description of it",
+   "replay an attack again after fixing it to see if the fix works"
+  ],
+  "HADES: move the hacker into a fake world": [
+   "what if instead of kicking a hacker out you trap them in a fake copy",
+   "how do you make a hacker doubt the files they stole"
+  ],
+  "One AI model across three weapons labs": [
+   "how can several places train one AI without sharing their private data",
+   "did the weapons labs build a language model together",
+   "does sharing only model weights keep the training data totally private"
+  ],
+  "The AI X-ray scientist": [
+   "can an AI line up a sample in an X-ray machine by itself",
+   "practice on a virtual copy of a machine before trusting an AI on the real one"
+  ],
+  "MADA: from a sketch to thousands of fusion simulations": [
+   "turn a hand drawn sketch into thousands of simulations with AI"
+  ],
+  "URSA: open research agents from Los Alamos": [
+   "open source team of AI agents that does research and runs code",
+   "is it safe to let a research agent run code on my computer"
+  ],
+  "hls4ml: AI decisions in 50 billionths of a second": [
+   "how do you run AI fast enough to decide in billionths of a second",
+   "how does the particle collider choose which collisions to keep",
+   "put a tiny neural network on a chip"
+  ],
+  "Brain-like chips that do hard math": [
+   "can chips that work like brains do real math",
+   "library for building spiking neural networks"
+  ],
+  "SCOT: a shared memory for a security team": [
+   "how does a security team remember that they saw this address before",
+   "free tool for tracking security alerts and linking clues together"
+  ],
+  "Wintap: one clean data model for Windows events": [
+   "turn messy Windows event logs into something I can query"
+  ]
+ },
+ "labs:projects/numerical-libraries.md": {
+  "Numerical libraries": [
+   "math libraries that lots of science programs are built on"
+  ],
+  "MFEM: high-order finite elements from laptop to GPU supercomputer": [
+   "how do engineers simulate bending or heat flow by chopping shapes into pieces",
+   "C++ library with good examples for learning finite elements"
+  ],
+  "PETSc: Portable, Extensible Toolkit for Scientific Computation": [
+   "how do I solve giant systems of equations across many computers",
+   "old C library that science codes use for solvers, still worth reading"
+  ],
+  "Trilinos: a 35+ package scientific library federation": [
+   "how does a project with dozens of separate math packages stay organized",
+   "Sandia's big collection of solver packages"
+  ]
+ },
+ "labs:projects/package-and-build.md": {
+  "Packaging, builds and containers": [
+   "how do supercomputer people get hundreds of libraries to build together"
+  ],
+  "Charliecloud: unprivileged containers for HPC": [
+   "run Docker images on a shared computer where I don't have root",
+   "how can containers work with no admin rights and no background service"
+  ],
+  "E4S: the Extreme-scale Scientific Software Stack": [
+   "tested bundle of science libraries so I don't have to install each one"
+  ],
+  "Spack: the HPC package manager": [
+   "keep several versions of the same library installed without them breaking each other",
+   "package manager for supercomputers that also runs on my laptop",
+   "install software built with a specific compiler and options"
+  ]
+ },
+ "labs:projects/reverse-engineering.md": {
+  "Reverse engineering and analyst tools": [
+   "tools for taking suspicious files apart at a national lab"
+  ],
+  "Thorium, Sandia and CISA's malware analysis platform built for billions of files": [
+   "how do you scan millions of suspicious files automatically",
+   "free platform that runs many malware tools on every file and lets you search results"
+  ]
+ },
+ "labs:projects/scheduling-and-workflows.md": {
+  "Scheduling and workflows": [
+   "how do giant computers decide whose program runs next"
+  ],
+  "Flux: next-generation HPC resource manager": [
+   "what schedules jobs on the El Capitan supercomputer",
+   "job scheduler that can run inside another scheduler",
+   "can I try a supercomputer job scheduler on my laptop"
+  ]
+ },
+ "labs:projects/science-at-scale.md": {
+  "Science at scale": [
+   "software behind climate models and big science"
+  ],
+  "E3SM and SCREAM: DOE's exascale climate model": [
+   "how do they simulate a whole year of world weather in one day",
+   "what happens when you rewrite an old climate model for graphics cards"
+  ]
+ },
+ "labs:projects/simulation-frameworks.md": {
+  "Simulation frameworks": [
+   "free simulators for power grids, reactors and physics"
+  ],
+  "GridLAB-D: power distribution grid simulator": [
+   "simulate my neighborhood's power lines and houses on a computer",
+   "free program for modeling what happens when lots of homes add solar or batteries"
+  ],
+  "AMReX: adaptive mesh refinement framework": [
+   "how can a simulation zoom in only where something interesting is happening",
+   "framework for grids that get finer in some places, running on GPUs"
+  ],
+  "MOOSE: multiphysics framework at Idaho National Laboratory": [
+   "simulate heat, stress and nuclear reactions all at the same time",
+   "free Idaho framework for building your own physics simulation"
+  ]
+ },
+ "labs:research/cyber-projects-2026-11-22.md": {
+  "National labs: open cyber projects you can learn from": [
+   "which national labs publish security tools a student can run"
+  ],
+  "The short answer": [
+   "which lab has the best free cybersecurity tools",
+   "best lab for learning to take programs apart"
+  ],
+  "Start here: top 5 for a deep \"project reading\"": [
+   "which five lab security projects should I start with"
+  ],
+  "Malcolm": [
+   "does Malcolm run on an Apple Silicon Mac"
+  ],
+  "ICSNPP (Industrial Control Systems Network Protocol Parsers)": [
+   "can I read factory network protocols on a Mac with free plugins"
+  ],
+  "CSET (Cyber Security Evaluation Tool)": [
+   "free questionnaire that checks how secure a site is against standards",
+   "does CISA's security self-assessment tool work on a Mac"
+  ],
+  "CyOTE Insights (gem)": [
+   "app that shows the history of attacks on factories and power systems",
+   "compare past industrial cyber attacks and what they cost"
+  ],
+  "CIE Engineered Controls Database (gem)": [
+   "list of physical safeguards that stop hackers from causing damage"
+  ],
+  "5GAD-2022 dataset (gem)": [
+   "recorded attacks against a 5G network I can open in Wireshark",
+   "data for training a detector on mobile network attacks"
+  ],
+  "Living-off-the-land anomaly detection": [
+   "catch a hacker who only uses normal built-in tools by looking at who talks to whom",
+   "can you group computers by how they connect to find a strange one"
+  ],
+  "Also from INL (quick notes)": [
+   "other small Idaho lab security projects like car charger emulators"
+  ],
+  "Ghidra 101 (gem)": [
+   "free lessons and practice files for learning Ghidra",
+   "training materials a lab uses to teach interns reverse engineering"
+  ],
+  "OGhidra": [
+   "ask questions in plain English about a program I'm taking apart",
+   "connect a local AI model to Ghidra"
+  ],
+  "Surfactant": [
+   "scan a folder of Windows and Linux files to see what's inside the software"
+  ],
+  "EyeON (pEyeON)": [
+   "make an inventory of all the software installed on a machine from the command line"
+  ],
+  "Wintap": [
+   "record everything happening on a Windows computer and query it later",
+   "does Wintap work on a Mac"
+  ],
+  "minimega": [
+   "start hundreds of virtual machines quickly from one laptop",
+   "does minimega run on Apple Silicon"
+  ],
+  "FIREWHEEL and phenix": [
+   "build a repeatable pretend network with routers and Windows machines",
+   "is there a graphical way to manage minimega experiments"
+  ],
+  "CTADL (gem)": [
+   "trace how user input ends up in a dangerous command inside an app",
+   "free data flow checker for Android apps and compiled programs"
+  ],
+  "packet2vec (gem)": [
+   "how do people turn network packets into numbers for machine learning"
+  ],
+  "Parseus": [
+   "app for looking at Modbus registers and learning what normal looks like"
+  ],
+  "Also from Sandia": [
+   "secure version of the MQTT messaging protocol from a lab"
+  ],
+  "Zeek (born here)": [
+   "where did the Zeek network monitor come from and is it still maintained"
+  ],
+  "Physics-based intrusion detection (gem)": [
+   "catch attacks by checking if commands make sense with physics",
+   "detect a hacked water heater or power grid from its network traffic"
+  ],
+  "ESnet Holiday Hack write-up (gem)": [
+   "walkthrough of a holiday hacking challenge written by professional defenders"
+  ],
+  "Also from LBNL and ESnet": [
+   "template for making my own Zeek package"
+  ],
+  "safekit": [
+   "use deep learning to find an insider stealing data from logs"
+  ],
+  "V2W-BERT": [
+   "automatically match a known vulnerability to its type of weakness",
+   "what is the difference between a CVE and a CWE"
+  ],
+  "Agent Cage": [
+   "how do I give an AI agent a full computer but control what it can reach online",
+   "sandbox that logs and filters everything an AI agent does on the network"
+  ],
+  "Also from PNNL": [
+   "generate my own fake network capture files with code"
+  ],
+  "LANL cyber security datasets": [
+   "real network logs with hacker activity already marked",
+   "de-identified login and process data from a real lab for building a detector"
+  ],
+  "Cyber Defense Competition code (gem)": [
+   "old competition files with a pretend factory and its control screen"
+  ],
+  "CyberForce Program": [
+   "red team versus blue team contest from the energy department, who can join"
+  ],
+  "Skipped on purpose": [
+   "why was an industrial attack simulator left out of the list"
+  ],
+  "NREL (now the National Laboratory of the Rockies, NLR)": [
+   "AI training environment for defending a power grid from the renewable lab"
+  ],
+  "Brookhaven National Laboratory (BNL)": [
+   "does Brookhaven have any public cybersecurity projects"
+  ],
+  "Which labs publish little or nothing": [
+   "which national labs hardly share any security code"
+  ],
+  "Limits of this search": [
+   "were these lab security tools actually tested on a Mac"
+  ]
+ },
+ "labs:sources/README.md": {
+  "U.S. national laboratories": [
+   "where do national labs post their security research and code",
+   "best starting page for each lab's cyber work"
+  ]
+ },
+ "labs:y12/README.md": {
+  "The short answer": [
+   "what does the Y-12 plant in Oak Ridge actually make",
+   "does Y-12 have any public code"
+  ],
+  "How Y-12 relates to NNSA, CNS, ORNL and ORAU (plain words)": [
+   "is Y-12 the same thing as Oak Ridge National Laboratory",
+   "who runs Y-12, the government or a company",
+   "what is the difference between ORAU, ORNL and Y-12"
+  ],
+  "The operator contract (public records)": [
+   "when does the company running Y-12 lose its contract",
+   "how does the government grade the company that runs Y-12",
+   "who will run the Y-12 plant next"
+  ],
+  "Cybersecurity": [
+   "what cybersecurity projects does Y-12 have that the public knows about"
+  ],
+  "Software engineering and AI": [
+   "what kind of software does a nuclear weapons plant write"
+  ],
+  "How thin is the public record? (honest answer)": [
+   "why is there so little public information about Y-12's cyber work"
+  ],
+  "Scope limits kept in this atlas": [
+   "what did this Y-12 research leave out on purpose"
+  ]
+ },
+ "labs:y12/briefs/bernie-ai-pilot.md": {
+  "Walkthrough (plain language)": [
+   "AI chatbot that helps decide which old buildings to fix first",
+   "what is the Bernie AI tool and who used it"
+  ],
+  "What stands out (interpretation)": [
+   "AI assistant that works with no internet in a secure site, could I build one"
+  ]
+ },
+ "labs:y12/briefs/csfc-wireless-pilot.md": {
+  "Walkthrough (plain language)": [
+   "can you use Wi-Fi inside a building with classified information",
+   "how do you make wireless safe enough for a high security site"
+  ],
+  "What stands out (interpretation)": [
+   "what can a student learn from a classified Wi-Fi test"
+  ]
+ },
+ "labs:y12/briefs/cyber-conference-talks.md": {
+  "Y-12 cyber conference talks on OSTI": [
+   "why did the government ban Kaspersky and how do contractors follow the rule",
+   "talks from Y-12 about security of vehicles that move nuclear material"
+  ]
+ },
+ "labs:y12/briefs/digital-twin-llm-maintenance.md": {
+  "Digital twins and LLMs for predictive maintenance (Y-12 with UT Knoxville)": [
+   "research papers on using AI to plan machine repairs at a plant"
+  ],
+  "Walkthrough (plain language)": [
+   "live 3D copy of a machine that predicts when it will break",
+   "can an AI write maintenance plans from old paperwork",
+   "how accurate was the AI maintenance assistant at Y-12",
+   "workers practicing in virtual reality before a building exists"
+  ],
+  "What stands out (interpretation)": [
+   "can I build a small digital twin at home with a game engine"
+  ]
+ },
+ "labs:y12/briefs/edc-ro.md": {
+  "eDC/RO: Electronic Derivative Classifier / Reviewing Official": [
+   "Y-12 web app for classification review of documents"
+  ],
+  "Walkthrough (plain language)": [
+   "how does a secret site check documents before they are allowed out",
+   "software that sends a document to a reviewer and stamps it when approved"
+  ]
+ },
+ "labs:y12/briefs/embos.md": {
+  "Walkthrough (plain language)": [
+   "medical records system built for a workplace clinic at a nuclear plant",
+   "why did Energy Department plants have to go electronic with medical records"
+  ],
+  "What stands out (interpretation)": [
+   "why would a factory write its own software instead of buying it"
+  ]
+ },
+ "labs:y12/briefs/ethical-ai-safeguards.md": {
+  "Ethical AI for nuclear safeguards (Y-12 with PNNL)": [
+   "rules for using AI responsibly in nuclear inspections",
+   "is anyone at Y-12 working on AI ethics"
+  ]
+ },
+ "labs:y12/briefs/ibci-mtews.md": {
+  "IBCI and MTEWS: a cyber range for the manufacturing supply chain": [
+   "who worked on the pretend factory network for testing cyber attacks"
+  ],
+  "Walkthrough (plain language)": [
+   "how do hackers steal weapon designs through tiny suppliers",
+   "practice network that copies a small factory to test attacks",
+   "how do you check that a machine's program file wasn't secretly changed"
+  ],
+  "What stands out (interpretation)": [
+   "small student project idea based on factory machine security"
+  ]
+ },
+ "labs:y12/briefs/iiot-risk-report.md": {
+  "Emerging Threats and Technology Investigation: IIoT risk and mitigation for nuclear infrastructure": [
+   "report on risks of smart sensors in nuclear plants"
+  ],
+  "Walkthrough (plain language)": [
+   "does adding internet connected sensors to a plant make it less safe",
+   "is industrial IoT a replacement for the old control systems"
+  ],
+  "What stands out (interpretation)": [
+   "how can sensors that predict breakdowns also help an attacker"
+  ]
+ },
+ "labs:y12/briefs/licensable-software-portfolio.md": {
+  "Y-12's licensable software portfolio (CNS licensing book, 2025)": [
+   "what software can companies license from Y-12",
+   "app that saves knowledge from workers before they retire",
+   "emergency management dashboard with maps and responder lists made by a plant"
+  ],
+  "What stands out (interpretation)": [
+   "what do programmers at a production plant mostly build"
+  ]
+ },
+ "labs:y12/briefs/noc-soc.md": {
+  "CNS Network Operations Center / Security Operations Center (NOC/SOC)": [
+   "does Y-12 have a team watching the network and are they hiring"
+  ],
+  "Walkthrough (plain language)": [
+   "how do I get a job watching for hackers at Y-12",
+   "what skills and certifications does the Y-12 security operations job want",
+   "do I need a degree to work in the Oak Ridge security operations center",
+   "are security operations jobs night shifts and do they need a clearance"
+  ],
+  "What stands out (interpretation)": [
+   "best entry level cyber job at Y-12 for a technical college student"
+  ]
+ },
+ "labs:y12/briefs/rcapts.md": {
+  "RCAPTS: Readiness Certification Assurance Process Tracking System": [
+   "which Y-12 software was sold to a small business"
+  ],
+  "Walkthrough (plain language)": [
+   "how does a nuclear facility prove it is ready to start up",
+   "app that tracks checklists, evidence and approvals for a safety review"
+  ],
+  "What stands out (interpretation)": [
+   "student project idea with approvals and a history of who did what"
+  ]
+ },
+ "labs:y12/briefs/task-load-training-patent.md": {
+  "Walkthrough (plain language)": [
+   "training simulator that gets harder or easier based on your heartbeat",
+   "AI that picks the right difficulty for a trainee"
+  ]
+ },
+ "labs:y12/deep-dives/cyber-program-from-the-outside.md": {
+  "The short answer": [
+   "how good is Y-12's cybersecurity according to the government",
+   "did someone bring unauthorized laptops into Y-12",
+   "history of security audits at the Oak Ridge weapons plant"
+  ],
+  "What the record suggests (interpretation)": [
+   "what is the weakest part of security at nuclear weapons sites",
+   "is AI showing up in Y-12 security jobs"
+  ],
+  "What the record cannot tell us": [
+   "how many people work in cybersecurity at Y-12"
+  ],
+  "For a student": [
+   "what should I read to understand how nuclear sites get graded on cyber"
+  ]
+ },
+ "labs:y12/deep-dives/software-and-digital-transformation.md": {
+  "The short answer": [
+   "what is it like to be a software engineer at Y-12"
+  ],
+  "Layer 1: home-built enterprise apps": [
+   "what programming languages do Y-12 apps use"
+  ],
+  "Layer 2: enterprise IT from NNSA": [
+   "what new computer security upgrades does the weapons agency want from its sites"
+  ],
+  "Layer 3: applied AI and digital twins": [
+   "how is Y-12 using AI and virtual reality"
+  ],
+  "How this compares with ORNL": [
+   "should I work at ORNL or Y-12 if I want to write open source code"
+  ],
+  "Open questions": [
+   "will Y-12 release its digital twin code"
+  ]
+ },
+ "labs:y12/learn-and-build.md": {
+  "The short answer": [
+   "can a high school student intern at Y-12"
+  ],
+  "Paths, from soonest to latest": [
+   "how do I get into Y-12 from a trade school or TCAT",
+   "Y-12 summer internship requirements for college students",
+   "cyber camp near Oak Ridge for middle and high school students"
+  ],
+  "What to study (all public)": [
+   "what should I study now to work in security at a nuclear plant",
+   "which NIST documents cover factory equipment and supplier security"
+  ],
+  "Projects you can build (own machines and VMs only)": [
+   "home projects that would impress a security operations hiring manager",
+   "build a small pretend factory network at home and catch an attack",
+   "project idea for checking that machine cutting files were not tampered with",
+   "offline AI project that drafts repair plans"
+  ],
+  "How to talk about this honestly": [
+   "how do I talk about researching a secret site in an interview without overclaiming"
+  ]
+ },
+ "labs:y12/signals.md": {
+  "What the outside tells us that the inside doesn't": [
+   "what can you learn about a secret plant from public records only",
+   "are Y-12's patents about software or hardware"
+  ],
+  "OSTI counts (public OSTI API, research organization contains \"Y-12\", 2026-11-22)": [
+   "how many reports has Y-12 published over the years"
+  ],
+  "Code and data platforms": [
+   "does Y-12 have a GitHub page or any repos"
+  ],
+  "Contract and money": [
+   "how much money does Y-12 get each year"
+  ],
+  "Job posts (official job boards; search results marked)": [
+   "what cyber and software jobs has Y-12 posted"
+  ],
+  "Reasoning from signals to conclusions": [
+   "is the government spending more on security for plant equipment and AI"
+  ]
+ }
+}

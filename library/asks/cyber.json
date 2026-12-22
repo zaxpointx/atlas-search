@@ -1,0 +1,1708 @@
+{
+ "cyber:GLOSSARY.md": {
+  "Glossary": [
+   "what does it mean when hackers live off the land",
+   "plain English meanings of cybersecurity words and abbreviations",
+   "what is the difference between a tactic and a technique",
+   "what is lateral movement in simple words",
+   "what is the harmless file you use to test your antivirus",
+   "what does zero trust actually mean"
+  ]
+ },
+ "cyber:cards/README.md": {
+  "Study cards: how real security projects work inside": [
+   "which security project should I study first on my own Mac"
+  ],
+  "Cards": [
+   "which security tools have a study guide that explains how they work inside"
+  ],
+  "More to explore (verified, no card yet)": [
+   "make fake users that browse and email so my practice network looks real",
+   "how does the government test how good AI is at hacking",
+   "what replaced CISA's free logging tool after it was retired"
+  ]
+ },
+ "cyber:cards/certcc-ssvc-vulnrichment.md": {
+  "SSVC (CERT/CC) and Vulnrichment (CISA): how vulnerabilities get triaged": [
+   "how does the US government decide how fast to fix a security hole",
+   "where does CISA publish its extra scores for each vulnerability"
+  ],
+  "Why it's special": [
+   "can I rebuild the government's patching decision myself with public data"
+  ],
+  "How it works (the mechanism)": [
+   "what questions do you ask to decide if a bug needs fixing today",
+   "how does a decision table turn answers into a deadline",
+   "how is CISA's vulnerability data organized in its repo"
+  ],
+  "What you learn": [
+   "why shouldn't I just fix the bugs with the highest severity score first"
+  ],
+  "Try it": [
+   "how do I try out the vulnerability decision calculator"
+  ],
+  "Watch out": [
+   "how big is the download of CISA's vulnerability data and is it up to date"
+  ]
+ },
+ "cyber:cards/cisa-presidents-cup.md": {
+  "CISA President's Cup challenge archive": [
+   "old hacking competition challenges with answers from the government",
+   "can I reuse the President's Cup challenge files in my own project"
+  ],
+  "Why it's special": [
+   "free professional practice problems that beginners never hear about",
+   "can a student enter the President's Cup competition"
+  ],
+  "How it works (how it's organized)": [
+   "free guided labs on incident response, factory protocols and Kubernetes",
+   "where are the solutions in the President's Cup challenge repo"
+  ],
+  "What you learn": [
+   "how long do the government's guided security labs take"
+  ],
+  "Try it": [
+   "which President's Cup challenge should I do first"
+  ],
+  "Watch out": [
+   "is it safe to open files from old hacking challenges on my computer"
+  ]
+ },
+ "cyber:cards/mitre-hipcheck.md": {
+  "Hipcheck: score an open-source project for supply chain risk (MITRE)": [
+   "how do I check if an open source package is risky before I use it",
+   "tool that scores a GitHub project for signs of a hidden attack"
+  ],
+  "Why it's special": [
+   "after the XZ backdoor how do people decide which projects to trust"
+  ],
+  "How it works (the mechanism)": [
+   "what signs show that an open source project might be sketchy",
+   "how can you detect a package name that is a misspelling of a popular one",
+   "why would a really big or weird looking commit be a warning sign"
+  ],
+  "Try it": [
+   "how do I run Hipcheck on a package I actually use"
+  ],
+  "Watch out": [
+   "does a bad score mean the project is definitely malicious"
+  ]
+ },
+ "cyber:cards/nist-macos-security.md": {
+  "NIST macOS Security Compliance Project (mSCP)": [
+   "how does the government lock down its Mac computers",
+   "free tool that checks my Mac settings against official security rules"
+  ],
+  "Why it's special": [
+   "how do long lists of security rules turn into one real computer setting"
+  ],
+  "How it works (the mechanism)": [
+   "how does a script check whether my Mac firewall logging is turned on",
+   "what is inside one rule file in the macOS security project"
+  ],
+  "What you learn": [
+   "how can I audit a computer without changing anything on it"
+  ],
+  "Try it": [
+   "how do I check my Mac against the CIS rules safely"
+  ],
+  "Watch out": [
+   "could a security hardening script break my Mac"
+  ]
+ },
+ "cyber:cards/sandia-vrdp-course.md": {
+  "Sandia Vulnerability Research Development Program (VRDP) course": [
+   "how do national labs train people to find new software bugs",
+   "free course on vulnerability research with spot the bug exercises"
+  ],
+  "Why it's special": [
+   "hidden gem course on bug hunting that almost nobody has starred"
+  ],
+  "How it works (how it teaches)": [
+   "I get lost following code from input to crash, is there an easier way to audit",
+   "is it better to check one small function at a time when hunting bugs",
+   "what is the difference between top-down and bottom-up code auditing"
+  ],
+  "What's inside": [
+   "where can I practice finding real bugs that were in Redis or Squid"
+  ],
+  "Try it": [
+   "how do I start the Sandia bug finding course on my computer"
+  ],
+  "Watch out": [
+   "is the Sandia course still being updated"
+  ]
+ },
+ "cyber:case-studies/README.md": {
+  "Famous hacks as case studies": [
+   "famous hacks explained step by step for someone studying Security+"
+  ],
+  "Why these six": [
+   "which hacks should every beginner know and what does each one teach"
+  ],
+  "Quick comparison": [
+   "compare famous cyberattacks by who did it and how they got in",
+   "who was blamed for NotPetya and who for SolarWinds"
+  ],
+  "Damage (Facts)": [
+   "how much money did the NotPetya attack cost",
+   "hospital that lost its computers for weeks because of malware from Ukraine"
+  ],
+  "The response, including the hard calls (Facts)": [
+   "how did Colonial Pipeline keep going while its computers were down",
+   "should a company pay the ransom, and what did Colonial's boss say",
+   "how did the FBI get back some of the pipeline ransom"
+  ],
+  "What made response so hard (Facts)": [
+   "why was Log4j so hard to clean up even after a fix came out",
+   "how many hours did one government department spend fixing Log4j"
+  ],
+  "Patterns across all six": [
+   "what do all the famous hacks have in common",
+   "are big hacks usually caught by tools or by a person noticing something weird",
+   "why do new security laws always come after a disaster"
+  ],
+  "Security+ SY0-701 map": [
+   "which famous hack goes with which Security+ topic",
+   "when does the current Security+ exam version retire",
+   "how much of the Security+ exam is about security operations"
+  ],
+  "1. Stuxnet (2009 to 2010) > The short version": [
+   "the computer worm that broke spinning machines while screens looked normal",
+   "what was Stuxnet trying to do"
+  ],
+  "1. Stuxnet (2009 to 2010) > How it worked, in plain terms (Facts)": [
+   "how did a virus get into a plant that was not connected to the internet",
+   "how can a USB stick infect a computer just by looking at its icons"
+  ],
+  "1. Stuxnet (2009 to 2010) > How it was found (Facts)": [
+   "who first discovered Stuxnet and how did they figure out what it was for"
+  ],
+  "1. Stuxnet (2009 to 2010) > What defenders changed afterward": [
+   "what changed in factory security after Stuxnet"
+  ],
+  "1. Stuxnet (2009 to 2010) > Unknowns": [
+   "do we know for sure which country made Stuxnet"
+  ],
+  "1. Stuxnet (2009 to 2010) > Security+ SY0-701 tie-in": [
+   "how does Stuxnet show up on the Security+ exam"
+  ],
+  "2. NotPetya (2017) > The short version": [
+   "ransomware where paying never got your files back"
+  ],
+  "2. NotPetya (2017) > How it worked, in plain terms (Facts)": [
+   "how did one tax program update infect companies all over the world",
+   "how can malware spread to computers that have every update installed"
+  ],
+  "2. NotPetya (2017) > What defenders changed afterward": [
+   "does insurance pay if a government hacks your company"
+  ],
+  "3. SolarWinds SUNBURST (2019 to 2020) > The short version": [
+   "how did hackers put a backdoor inside an official signed update"
+  ],
+  "3. SolarWinds SUNBURST (2019 to 2020) > How it worked, in plain terms (Facts)": [
+   "how can the source code look clean when the finished program is poisoned"
+  ],
+  "3. SolarWinds SUNBURST (2019 to 2020) > How it was found (Facts)": [
+   "how did a strange second phone on an account expose a huge spy operation"
+  ],
+  "3. SolarWinds SUNBURST (2019 to 2020) > What defenders changed afterward": [
+   "what new government rules came after the SolarWinds hack"
+  ],
+  "4. Colonial Pipeline (2021) > The short version": [
+   "why did a hacked office network stop gasoline for the East Coast"
+  ],
+  "4. Colonial Pipeline (2021) > How it worked, in plain terms (Facts)": [
+   "how did one old remote login with only a password let hackers in"
+  ],
+  "4. Colonial Pipeline (2021) > How it was found (Facts)": [
+   "how long were the hackers inside Colonial Pipeline before anyone noticed"
+  ],
+  "4. Colonial Pipeline (2021) > What defenders changed afterward": [
+   "how fast do pipeline companies have to report a hack"
+  ],
+  "5. Log4Shell (2021) > The short version": [
+   "how could typing a weird message in a chat box take over a server"
+  ],
+  "5. Log4Shell (2021) > How it worked, in plain terms (Facts)": [
+   "which part of Log4j was broken and which version removed the feature"
+  ],
+  "5. Log4Shell (2021) > How it was found (Facts)": [
+   "how did word of the Log4j bug get out before the fix"
+  ],
+  "5. Log4Shell (2021) > Unknowns": [
+   "how much damage did the Log4j bug really cause"
+  ],
+  "6. XZ Utils backdoor (2021 to 2024) > The short version": [
+   "someone spent years helping a free project just to sneak in a backdoor"
+  ],
+  "6. XZ Utils backdoor (2021 to 2024) > How it worked, in plain terms (Facts)": [
+   "how do you hide malware in test files so nobody reviewing the code sees it"
+  ],
+  "6. XZ Utils backdoor (2021 to 2024) > How it was found (Facts)": [
+   "hack that was caught because logging in took half a second longer"
+  ],
+  "6. XZ Utils backdoor (2021 to 2024) > What defenders changed afterward": [
+   "warning signs that a stranger is trying to take over my open source project"
+  ]
+ },
+ "cyber:guides/securing-software-in-2026.md": {
+  "What changed in security": [
+   "can AI really find and hack software bugs by itself now",
+   "why is waiting to install updates more dangerous than it used to be",
+   "do security measures that just slow attackers down still work against AI",
+   "will AI make hacking losses explode or stay under control"
+  ],
+  "The break-in every builder should study": [
+   "how did someone publish bad npm packages without stealing a password",
+   "can a signed package from the real project still be malicious",
+   "opening a project folder ran malware on my computer, how is that possible",
+   "how can a pull request from a stranger mess up my release build"
+  ],
+  "Rules I would build by": [
+   "how do I protect my GitHub build steps from attackers",
+   "should I install a brand new package version right away",
+   "how do I keep an AI coding agent from doing something dangerous"
+  ],
+  "Not settled": [
+   "will AI help hackers or defenders more in the next few years"
+  ]
+ },
+ "cyber:guides/whats-this-called.md": {
+  "Changing the number in the link shows someone else's stuff": [
+   "my app shows other people's orders if you change the number in the link",
+   "do random ids fix the problem of people seeing records that aren't theirs",
+   "someone can open another user's profile just by editing the web address"
+  ],
+  "Someone keeps guessing passwords": [
+   "hundreds of failed logins keep showing up on my site",
+   "bots are trying leaked passwords from other websites on my login page"
+  ],
+  "What should I save instead of the password itself": [
+   "how should my app store passwords so a leak doesn't expose them",
+   "is it ok to keep user passwords in the database as plain text"
+  ],
+  "The device still has the password it shipped with": [
+   "my camera still uses admin admin, is that bad",
+   "do I need to change the password that came with my router"
+  ],
+  "Someone used another person's login without the password": [
+   "someone got into my account even though they never knew my password",
+   "how do I protect the cookie that keeps users logged in"
+  ],
+  "Typing odd characters in a form breaks or empties the database": [
+   "putting an apostrophe in the search box crashes my page",
+   "someone typed weird text in a form and my tables disappeared",
+   "how do I safely put what a user typed into a database query"
+  ],
+  "Someone's comment runs code in my browser": [
+   "a user posted a comment and now everyone sees a popup",
+   "how do I stop people from putting scripts in their profile name"
+  ],
+  "Another website submitted a form as me": [
+   "a random site made my account change its email without me clicking save",
+   "clicking a link somewhere else submitted a form on my logged in account"
+  ],
+  "The server can be told to fetch any address": [
+   "my app loads any link a user pastes and they reached our internal pages",
+   "is it dangerous to let my server download a URL that users give me"
+  ],
+  "People can upload any kind of file": [
+   "someone uploaded a script instead of a profile picture",
+   "how do I safely let users upload files to my website"
+  ],
+  "I pushed a password or key to GitHub": [
+   "I accidentally committed my API key, is deleting the commit enough",
+   "what do I do first if my password ended up on GitHub"
+  ],
+  "A package we installed turned out to be malicious": [
+   "one of my dependencies got hacked, how do I clean up",
+   "how do I lower the chance that a library I install steals my keys"
+  ],
+  "This program can reach far more than it needs": [
+   "my little script runs as admin and can touch everything, should I worry"
+  ],
+  "The AI followed orders hidden in a web page": [
+   "my AI assistant read a website and started doing something I never asked",
+   "can hidden text in an email trick my chatbot"
+  ],
+  "The AI assistant can delete things it should only read": [
+   "my bot only needs to read files but it deleted one",
+   "how much power should I give an AI helper over my accounts"
+  ],
+  "It comes back every time I restart": [
+   "I removed the virus but it's back after every reboot",
+   "where do I look for something that starts itself when I log in"
+  ],
+  "Bad traffic looks like normal browsing": [
+   "how does malware talk to its owner without looking suspicious",
+   "a program that shouldn't use the internet keeps contacting a strange website"
+  ],
+  "An email looks real and wants me to log in": [
+   "got a message from my bank with a login link, how do I know it's fake",
+   "do passkeys protect me from fake login pages"
+  ],
+  "Files are being copied out of the network": [
+   "a computer is uploading huge amounts of data at night, what does that mean"
+  ]
+ },
+ "cyber:incidents/README.md": {
+  "Incidents in plain words": [
+   "what mistakes show up again and again in big hacks",
+   "list of major hacks by year with the lesson from each"
+  ]
+ },
+ "cyber:incidents/change-healthcare-2024.md": {
+  "What happened": [
+   "why couldn't pharmacies fill prescriptions in early 2024",
+   "what was the hack that stopped medical claims across the US"
+  ],
+  "How they got in and what went wrong": [
+   "how did hackers get into Change Healthcare",
+   "how long were attackers inside the health payments company before locking everything"
+  ],
+  "Lessons": [
+   "why is buying another company risky for security"
+  ],
+  "Practice it": [
+   "how could I catch someone logging in remotely from a new place"
+  ]
+ },
+ "cyber:incidents/cisa-github-leak-2026.md": {
+  "What happened": [
+   "did the government's own cyber agency leak its passwords online"
+  ],
+  "How they got in and what went wrong": [
+   "what did CISA do after its keys showed up in public code",
+   "were the leaked CISA passwords ever used by hackers"
+  ],
+  "ATT&CK techniques involved": [
+   "which attacker techniques cover using passwords left lying around in code"
+  ],
+  "Lessons": [
+   "can an AI coding assistant accidentally publish my secret keys",
+   "is it safe to put a password in a repo just for a minute"
+  ]
+ },
+ "cyber:incidents/cisco-ios-xe-2023.md": {
+  "What happened": [
+   "hackers made their own admin accounts on thousands of Cisco routers in 2023"
+  ],
+  "How they got in and what went wrong": [
+   "how did attackers take over Cisco devices through the web page",
+   "what did Cisco tell people to turn off on their routers"
+  ],
+  "Lessons": [
+   "should my router's settings page be reachable from the internet"
+  ],
+  "Practice it": [
+   "does the 2023 Cisco web bug affect my old 1941 router"
+  ]
+ },
+ "cyber:incidents/colonial-pipeline-2021.md": {
+  "What happened": [
+   "why was there a gas shortage on the East Coast in 2021"
+  ],
+  "How they got in and what went wrong": [
+   "how did one old password shut down a fuel pipeline",
+   "did the hackers actually reach the pipeline controls",
+   "did Colonial get any of its ransom money back"
+  ],
+  "Lessons": [
+   "why should companies delete accounts nobody uses anymore"
+  ]
+ },
+ "cyber:incidents/crowdstrike-outage-2024.md": {
+  "What happened": [
+   "why did millions of Windows computers crash in July 2024",
+   "was the CrowdStrike blue screen thing a hack"
+  ],
+  "How they got in and what went wrong": [
+   "how can one bad update file crash a computer every time it starts",
+   "what exactly was wrong in the CrowdStrike update"
+  ],
+  "Lessons": [
+   "should security updates be rolled out to everyone at once",
+   "how do you prepare for computers that won't boot"
+  ],
+  "Practice it": [
+   "how can I practice undoing a bad update at home"
+  ]
+ },
+ "cyber:incidents/equifax-2017.md": {
+  "What happened": [
+   "which company leaked almost half of America's credit information"
+  ],
+  "How they got in and what went wrong": [
+   "how did hackers get into Equifax if a fix already existed",
+   "how did an expired certificate hide a huge data theft"
+  ],
+  "Lessons": [
+   "what happens when a company doesn't know what software it is running"
+  ]
+ },
+ "cyber:incidents/lapsus-2022.md": {
+  "What happened": [
+   "teenagers who hacked big tech companies and stole source code"
+  ],
+  "How they got in and what went wrong": [
+   "how do hackers steal your phone number to get your login codes",
+   "how did Lapsus$ get past two-step login"
+  ],
+  "Lessons": [
+   "are text message login codes safe enough",
+   "can someone trick a help desk into resetting my password"
+  ],
+  "Practice it": [
+   "what should I change on my own accounts after reading about Lapsus$"
+  ]
+ },
+ "cyber:incidents/log4shell-2021.md": {
+  "What happened": [
+   "how could typing a line of text in a chat take over a server"
+  ],
+  "How they got in and what went wrong": [
+   "what was the bug in the Java logging library everyone panicked about",
+   "why didn't companies know they were using Log4j"
+  ],
+  "Lessons": [
+   "can writing logs make my program less safe"
+  ]
+ },
+ "cyber:incidents/moveit-cl0p-2023.md": {
+  "What happened": [
+   "file transfer software hack that hit tons of companies in 2023"
+  ],
+  "How they got in and what went wrong": [
+   "how did the Cl0p gang steal data through MOVEit"
+  ],
+  "Lessons": [
+   "is it still ransomware if they only steal files and don't lock them"
+  ]
+ },
+ "cyber:incidents/safepay-2026.md": {
+  "What happened": [
+   "which ransomware gang was the government warning about in late 2026"
+  ],
+  "How they got in and what went wrong": [
+   "how do ransomware gangs copy files out using normal programs",
+   "why would hackers reset the backup drives first"
+  ],
+  "ATT&CK techniques involved": [
+   "list of attacker techniques used by the SafePay group"
+  ],
+  "Lessons": [
+   "what kind of backup actually saves you from ransomware",
+   "AnyDesk showed up on a work computer and nobody installed it"
+  ]
+ },
+ "cyber:incidents/salt-typhoon-2025.md": {
+  "What happened": [
+   "Chinese hackers inside phone company routers, what happened"
+  ],
+  "How they got in and what went wrong": [
+   "how do spies stay hidden on a router for years",
+   "why is leaving the community string as public a problem"
+  ],
+  "Lessons": [
+   "how would I notice if someone changed my router settings"
+  ]
+ },
+ "cyber:incidents/snowflake-customers-2024.md": {
+  "What happened": [
+   "was Snowflake itself hacked or just its customers"
+  ],
+  "How they got in and what went wrong": [
+   "how did old stolen passwords open company cloud databases"
+  ],
+  "Lessons": [
+   "can malware on a worker's home computer get a company hacked"
+  ],
+  "Practice it": [
+   "how do I do a quick checkup of my own accounts and passwords"
+  ]
+ },
+ "cyber:incidents/solarwinds-sunburst-2020.md": {
+  "What happened": [
+   "trusted software update that carried a backdoor into government networks"
+  ],
+  "How they got in and what went wrong": [
+   "how long were spies inside SolarWinds before anyone noticed",
+   "why couldn't investigators tell what the SolarWinds hackers took"
+  ],
+  "ATT&CK techniques involved": [
+   "which attack technique is it when hackers get in through a vendor"
+  ],
+  "Lessons": [
+   "if an update comes from the real company, is it always safe"
+  ]
+ },
+ "cyber:incidents/storm-0558-2023.md": {
+  "What happened": [
+   "how did hackers read US officials' email in 2023"
+  ],
+  "How they got in and what went wrong": [
+   "how can someone fake a login for any Microsoft mailbox",
+   "who first noticed the stolen Microsoft key being used"
+  ],
+  "Lessons": [
+   "how should a company protect the key that signs its logins",
+   "could Microsoft have prevented the 2023 email break-in"
+  ]
+ },
+ "cyber:incidents/ukraine-grid-2015.md": {
+  "What happened": [
+   "has a hacker ever turned off the power to a city"
+  ],
+  "How they got in and what went wrong": [
+   "how did attackers switch off electricity in Ukraine",
+   "why did the hackers break equipment after cutting the power"
+  ],
+  "Lessons": [
+   "should office computers and power grid controls be on the same network"
+  ],
+  "Practice it": [
+   "how do I match the Ukraine blackout to a list of attacker techniques"
+  ]
+ },
+ "cyber:incidents/volt-typhoon-2024.md": {
+  "What happened": [
+   "are foreign hackers hiding in American water and power companies"
+  ],
+  "How they got in and what went wrong": [
+   "how do hackers stay hidden without using any malware"
+  ],
+  "Lessons": [
+   "how do you spot a hacker who only uses normal admin tools"
+  ],
+  "Practice it": [
+   "how do I learn what normal activity looks like on a computer"
+  ]
+ },
+ "cyber:incidents/xz-utils-2024.md": {
+  "What happened": [
+   "hidden backdoor in a Linux compression tool, was I affected"
+  ],
+  "How they got in and what went wrong": [
+   "how did a slow login lead someone to find a backdoor",
+   "how did a stranger become trusted enough to sneak in bad code",
+   "why was the malicious part missing from the public source code"
+  ],
+  "Lessons": [
+   "is the download always the same as the code I see on GitHub",
+   "why are tired volunteer maintainers a security risk"
+  ],
+  "Practice it": [
+   "how do I check which version of a package I have and verify its signature"
+  ]
+ },
+ "cyber:incidents/yearly-reports.md": {
+  "Verizon Data Breach Investigations Report (DBIR) 2026": [
+   "what is the most common way companies get hacked these days",
+   "do most ransomware victims pay, and how much",
+   "are scam texts more effective than scam emails",
+   "how fast do companies fix bugs that are already being attacked"
+  ],
+  "Mandiant M-Trends 2026": [
+   "how long do hackers usually stay inside before anyone finds them",
+   "are phone call scams becoming a bigger way in than email"
+  ],
+  "CISA KEV, by our own count": [
+   "how many known exploited bugs are tied to ransomware"
+  ],
+  "Others worth knowing about": [
+   "where can I read free government warnings about ransomware groups"
+  ],
+  "Pattern across all of them": [
+   "what stays the same every year in hacking reports"
+  ]
+ },
+ "cyber:labs/00-safe-lab-setup.md": {
+  "What you need": [
+   "what do I need to practice hacking safely on an Apple Silicon Mac"
+  ],
+  "The lab layout": [
+   "how many virtual computers do I need for a home hacking lab",
+   "is 16 GB of memory enough to run several virtual machines"
+  ],
+  "Steps": [
+   "how do I keep my practice machines from reaching the internet",
+   "how do I set up a virtual machine so I can undo everything if I break it",
+   "why is one type of virtual machine so slow on my new Mac"
+  ]
+ },
+ "cyber:labs/01-map-your-own-network.md": {
+  "Lab 1: Map your own network with Nmap and Wireshark": [
+   "how can I find every device and open port on my own network"
+  ],
+  "Steps": [
+   "what does a network scan look like in Wireshark",
+   "how do I see which doors are open on a computer I own",
+   "how do I watch a scan from the side of the machine being scanned"
+  ]
+ },
+ "cyber:labs/02-harden-your-cisco-router.md": {
+  "Lab 2: Harden your Cisco 1941 router": [
+   "how do I lock down an old Cisco router step by step"
+  ],
+  "First, the honest part about your router": [
+   "can I still use a router that stopped getting security updates"
+  ],
+  "Setup": [
+   "how do I plug my Mac into a Cisco router's console port"
+  ],
+  "Steps": [
+   "how do I tell if someone has already hacked my router",
+   "how do I allow remote login to my router only from my own lab",
+   "how do I slow down password guessing on a Cisco router",
+   "how can I get a log entry every time the router's settings change"
+  ]
+ },
+ "cyber:labs/03-linux-hardening-lynis.md": {
+  "Lab 3: Harden a Linux VM with Lynis": [
+   "how do I check how secure my Linux machine is and get a score"
+  ],
+  "Steps": [
+   "what are easy first things to fix to make Linux safer",
+   "how do I turn off password login for SSH and use a key instead",
+   "how do I make Linux install security updates by itself"
+  ]
+ },
+ "cyber:labs/04-logs-and-brute-force.md": {
+  "Lab 4: Read login logs and catch a brute-force attack": [
+   "how can I see someone guessing passwords in my computer's logs"
+  ],
+  "Steps": [
+   "which log line shows that a password guesser finally got in",
+   "how do I automatically block an address after too many failed logins",
+   "count failed SSH logins from the last ten minutes"
+  ]
+ },
+ "cyber:labs/05-network-sensor-zeek-suricata.md": {
+  "Lab 5: Build a network sensor with Zeek and Suricata": [
+   "build something at home that watches my network and catches scans"
+  ],
+  "Setup": [
+   "why can't my monitoring machine see traffic between the other machines",
+   "how do I install Zeek on an ARM virtual machine"
+  ],
+  "Part A: Zeek": [
+   "how do I find out which computer made the most connections in a capture",
+   "turn a recording of network traffic into readable logs"
+  ],
+  "Part B: Suricata": [
+   "how do I write my own alert for when someone tries to connect to SSH",
+   "how do I test my intrusion rules on a saved capture before going live"
+  ]
+ },
+ "cyber:labs/06-detection-rules-sigma-yara.md": {
+  "Lab 6: Write your first detection rules (Sigma and YARA)": [
+   "how do I write my first rule that detects an attack"
+  ],
+  "Part A: a Sigma rule for SSH failures": [
+   "write one log alert that works in different security products",
+   "how do I convert a Sigma rule for Splunk or Elasticsearch"
+  ],
+  "Part B: a YARA rule for a safe test file": [
+   "how do I make a rule that finds a file by the text inside it",
+   "safe fake virus file for testing my antivirus rule"
+  ]
+ },
+ "cyber:labs/07-endpoint-visibility-wazuh-osquery.md": {
+  "Lab 7: Endpoint visibility with Wazuh and osquery": [
+   "free way to monitor what happens on my Linux computer and get alerts"
+  ],
+  "Setup": [
+   "how much memory does Wazuh need and does it run on ARM"
+  ],
+  "Steps": [
+   "get an alert when someone adds a new user or edits a system file",
+   "why did my file change take hours to show up in Wazuh",
+   "how can I ask my computer questions like which programs are listening",
+   "what does it look like when an attacker turns off the monitoring"
+  ]
+ },
+ "cyber:labs/08-adversary-emulation-atomic-red-team.md": {
+  "Lab 8: Test your defenses with Atomic Red Team": [
+   "how do I check if my alerts would really catch an attacker"
+  ],
+  "Safety first": [
+   "is it safe to run fake attacks on my own computer"
+  ],
+  "Setup": [
+   "can I run the attack tests without PowerShell"
+  ],
+  "Steps": [
+   "how do I pretend to be an attacker who adds a scheduled job",
+   "how do I clean up after running an attack test",
+   "how do I score which attacks my monitoring noticed"
+  ]
+ },
+ "cyber:labs/09-web-app-testing-juice-shop.md": {
+  "Lab 9: Hack a vulnerable web app you run yourself (OWASP Juice Shop)": [
+   "legal website I can hack on my own computer to learn"
+  ],
+  "Safety": [
+   "can other people reach the vulnerable practice site on my laptop"
+  ],
+  "Setup": [
+   "how do I start Juice Shop with Docker"
+  ],
+  "Steps": [
+   "how do I log in as admin without the password on a practice site",
+   "free scanner that checks a website for common holes"
+  ]
+ },
+ "cyber:labs/10-kev-patch-priorities.md": {
+  "Lab 10: Build a patch plan with KEV": [
+   "I have too many updates to install, how do I pick what to fix first"
+  ],
+  "Steps": [
+   "how do I list installed packages and see if hackers are using bugs in them",
+   "does being on the exploited list mean my version is vulnerable",
+   "how do I make a patch plan table"
+  ],
+  "Go deeper": [
+   "how do I sort my patches using the real government deadlines"
+  ]
+ },
+ "cyber:labs/11-tabletop-from-a-real-incident.md": {
+  "Lab 11: Run a tabletop exercise from a real incident": [
+   "practice handling a hacking emergency by just talking it through"
+  ],
+  "Steps": [
+   "can an AI run a pretend cyber emergency for me to practice on",
+   "what hard decisions come up during a ransomware attack"
+  ]
+ },
+ "cyber:labs/12-secrets-and-supply-chain.md": {
+  "Lab 12: Secrets and supply chain hygiene for your own repos": [
+   "how do I make sure my GitHub projects never leak passwords"
+  ],
+  "Part A: secrets": [
+   "how do I search my repo's whole history for leaked keys",
+   "stop me from committing a password by accident",
+   "I deleted the file with my key, so why is it still in the repo"
+  ],
+  "Part B: supply chain": [
+   "how do I check that an ISO I downloaded wasn't tampered with",
+   "how do I tell if I have the backdoored version of xz",
+   "where can I see a security score for an open source tool"
+  ]
+ },
+ "cyber:labs/13-build-break-fix-a-login.md": {
+  "Lab 13: Build a login, break it, fix it": [
+   "practice project where I break a badly built login and then repair it"
+  ],
+  "Why this lab": [
+   "an AI wrote my login page, what should I check first"
+  ],
+  "Part A: see it work, then see it fail": [
+   "why does typing a quote and two dashes in the username log me in"
+  ],
+  "Part B: fix it one hole at a time": [
+   "how long should I make people's passwords be",
+   "should my login say that the username doesn't exist",
+   "how many wrong password tries should I allow",
+   "is it bad to glue the username into my database query"
+  ],
+  "Part C: argue with the answer": [
+   "how do I test that my security checker actually notices problems"
+  ],
+  "Limits": [
+   "is a login I wrote myself good enough for real users",
+   "what is still missing after I fix all the obvious login bugs"
+  ],
+  "Check yourself": [
+   "why is SHA-256 a bad choice for storing passwords",
+   "what goes wrong if I lock an account after ten wrong tries"
+  ]
+ },
+ "cyber:labs/README.md": {
+  "Hands-on lab path": [
+   "free hands-on security lessons I can do at home on a Mac"
+  ],
+  "The path": [
+   "how long does each home security lab take and which are for beginners"
+  ],
+  "Suggested order": [
+   "what order should I do the security labs in",
+   "which labs together make a home security operations center"
+  ],
+  "Security+ V8 (SY0-801) domain map": [
+   "what topics are on the new Security+ exam"
+  ]
+ },
+ "cyber:labs/SAFETY.md": {
+  "The law, in one paragraph": [
+   "can I get in trouble for scanning a computer just to test",
+   "is it legal to hack something if I was only trying to learn"
+  ],
+  "Rules": [
+   "can I practice hacking on my school's network",
+   "is it ok to download real viruses for my lab",
+   "should I put my practice hacking site online so friends can see it"
+  ],
+  "If something goes wrong": [
+   "I accidentally scanned something that isn't mine, what do I do"
+  ]
+ },
+ "cyber:practice/README.md": {
+  "Practice platforms": [
+   "where can I legally practice hacking online",
+   "what hacking practice site should a total beginner start with"
+  ],
+  "The list": [
+   "free website to learn the Linux command line by playing levels",
+   "is there a cyber defense team competition for high schoolers",
+   "where can I practice investigating attacks like a security analyst",
+   "what happened to the picoCTF practice site",
+   "free course on hacking websites from the makers of Burp",
+   "winter holiday hacking game with a story"
+  ],
+  "Study resources for your certs": [
+   "free video course for Security+ and Network+",
+   "should I take the old Security+ test or wait for the new one",
+   "where do I get Cisco's free network simulator"
+  ],
+  "Rules that still apply": [
+   "can I post my solutions to hacking challenges online"
+  ]
+ },
+ "cyber:projects/README.md": {
+  "Cyber projects atlas": [
+   "what are the most interesting security research projects to learn from",
+   "is security moving from finding bugs to making them impossible"
+  ],
+  "Machines that find, fix or prevent bugs": [
+   "what kinds of projects use machines to find or prevent bugs"
+  ],
+  "Trust, crypto and platforms": [
+   "projects about trusting the code and chips you run"
+  ],
+  "Defending real systems": [
+   "projects about defending cloud accounts, networks and investigating break-ins"
+  ],
+  "Nine picks most students have never heard of": [
+   "cool security projects most students have never heard of",
+   "can you prove two objects match without learning what's inside",
+   "how was a whole Linux system rebuilt from a few hundred bytes"
+  ]
+ },
+ "cyber:projects/ai-for-cyber.md": {
+  "AI for cyber defense": [
+   "AI systems that find and fix security bugs with no human"
+  ],
+  "Buttercup, the second place AIxCC cyber reasoning system you can run on one machine": [
+   "can I run my own AI bug finder on one computer",
+   "how does an AI check that its fix didn't break the program"
+  ],
+  "DARPA AI Cyber Challenge (AIxCC) and its seven open source cyber reasoning systems": [
+   "contest where AI had to find and patch bugs in real code by itself",
+   "how much did it cost for AI to fix a bug in the DARPA contest",
+   "did the winner have the smartest AI or just the most reliable system"
+  ],
+  "DARPA Cyber Grand Challenge (2016) and its Challenge Binaries": [
+   "the first hacking tournament with only machines playing",
+   "practice programs with known holes for testing bug finding tools"
+  ]
+ },
+ "cyber:projects/ai-security.md": {
+  "garak (LLM vulnerability scanner for your own models)": [
+   "how do I test my own chatbot for weaknesses",
+   "scanner that tries to trick a language model into leaking data",
+   "how do you decide if a chatbot's answer counts as a failure"
+  ]
+ },
+ "cyber:projects/binary-analysis.md": {
+  "angr (binary analysis and symbolic execution framework)": [
+   "find what input reaches a certain line in a compiled program",
+   "Python tool for taking apart programs when I don't have the source",
+   "why does exploring every path through a program get so slow"
+  ]
+ },
+ "cyber:projects/cloud-and-identity.md": {
+  "Cloud and identity": [
+   "free ways to check cloud account security settings"
+  ],
+  "ScubaGear and the SCuBA baselines: Microsoft 365 security written as policy code": [
+   "how do I check if my school's or company's Microsoft 365 is set up safely",
+   "turn written security rules into a test that can run automatically",
+   "is there a free checker like that for Google Workspace too",
+   "are most cloud break-ins caused by bad settings or fancy hacking"
+  ]
+ },
+ "cyber:projects/cryptography-and-protocols.md": {
+  "Cryptography and protocols": [
+   "projects that keep encryption honest and tested"
+  ],
+  "Certificate Transparency (public logs of every web certificate)": [
+   "could someone make a fake certificate for my website without me knowing",
+   "public list of every website certificate ever issued",
+   "how do you prove a log was only added to and never changed"
+  ],
+  "WireGuard (small, formally verified VPN protocol)": [
+   "why is a tiny VPN safer than a big complicated one",
+   "VPN that doesn't answer strangers so scanners can't see it",
+   "why does WireGuard not let you choose the encryption type"
+  ],
+  "Project Wycheproof (test vectors that catch crypto library bugs)": [
+   "how do I test that an encryption library was coded correctly",
+   "if the math is unbreakable why do encryption programs still get hacked",
+   "ready-made tests based on famous attacks on encryption"
+  ]
+ },
+ "cyber:projects/cryptography.md": {
+  "Cryptography programs": [
+   "what is the government doing about future quantum computers breaking encryption"
+  ],
+  "NIST post-quantum cryptography standards (FIPS 203, 204, 205)": [
+   "will quantum computers break the encryption my bank uses",
+   "who picked the new quantum safe encryption and how",
+   "what are ML-KEM and ML-DSA for"
+  ],
+  "Open Quantum Safe (liboqs): try post-quantum crypto in real code": [
+   "can I try quantum resistant encryption in Python right now",
+   "are quantum safe keys bigger than normal ones",
+   "is the open quantum safe library ready for real secrets"
+  ],
+  "A zero-knowledge proof made of neutrons": [
+   "how can inspectors check a warhead is real without seeing its design",
+   "prove something is true without giving away the secret"
+  ]
+ },
+ "cyber:projects/deception-and-ranges.md": {
+  "NSA Codebreaker Challenge: a months-long, mission-style reverse engineering challenge for U.S. students": [
+   "months long spy agency puzzle contest for students",
+   "can high school students do the NSA challenge and what do you win",
+   "real looking investigation challenge instead of quick hacking puzzles"
+  ]
+ },
+ "cyber:projects/forensics-and-dfir.md": {
+  "Forensics and incident response": [
+   "free tools for figuring out what happened on a hacked computer"
+  ],
+  "Plaso / log2timeline (super timelines for forensics)": [
+   "put every timestamp on a computer into one timeline after a break-in",
+   "how do investigators work out the order of what a hacker did"
+  ],
+  "Volatility 3 (memory forensics framework)": [
+   "see what programs were running from a copy of a computer's memory",
+   "find malware that hides itself from the task manager",
+   "does Volatility still work on Mac memory"
+  ]
+ },
+ "cyber:projects/formal-methods-and-secure-by-construction.md": {
+  "Formal methods and secure by construction": [
+   "can you prove with math that software has no certain kinds of bugs"
+  ],
+  "SELinux, the NSA research project that ships in Android and most Linux servers": [
+   "who made the Linux security feature that everyone turns off",
+   "how does Android keep even a root program boxed in",
+   "what is the difference between the owner deciding access and the system deciding"
+  ],
+  "DARPA HACMS and seL4: the helicopter hackers could not break": [
+   "the helicopter that hackers could not take over even with a head start",
+   "how do you secure an old system without rewriting all of it",
+   "was everything in the unhackable helicopter really mathematically proven"
+  ],
+  "DARPA SafeDocs: making file formats like PDF safe to parse": [
+   "why is it so dangerous to open a PDF",
+   "how can unclear file format rules cause security holes",
+   "generate a file reader automatically so it has fewer mistakes"
+  ],
+  "DARPA TRACTOR: Translating All C to Rust, with a public test corpus from MIT Lincoln Laboratory": [
+   "can a computer turn all our old C code into Rust",
+   "how do you fairly test an AI that converts code from one language to another"
+  ]
+ },
+ "cyber:projects/fuzzing-and-bug-finding.md": {
+  "Fuzzing and bug finding": [
+   "how do you find crashes by throwing random junk at a program"
+  ],
+  "AFL++ (community-maintained coverage-guided fuzzer)": [
+   "which free tool do I use to feed random input to my C program",
+   "can I test a program for crashes when I don't have its source",
+   "why do random inputs get stuck on checks for a special number"
+  ],
+  "CodeQL (query code like a database to find bug variants)": [
+   "search a whole codebase for every place with the same kind of bug",
+   "is CodeQL free to use on my own projects",
+   "ask questions about code like it is a database"
+  ],
+  "OSS-Fuzz and ClusterFuzz (continuous fuzzing for open source)": [
+   "does anyone test open source software for crashes all day for free",
+   "how many bugs has Google's nonstop testing found",
+   "how long do maintainers get to fix a bug before it goes public"
+  ],
+  "syzkaller and syzbot (kernel fuzzing with a public bug dashboard)": [
+   "how do people find bugs in the Linux kernel automatically",
+   "public list of Linux kernel crashes I can read through",
+   "do bug reports with steps to reproduce get fixed faster"
+  ]
+ },
+ "cyber:projects/government-practice-guides.md": {
+  "Government practice guides": [
+   "short official checklists for securing a small organization"
+  ],
+  "Australia's Essential Eight: eight controls with a maturity ladder": [
+   "if a small business can only do eight security things, which ones",
+   "what do the Essential Eight maturity levels mean"
+  ],
+  "NIST SP 1800-35: 19 real zero trust architectures built in a lab": [
+   "what does zero trust look like when somebody really builds it",
+   "examples of zero trust setups with configs and test results",
+   "can I just buy a zero trust product"
+  ]
+ },
+ "cyber:projects/honeypots-and-deception.md": {
+  "Honeypots and deception": [
+   "fake computer systems that waste a hacker's time"
+  ],
+  "Cowrie (SSH and Telnet honeypot)": [
+   "set up a fake server to watch what hackers type",
+   "record everything an intruder does without letting them reach anything real",
+   "what do automated password guessing bots do once they get in"
+  ]
+ },
+ "cyber:projects/learning-challenges.md": {
+  "Learning challenges and books": [
+   "free book and contest archive for learning deep security skills"
+  ],
+  "The Fuzzing Book (free interactive textbook on automated testing)": [
+   "free interactive book where I build my own bug finder in Python",
+   "learn how random testing works by coding it from scratch"
+  ],
+  "Flare-On Challenge (reverse engineering contest archive)": [
+   "old reverse engineering puzzles with official answers",
+   "is the Flare-On contest still happening"
+  ]
+ },
+ "cyber:projects/network-defense-platforms.md": {
+  "Network defense platforms and evaluations": [
+   "how are security products tested in public"
+  ],
+  "MITRE ATT&CK Evaluations: public, unranked tests of security products against emulated adversaries": [
+   "which antivirus company is best at catching real attackers",
+   "does a product that claims 100 percent detection really catch everything",
+   "why doesn't MITRE rank the security products it tests"
+  ]
+ },
+ "cyber:projects/reverse-engineering.md": {
+  "Reverse engineering and analyst tools": [
+   "free analyst tools made by spy agencies"
+  ],
+  "CyberChef, GCHQ's 'Cyber Swiss Army Knife' in a browser tab": [
+   "I found a weird scrambled string, how do I decode it",
+   "website for converting base64, hex and other codes",
+   "is encoding the same thing as encryption"
+  ],
+  "Ghidra, the NSA's open source reverse engineering suite": [
+   "free program for turning an app back into readable code",
+   "how can one tool understand programs for many different processors",
+   "why would the NSA give away its reverse engineering tool"
+  ]
+ },
+ "cyber:projects/secure-platforms-and-hardware.md": {
+  "Secure platforms and hardware": [
+   "operating systems and chips built to keep things apart"
+  ],
+  "Chromium Site Isolation and security architecture": [
+   "can one website read data from another tab in my browser",
+   "why does Chrome use so many separate processes"
+  ],
+  "Qubes OS (security by compartmentalization)": [
+   "operating system that keeps my banking separate from sketchy browsing",
+   "does Qubes work on an Apple Silicon Mac",
+   "what if I just assume my apps will get hacked"
+  ],
+  "CHERI and Morello (capability hardware for memory safety)": [
+   "can the processor itself stop programs from reading memory they shouldn't",
+   "do we have to rewrite all C code to stop memory bugs",
+   "how can I try CHERI without buying special hardware"
+  ]
+ },
+ "cyber:projects/supply-chain-and-trust.md": {
+  "Supply chain and trust": [
+   "how do I know the program I run was really built from its code"
+  ],
+  "Reproducible Builds": [
+   "why do I get a different file every time I compile the same code",
+   "how can people check that a download matches the public source"
+  ],
+  "Sigstore (keyless code signing with a public transparency log)": [
+   "sign my releases without keeping a secret key safe for years",
+   "what is a public log of signatures good for"
+  ],
+  "Bootstrappable Builds and the full-source bootstrap (live-bootstrap, stage0)": [
+   "could the compiler itself be hiding a backdoor",
+   "how do you build a computer system from almost nothing you have to trust"
+  ],
+  "The Update Framework (TUF) and Uptane": [
+   "how do I build an app updater that is safe if a signing key gets stolen",
+   "can a hacker send me an old version that is still correctly signed",
+   "how do cars get software updates over the air safely"
+  ]
+ },
+ "cyber:projects/threat-intel.md": {
+  "Threat intelligence sharing": [
+   "how do defenders share clues about attackers with each other"
+  ],
+  "MISP (open threat intelligence sharing platform)": [
+   "free platform for sharing bad addresses and file hashes with other companies",
+   "how do I avoid blocking a big cloud provider because of a bad clue",
+   "how do organizations decide who can see shared threat information"
+  ]
+ },
+ "cyber:real-world/README.md": {
+  "Real world layer: where this work happens at ORNL and Y-12": [
+   "what is the difference between cyber work at ORNL and at Y-12"
+  ],
+  "Topic by topic": [
+   "how does my home lab practice match real jobs in Oak Ridge",
+   "where does car hacking research happen near me in Tennessee"
+  ],
+  "A project that bridges both repos": [
+   "portfolio project that mixes a home monitoring setup with car network data"
+  ]
+ },
+ "cyber:research/README.md": {
+  "Research and talks worth your time": [
+   "what security stuff should I read or watch every month to get ahead"
+  ],
+  "1. Frameworks and guides (the rulebooks)": [
+   "which official security documents should a beginner read first",
+   "free checklist for stopping ransomware before it hits",
+   "list of the ten most common website security risks",
+   "how should I plan a professional security test"
+  ],
+  "2. Threat knowledge bases": [
+   "where can I look up how attackers work and how to defend against them",
+   "website that lists security holes and how likely they are to be used"
+  ],
+  "3. Yearly reports": [
+   "which yearly reports show how companies got hacked"
+  ],
+  "4. Conference talks (free recordings)": [
+   "where can I watch free hacker conference talks",
+   "which conference talks are friendly for beginners"
+  ],
+  "5. Research feeds": [
+   "good blogs and feeds for following new security research"
+  ],
+  "6. Supply chain and DevSecOps (for someone who builds with AI agents)": [
+   "security resources for someone who builds software with AI agents"
+  ]
+ },
+ "cyber:research/findings/discovery.md": {
+  "The short version": [
+   "how do I start learning a brand new security topic without getting lost",
+   "do stars on GitHub mean a project is good"
+  ],
+  "USENIX Security": [
+   "are top security research papers free to download"
+  ],
+  "NDSS": [
+   "which conference has free papers and talk videos about internet security"
+  ],
+  "IEEE S&P (Oakland)": [
+   "how do I legally read a paper that is behind a paywall"
+  ],
+  "ACM CCS": [
+   "is the ACM library free to read now"
+  ],
+  "One tool to search all four": [
+   "search the titles from all the big security conferences at once"
+  ],
+  "2. SoK papers (your starting maps)": [
+   "is there a type of paper that sums up a whole field",
+   "what is an SoK paper and how do I read one"
+  ],
+  "3. Artifact-evaluated papers (research with runnable code)": [
+   "how do I know if a paper's code really works",
+   "find research papers that come with code I can run",
+   "what do the badges on security papers mean"
+  ],
+  "DEF CON media server": [
+   "where are all the old DEF CON videos and slides"
+  ],
+  "CCC media (Chaos Computer Club)": [
+   "free recordings of big European hacker events"
+  ],
+  "OSTI.gov": [
+   "where do I search for reports written by national labs",
+   "how do I hide search results that have no full text to read"
+  ],
+  "DOE CODE": [
+   "find software paid for by the Department of Energy"
+  ],
+  "6. GitHub search that finds good projects": [
+   "how do I find GitHub projects that are still being worked on",
+   "how can I find open source projects with easy first issues",
+   "check an open source project's security grade without installing anything"
+  ],
+  "7. Curated lists": [
+   "can I trust those awesome lists on GitHub"
+  ],
+  "8. Newsletters and feeds": [
+   "one short weekly email to keep up with security news"
+  ],
+  "9. Checking if a paper matters": [
+   "how can I tell whether a research paper matters to other scientists"
+  ],
+  "Quality signals (proposed bar for the atlas)": [
+   "checklist for deciding if a tool or paper is worth my time"
+  ],
+  "Red flags (likely noise)": [
+   "warning signs that a security article or repo is junk",
+   "how do I spot AI written tutorials with made up sources"
+  ]
+ },
+ "cyber:research/findings/government.md": {
+  "The short answer": [
+   "what are the best free security tools made by the government",
+   "is Logging Made Easy still worth using"
+  ],
+  "Start here: the top 5": [
+   "which five government security tools should I try first"
+  ],
+  "1. macOS Security Compliance Project (mSCP)": [
+   "how do I check my own Mac against official security rules",
+   "is there a government script that audits macOS settings"
+  ],
+  "2. SARD and the Juliet test suites": [
+   "where can I get code with known bugs to practice finding them",
+   "how do I test if my code scanner really catches bugs"
+  ],
+  "3. NCCoE practice guides (SP 1800 series)": [
+   "step by step guides where the government builds a secure network",
+   "can I copy the government's example security builds at home"
+  ],
+  "Also from NIST (honorable mentions)": [
+   "government tool for testing if an AI system can be trusted"
+  ],
+  "4. Ghidra, with its hidden class": [
+   "is there a free course for learning reverse engineering from zero",
+   "does Ghidra run on an M1 Mac"
+  ],
+  "5. ELITEWOLF": [
+   "free alert rules for factory and power plant equipment"
+  ],
+  "6. ICSNPP (industrial protocol parsers for Zeek)": [
+   "sample recordings of factory network traffic to practice with",
+   "how do I make Zeek understand power plant and factory machines"
+  ],
+  "7. Malcolm": [
+   "all in one network monitoring kit that runs on Apple silicon",
+   "how much RAM do I need to run Malcolm"
+  ],
+  "8. Decider": [
+   "tool that asks me questions to figure out which attack technique was used"
+  ],
+  "9. Eviction Strategies Tool (Playbook-NG)": [
+   "I found a hacker in the network, how do I plan kicking them out",
+   "free tool that builds a cleanup plan after an attack"
+  ],
+  "10. Vulnrichment": [
+   "how does the government decide which new bugs are urgent"
+  ],
+  "Also from CISA": [
+   "which old CISA tools are dead and should be skipped"
+  ],
+  "11. AIxCC: the open AI bug-finding systems": [
+   "which AI bug finding systems from the DARPA contest are open source",
+   "who won the contest where AI patched bugs"
+  ],
+  "12. Buttercup (standalone) and SHERPA": [
+   "can I run a bug fixing AI on my laptop and what will it cost",
+   "use AI to write the test code that feeds random data into a program"
+  ],
+  "13. SSVC (vulnerability decisions)": [
+   "how do I decide how fast a security bug really needs fixing",
+   "why isn't a 9.8 severity score enough to make a plan"
+  ],
+  "14. Kaiju (Ghidra add-on)": [
+   "how can you tell that two programs share the same code"
+  ],
+  "15. GHOSTS (fake users for your lab)": [
+   "make my practice network look like real people are using it",
+   "how hard is it to spot a hacker in normal office traffic"
+  ],
+  "16. SiLK and YAF (network flow tools)": [
+   "how do huge networks watch traffic without saving every packet"
+  ],
+  "17. Attack Flow": [
+   "draw an attack as a chain of steps",
+   "free online tool for making a picture of how a hack happened"
+  ],
+  "18. Summiting the Pyramid": [
+   "how do I write alerts that attackers can't easily dodge",
+   "why is matching on a file name a weak way to catch malware"
+  ],
+  "19. Top ATT&CK Techniques": [
+   "which attacker tricks should I defend against first",
+   "top ten techniques used in ransomware attacks"
+  ],
+  "20. Adversary Emulation Library": [
+   "step by step plans that copy what real hacking groups did",
+   "is it safe to run real attacker behavior in my lab"
+  ],
+  "Also from CTID": [
+   "which security controls stop which attacker techniques"
+  ],
+  "21. CyberChef (GCHQ, UK)": [
+   "tool in the browser for unscrambling data in small steps",
+   "practice encoding a sentence and then undoing it"
+  ],
+  "22. Assemblyline 4 (Canadian Centre for Cyber Security)": [
+   "how can a team check huge numbers of suspicious files automatically"
+  ],
+  "Best 5 for a deep \"project reading\"": [
+   "which security projects are worth reading deeply from start to finish"
+  ]
+ },
+ "cyber:research/findings/researchers.md": {
+  "The short answer": [
+   "which security companies write the best stuff to learn from"
+  ],
+  "The DFIR Report": [
+   "real stories of a break-in from first login to the end",
+   "where can I read a full timeline of an actual ransomware intrusion"
+  ],
+  "Red Canary (now part of Zscaler)": [
+   "yearly report on the most common threats and how to detect them"
+  ],
+  "Elastic Security Labs": [
+   "where can I read detection rules that professionals wrote"
+  ],
+  "Cisco Talos": [
+   "free weekly newsletter about security threats for beginners"
+  ],
+  "Huntress": [
+   "stories from a security operations center about real customer attacks"
+  ],
+  "Unit 42 (Palo Alto Networks)": [
+   "who writes quick briefings when a big new vulnerability drops"
+  ],
+  "Google Threat Intelligence Group and Mandiant": [
+   "long reports about government backed hacking campaigns",
+   "ready made Windows machine setup for taking apart malware"
+  ],
+  "Kaspersky GReAT (Securelist)": [
+   "quarterly statistics about malware and ransomware"
+  ],
+  "ESET Research": [
+   "where can I get lists of clues from malware investigations"
+  ],
+  "Trail of Bits": [
+   "can I read real security reviews done for paying clients",
+   "free handbook on testing code for security problems"
+  ],
+  "SpecterOps": [
+   "who researches attacks on company Windows logins and Azure"
+  ],
+  "PortSwigger Research": [
+   "yearly list of the best new ways to hack websites"
+  ],
+  "watchTowr Labs": [
+   "funny detailed write-ups of bugs in VPNs and firewalls"
+  ],
+  "Google Project Zero": [
+   "deep research on bugs that hackers were already using in phones and browsers"
+  ],
+  "Objective-See Foundation": [
+   "do Macs get malware and how does it stay hidden",
+   "free tools to protect my Mac from malware",
+   "free book about how Mac malware works"
+  ],
+  "Citizen Lab (University of Toronto)": [
+   "who investigates spyware used against journalists and activists"
+  ],
+  "Community projects worth knowing": [
+   "where do people share detection rules with each other"
+  ],
+  "Suggested reading plan": [
+   "what should I read after each home lab"
+  ]
+ },
+ "cyber:research/findings/universities.md": {
+  "The short answer": [
+   "best free college security labs that work on an Apple Silicon Mac"
+  ],
+  "What v1 already covers, and the gap": [
+   "what do home security labs usually leave out that college classes teach"
+  ],
+  "Safety notes before you start": [
+   "should I post my answers to college security homework online"
+  ],
+  "Quick table": [
+   "compare free university security courses by level and whether they need an account"
+  ],
+  "1. SEED Labs (Syracuse University)": [
+   "hands-on labs for attacks like ARP spoofing and SQL injection from a university",
+   "which SEED labs don't work on an M1 Mac",
+   "how long does one SEED lab take"
+  ],
+  "2. SEED Internet Emulator (Syracuse)": [
+   "build a tiny fake internet on my own computer",
+   "how does traffic find its way across the internet and how can that break"
+  ],
+  "3. pwn.college (Arizona State University)": [
+   "free hacking course that runs entirely in my browser",
+   "which hacking course gives you belts like karate",
+   "learn Linux and assembly from zero with hands-on challenges"
+  ],
+  "4. The CTF Primer (Carnegie Mellon CyLab)": [
+   "free online book for beginners before trying hacking puzzles",
+   "I keep getting stuck on beginner hacking puzzles, what should I read"
+  ],
+  "5. Berkeley CS 161 online textbook": [
+   "free textbook that explains why memory bugs happen",
+   "what does a college intro security class cover"
+  ],
+  "6. Berkeley CS 161 Project 1 (memory safety)": [
+   "practice memory bugs on an M1 Mac even though it's slow"
+  ],
+  "7. Stanford CS 155 projects (Spring 2026)": [
+   "class project where I attack a web app and then fix it",
+   "write my own program that detects network scans"
+  ],
+  "8. Stanford CS 253 Web Security (Fall 2021)": [
+   "free course about how browsers and websites get attacked"
+  ],
+  "9. MIT 6.858 Computer Systems Security (OpenCourseWare, 2014)": [
+   "free lectures on designing computer systems to be secure"
+  ],
+  "10. MIT 6.5660 labs (2023)": [
+   "MIT security class labs, will they run on my Mac"
+  ],
+  "11. Georgia Tech CS 6265 tutorials": [
+   "organized free tutorials for learning to break compiled programs"
+  ],
+  "12. CMU Bomb Lab and Attack Lab (CS:APP)": [
+   "the game where you defuse a bomb by reading assembly"
+  ],
+  "13. RPI Modern Binary Exploitation (2015)": [
+   "student made course on exploiting programs with slides and a practice machine"
+  ],
+  "14. University of Helsinki Cyber Security Base": [
+   "free online course that teaches writing secure web software",
+   "when does the Helsinki security course start in 2027"
+  ],
+  "15. UIUC SIGPwny meeting slides": [
+   "short friendly slides from a college hacking club"
+  ],
+  "16. angr (research tool)": [
+   "free Python tool from universities that finds paths through a program"
+  ],
+  "Suggested order for you": [
+   "what order should I take the free college security courses in"
+  ]
+ },
+ "cyber:sources/README.md": {
+  "Where good cyber knowledge lives (and how to find more)": [
+   "where do people who really defend systems publish their work"
+  ],
+  "1. U.S. national laboratories": [
+   "cyber competitions run by the Department of Energy for students"
+  ],
+  "2. Government agencies": [
+   "which government agencies post free security code on GitHub",
+   "where do I find the official list of cyber job roles",
+   "is my high school email good enough for the NSA challenge"
+  ],
+  "3. FFRDCs and university institutes": [
+   "what are those research centers between government and universities"
+  ],
+  "4. University courses you can take for free": [
+   "which free university security course should I do after basic labs",
+   "free encyclopedia of everything in cyber security"
+  ],
+  "5. Research papers and artifacts": [
+   "how do I get from a cool paper to code I can run"
+  ],
+  "6. Practitioner research teams (blogs worth following)": [
+   "which security blogs by companies are worth following"
+  ],
+  "7. Future paths (after high school)": [
+   "scholarship that pays for a cyber degree if I work for the government",
+   "how do I pick a college that is good for cyber security"
+  ],
+  "How to find lesser-known projects yourself": [
+   "how do I find great security projects nobody talks about",
+   "how do I look through an organization's code on GitHub for hidden gems"
+  ],
+  "How to judge a source in five minutes": [
+   "how do I quickly tell whether a security tool is trustworthy",
+   "is it fine to use a project that has been archived"
+  ]
+ },
+ "cyber:studies/README.md": {
+  "Studies: we ran it and measured something": [
+   "examples of testing a security question with real data"
+  ],
+  "What a study needs": [
+   "how do I set up a small study that other people can repeat"
+  ]
+ },
+ "cyber:studies/bod-26-04-ssvc/README.md": {
+  "Study: how CISA's public data sets federal patch deadlines (BOD 26-04)": [
+   "how does the government set the deadline for patching a bug",
+   "which matters more for patching, being online or being actively attacked"
+  ],
+  "Background in plain words": [
+   "what four questions decide how fast a federal agency must patch",
+   "what does it mean when an attack is automatable"
+  ],
+  "What we pinned": [
+   "which exact versions of the government data did the patch deadline study use"
+  ],
+  "Predictions (written before the run)": [
+   "what did they guess would happen before testing the patch deadline rules"
+  ],
+  "How to run it": [
+   "how do I rerun the patch deadline study on my own Mac"
+  ],
+  "Results": [
+   "how much sooner must a bug be fixed if the machine faces the internet",
+   "did the government go back and score really old vulnerabilities",
+   "how often does the free patch deadline table match the official one"
+  ],
+  "What this teaches": [
+   "do I have to patch everything right away or can some wait",
+   "what is the hardest part of deciding what to patch"
+  ],
+  "Limits": [
+   "do the federal patch deadlines apply to me at home"
+  ]
+ },
+ "cyber:techniques/README.md": {
+  "Technique to defense map": [
+   "for each common attack, how do I stop it and how do I spot it",
+   "what happened to the Defense Evasion category in ATT&CK"
+  ],
+  "The map": [
+   "what logs show that someone is trying lots of passwords",
+   "how do hackers hide their commands inside normal web traffic",
+   "how do I notice when someone turns off my antivirus or logging",
+   "signs that ransomware has started locking files",
+   "how do attackers keep access after a reboot",
+   "someone logged in with a stolen password, how would I notice"
+  ],
+  "Where to go deeper": [
+   "where can I download the whole ATT&CK list for a script"
+  ]
+ },
+ "cyber:techniques/kev.md": {
+  "Using the KEV list to decide what to patch first": [
+   "which updates should I install first if I only have time for a few"
+  ],
+  "What KEV is": [
+   "official list of bugs hackers are using right now",
+   "do government agencies have to fix bugs by a certain date"
+  ],
+  "What the numbers looked like when we checked (2026-11-22)": [
+   "which companies have the most bugs on the exploited list",
+   "how many known exploited bugs are used in ransomware"
+  ],
+  "Why it matters right now": [
+   "do hackers get in more with stolen passwords or unpatched bugs",
+   "how long does it take companies to fix bugs hackers are using"
+  ],
+  "Three free signals to combine": [
+   "what is the difference between KEV, EPSS and CVSS"
+  ],
+  "Try it": [
+   "command to list exploited bugs for just Cisco"
+  ]
+ },
+ "cyber:techniques/most-used.md": {
+  "Fifteen more techniques attackers really use": [
+   "which attack techniques do the most hacking groups use"
+  ],
+  "T1204 User Execution": [
+   "a website told me to paste a command to fix something, is that an attack",
+   "how do hackers get people to run malware themselves"
+  ],
+  "T1027 Obfuscated Files or Information": [
+   "why would a hacker scramble the code in a file",
+   "how do I spot long encoded text hidden in a file"
+  ],
+  "T1036 Masquerading": [
+   "malware that pretends to be a normal Windows program",
+   "is a file called invoice.pdf.exe dangerous"
+  ],
+  "T1560 Archive Collected Data": [
+   "why do hackers zip up files before stealing them",
+   "get an alert when a new zip file shows up in a folder"
+  ],
+  "T1070 Indicator Removal": [
+   "what if the hacker deletes the logs to cover their tracks",
+   "how do I notice that a log was cleared"
+  ],
+  "T1218 System Binary Proxy Execution": [
+   "hackers using programs that already came with the computer"
+  ],
+  "T1005 Data from Local System": [
+   "how do I see which user or program opened a certain file on Linux",
+   "one program is opening tons of documents quickly, is that bad"
+  ],
+  "T1047 Windows Management Instrumentation": [
+   "how do attackers run commands on another Windows computer using built-in tools"
+  ],
+  "T1090 Proxy": [
+   "how do hackers hide where their traffic comes from",
+   "could my computer be passing along traffic for someone else"
+  ],
+  "T1203 Exploitation for Client Execution": [
+   "can just opening a document hack my computer",
+   "why would my PDF reader start a command shell"
+  ],
+  "T1574 Hijack Execution Flow": [
+   "how can a trusted program end up loading bad code",
+   "check whether other users can write to folders my programs load from"
+  ],
+  "T1555 Credentials from Password Stores": [
+   "is it safe to save passwords in my browser",
+   "how does malware steal the passwords saved in Chrome"
+  ],
+  "T1102 Web Service": [
+   "can malware get its orders from a normal site like a cloud drive",
+   "how do I find out which websites my server is contacting"
+  ],
+  "T1505 Server Software Component": [
+   "hidden page left on a web server so the hacker can come back",
+   "how do I notice new files in my website folder"
+  ],
+  "T1189 Drive-by Compromise": [
+   "can I get hacked just by visiting a website",
+   "why should my browser update itself automatically"
+  ],
+  "The \"look around\" commands": [
+   "what does a hacker do in the first minute after getting in",
+   "can you block commands like whoami to stop attackers"
+  ]
+ },
+ "cyber:tools/README.md": {
+  "Tools catalog": [
+   "which free security tools actually run on an Apple Silicon Mac"
+  ],
+  "Start with these five": [
+   "which five security tools should I install first"
+  ],
+  "Full catalog": [
+   "does Security Onion work on a Mac with an M chip",
+   "free tool that lets me ask my computer questions with SQL",
+   "which tool finds passwords left in code and checks if they still work",
+   "free scanner that looks for known holes on my lab machines",
+   "is YARA still being updated or is there a replacement"
+  ],
+  "A note on licenses": [
+   "can I use these security tools in something I sell",
+   "is the Elastic license really open source"
+  ],
+  "The golden rule": [
+   "can the same security tools be used to do harm"
+  ]
+ }
+}

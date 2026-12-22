@@ -1,0 +1,97 @@
+{
+ "slsa:spec/about.md": {
+  "What is SLSA?": [
+   "what is that salsa thing people mention for safer software builds"
+  ],
+  "SLSA in layperson's terms": [
+   "is there something like a food safety label for software"
+  ],
+  "Why SLSA is needed": [
+   "how did hackers get into so many companies through one software update"
+  ],
+  "What SLSA doesn't cover": [
+   "if a package has a good build rating does that mean its code is safe"
+  ]
+ },
+ "slsa:spec/build-track-basics.md": {
+  "Build L1: Provenance exists": [
+   "what's the easiest first step to show how my package was built"
+  ],
+  "Build L2: Hosted build platform": [
+   "why should I build releases on a hosted service and not my laptop"
+  ],
+  "Build L3: Hardened builds": [
+   "what makes a build system really hard to tamper with"
+  ]
+ },
+ "slsa:spec/build-provenance.md": {
+  "Purpose": [
+   "what is the record that says where and how a program was built"
+  ]
+ },
+ "slsa:spec/dependency-track.md": {
+  "Mode 2: Trusted distribution channel": [
+   "is it enough to trust a package because it comes from our own registry"
+  ],
+  "Levels": [
+   "how can a team measure how carefully it brings in other people's packages"
+  ]
+ },
+ "slsa:spec/faq.md": {
+  "Q: What about reproducible builds?": [
+   "does building the same code twice have to give the exact same file"
+  ],
+  "Q: How does SLSA and SLSA Provenance relate to SBOM?": [
+   "is a list of ingredients the same as proof of how software was built"
+  ],
+  "Q: How to SLSA with a self-hosted runner": [
+   "can I use my own build machine and still make trustworthy releases"
+  ],
+  "Q: Why is SLSA not transitive?": [
+   "does a package's safety level also cover the packages it depends on"
+  ]
+ },
+ "slsa:spec/principles.md": {
+  "Trust code, not individuals": [
+   "should I trust a release because I trust the person who uploaded it"
+  ],
+  "Support anonymous and pseudonymous contributions": [
+   "do open source contributors have to give their real name for this"
+  ]
+ },
+ "slsa:spec/source-requirements.md": {
+  "Level 4: Two-party review": [
+   "why would a project need two people to approve every change"
+  ],
+  "Level 2: History & Provenance": [
+   "how do I make sure nobody rewrites my project's git history"
+  ]
+ },
+ "slsa:spec/threats-overview.md": {
+  "Real-world examples": [
+   "what are real cases where hackers poisoned software before it shipped"
+  ]
+ },
+ "slsa:spec/threats.md": {
+  "(B1) Submit change without review": [
+   "what if one developer pushes bad code without anyone checking it"
+  ],
+  "(E) Build process": [
+   "could the build server slip something bad into my app"
+  ],
+  "(F) Artifact publication": [
+   "someone uploaded a package that doesn't match the code on GitHub"
+  ],
+  "(H) Package selection": [
+   "how do attackers trick people into installing the wrong package"
+  ],
+  "(D) External build parameters": [
+   "could a release be built from a secret branch instead of the real one"
+  ]
+ },
+ "slsa:spec/verifying-artifacts.md": {
+  "How to verify": [
+   "how do I check that a download was really built by the project"
+  ]
+ }
+}

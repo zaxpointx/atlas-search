@@ -1,0 +1,179 @@
+{
+ "system-design-primer:README.md": {
+  "How to approach a system design interview question": [
+   "I have a big design interview question and no idea where to even start answering it"
+  ],
+  "Performance vs scalability": [
+   "my app is fast for one person but crawls when lots of people use it, are those different problems"
+  ],
+  "Latency vs throughput": [
+   "what is the difference between how long one request takes and how many you handle at once"
+  ],
+  "CAP theorem": [
+   "why can't my database copies always agree and also always answer when the network breaks"
+  ],
+  "Weak consistency": [
+   "is it ok if a video call or game just skips data it missed instead of catching up"
+  ],
+  "Eventual consistency": [
+   "I saved something and a second later the page still shows the old value, is that normal"
+  ],
+  "Strong consistency": [
+   "when do I need every reader to see the newest write immediately, like with money"
+  ],
+  "Active-passive": [
+   "how does a standby server know the main one died and take over its address"
+  ],
+  "Availability in numbers": [
+   "how much downtime per year does 99.9 percent uptime actually allow"
+  ],
+  "In sequence": [
+   "if my site depends on two services that are each 99.9 percent up what is the total"
+  ],
+  "Domain name system": [
+   "what actually happens to turn a website name into the address of a server"
+  ],
+  "Content delivery network": [
+   "my users overseas get slow images, how do I serve files from somewhere closer to them"
+  ],
+  "Pull CDNs": [
+   "should the edge servers grab my files the first time someone asks or should I upload them first"
+  ],
+  "Load balancer": [
+   "how do I spread visitors over several servers so no single one gets buried"
+  ],
+  "Horizontal scaling": [
+   "is it better to buy one huge server or add several cheap ones"
+  ],
+  "Disadvantage(s): horizontal scaling": [
+   "people get logged out randomly after I added a second web server, where should logins be stored"
+  ],
+  "Load balancer vs reverse proxy": [
+   "do I need something in front of my app if I only have one server"
+  ],
+  "Master-slave replication": [
+   "my site is mostly reads, can I send reads to copies of the database and writes to one"
+  ],
+  "Disadvantage(s): master-slave replication": [
+   "can I lose data if the main database dies before the copies catch up"
+  ],
+  "Federation": [
+   "can I split users, products and forums into their own separate databases"
+  ],
+  "Sharding": [
+   "one database can't hold all my users anymore, how do I spread the rows across several machines"
+  ],
+  "Disadvantage(s): sharding": [
+   "what goes wrong after you split users across databases, like one machine getting all the busy accounts"
+  ],
+  "Denormalization": [
+   "joins are killing my page speed, is it ever ok to store the same data twice"
+  ],
+  "Use good indices": [
+   "what does adding an index actually cost me when I insert or update rows"
+  ],
+  "SQL or NoSQL": [
+   "how do I pick between a regular relational database and something like MongoDB"
+  ],
+  "Cache-aside": [
+   "what is the usual pattern of checking the cache first then the database then saving it back"
+  ],
+  "Write-through": [
+   "should I update the cache at the same moment I save to the database"
+  ],
+  "Disadvantage(s): write-behind": [
+   "what happens if the cache crashes before it wrote my data to the database"
+  ],
+  "Disadvantage(s): cache": [
+   "why is keeping a cache in step with the real data so hard"
+  ],
+  "Message queues": [
+   "how do I let someone click a slow button and keep going while the work runs behind the scenes"
+  ],
+  "Back pressure": [
+   "my job queue keeps growing faster than the workers can empty it, what should I do"
+  ],
+  "User datagram protocol (UDP)": [
+   "why do video chat and games use a protocol that can lose packets"
+  ],
+  "RPC and REST calls comparison": [
+   "what do the same calls look like in RPC style compared with REST style"
+  ],
+  "Latency numbers every programmer should know": [
+   "roughly how much slower is reading from disk or across the world than reading from memory"
+  ]
+ },
+ "system-design-primer:solutions/system_design/mint/README.md": {
+  "Use case: Service extracts transactions from the account": [
+   "how would a budgeting app pull in bank transactions for millions of accounts without making people wait"
+  ],
+  "Category service": [
+   "how can an app guess that a purchase was groceries or gas from the store name"
+  ]
+ },
+ "system-design-primer:solutions/system_design/pastebin/README.md": {
+  "Use case: User enters a block of text and gets a randomly generated link": [
+   "how do I make short unique links like the ones link shorteners give out"
+  ],
+  "Use case: Service deletes expired pastes": [
+   "how do I clean up expired posts without scanning the whole table while people are using it"
+  ]
+ },
+ "system-design-primer:solutions/system_design/query_cache/README.md": {
+  "Cache implementation": [
+   "how do I build a cache that throws out whatever has not been used for the longest time"
+  ],
+  "When to update the cache": [
+   "how do I decide when saved search results are too old to keep showing"
+  ],
+  "Expanding the Memory Cache to many machines": [
+   "my cache no longer fits on one machine, how do I split it across several"
+  ]
+ },
+ "system-design-primer:solutions/system_design/sales_rank/README.md": {
+  "Use case: Service calculates the past week's most popular products by category": [
+   "how do stores work out the best sellers in each category from billions of purchases"
+  ]
+ },
+ "system-design-primer:solutions/system_design/scaling_aws/README.md": {
+  "Start with a single box": [
+   "I'm launching with a few users, what is the simplest server setup that can grow later"
+  ],
+  "Store static content separately": [
+   "why move images and css off my web server and onto separate storage"
+  ],
+  "Move the MySQL database to a separate box": [
+   "when should the database stop living on the same box as the website"
+  ],
+  "Add autoscaling": [
+   "how do I add servers during the busy part of the day and drop them at night"
+  ]
+ },
+ "system-design-primer:solutions/system_design/social_graph/README.md": {
+  "Use case: User searches for someone and sees the shortest path to the searched person": [
+   "how does a site figure out the chain of friends connecting me to a stranger"
+  ],
+  "Step 4: Scale the design": [
+   "friend data is spread over many machines, how do you search through it without tons of lookups"
+  ]
+ },
+ "system-design-primer:solutions/system_design/twitter/README.md": {
+  "Use case: User posts a tweet": [
+   "when someone with followers posts, how does it show up in everybody's feed so quickly"
+  ],
+  "Use case: User views the home timeline": [
+   "how does a home feed load instantly instead of searching everyone I follow each time"
+  ],
+  "Step 4: Scale the design": [
+   "what happens to a feed system when someone with millions of followers posts"
+  ]
+ },
+ "system-design-primer:solutions/system_design/web_crawler/README.md": {
+  "Handling duplicates": [
+   "my crawler keeps going in circles visiting the same pages, how do I stop that"
+  ],
+  "Determining when to update the crawl results": [
+   "how often should a search engine go back and recheck a page"
+  ]
+ }
+}

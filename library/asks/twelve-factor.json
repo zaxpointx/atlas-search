@@ -1,0 +1,57 @@
+{
+ "twelve-factor:content/en/admin-processes.md": {
+  "Run admin/management tasks as one-off processes": [
+   "where should I run a one time database fix for my live app"
+  ]
+ },
+ "twelve-factor:content/en/backing-services.md": {
+  "Treat backing services as attached resources": [
+   "swap my local database for a hosted one without changing code"
+  ]
+ },
+ "twelve-factor:content/en/build-release-run.md": {
+  "Strictly separate build and run stages": [
+   "is it okay to edit code directly on the live server"
+  ]
+ },
+ "twelve-factor:content/en/codebase.md": {
+  "One codebase tracked in revision control, many deploys": [
+   "one repo for many apps or many copies of code for one app"
+  ]
+ },
+ "twelve-factor:content/en/concurrency.md": {
+  "Scale out via the process model": [
+   "handle more users by running more copies of my program"
+  ]
+ },
+ "twelve-factor:content/en/config.md": {
+  "Store config in the environment": [
+   "where do I put settings that differ between my laptop and the live site"
+  ]
+ },
+ "twelve-factor:content/en/dependencies.md": {
+  "Explicitly declare and isolate dependencies": [
+   "my app only works if some tool happens to be installed on the machine"
+  ]
+ },
+ "twelve-factor:content/en/dev-prod-parity.md": {
+  "Keep development, staging, and production as similar as possible": [
+   "I use sqlite at home and postgres on the server, is that a problem"
+  ]
+ },
+ "twelve-factor:content/en/disposability.md": {
+  "Maximize robustness with fast startup and graceful shutdown": [
+   "my app loses work when it gets shut down suddenly"
+  ]
+ },
+ "twelve-factor:content/en/logs.md": {
+  "Treat logs as event streams": [
+   "should my app write its own log files or just print"
+  ]
+ },
+ "twelve-factor:content/en/processes.md": {
+  "Execute the app as one or more stateless processes": [
+   "users get logged out whenever my app restarts or runs on two servers"
+  ]
+ }
+}

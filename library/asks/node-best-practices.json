@@ -1,0 +1,363 @@
+{
+ "node-best-practices:sections/codestylepractices/eslint_prettier.md": {
+  "Comparing ESLint and Prettier": [
+   "do I need both a linter and a code formatter or is one enough"
+  ]
+ },
+ "node-best-practices:sections/docker/avoid-build-time-secrets.md": {
+  "One Paragraph Explainer": [
+   "my build needs a private token, how do I keep it from ending up inside the docker image"
+  ]
+ },
+ "node-best-practices:sections/docker/bootstrap-using-node.md": {
+  "One paragraph explainer": [
+   "why shouldn't my container start the app with npm start"
+  ]
+ },
+ "node-best-practices:sections/docker/docker-ignore.md": {
+  "One Paragraph Explainer": [
+   "how do I keep my .env file and .git folder from being copied into the image"
+  ]
+ },
+ "node-best-practices:sections/docker/graceful-shutdown.md": {
+  "One Paragraph Explainer": [
+   "requests get cut off whenever my container is stopped, how do I let them finish"
+  ]
+ },
+ "node-best-practices:sections/docker/image-tags.md": {
+  "One Paragraph Explainer": [
+   "is it risky to always pull the image tagged latest"
+  ]
+ },
+ "node-best-practices:sections/docker/install-for-production.md": {
+  "One Paragraph Explainer": [
+   "my image is full of testing tools the live app never uses, how do I leave them out"
+  ]
+ },
+ "node-best-practices:sections/docker/memory-limit.md": {
+  "One Paragraph Explainer": [
+   "my node container keeps getting killed for using too much memory, what limits do I set"
+  ]
+ },
+ "node-best-practices:sections/docker/multi_stage_builds.md": {
+  "One Paragraph Explainer": [
+   "how do I build with all the tools but ship an image that has only the result"
+  ]
+ },
+ "node-best-practices:sections/docker/restart-and-replicate-processes.md": {
+  "One Paragraph Explainer": [
+   "do I still need pm2 if kubernetes already restarts my containers"
+  ]
+ },
+ "node-best-practices:sections/docker/scan-images.md": {
+  "One Paragraph Explainer": [
+   "how do I check a finished docker image for known security holes"
+  ]
+ },
+ "node-best-practices:sections/docker/smaller_base_images.md": {
+  "Introduction": [
+   "which base image should I pick so my container is not a gigabyte"
+  ]
+ },
+ "node-best-practices:sections/docker/use-cache-for-shorter-build-time.md": {
+  "One paragraph explainer": [
+   "docker rebuilds everything from scratch each time I change one line, why"
+  ],
+  "First, only ADD your package.json and your lockfile": [
+   "how do I avoid reinstalling all packages on every docker build"
+  ]
+ },
+ "node-best-practices:sections/errorhandling/asyncerrorhandling.md": {
+  "One Paragraph Explainer": [
+   "my callbacks are nested ten deep and errors vanish, what is a cleaner way"
+  ]
+ },
+ "node-best-practices:sections/errorhandling/catchunhandledpromiserejection.md": {
+  "One Paragraph Explainer": [
+   "a promise failed and nothing showed up anywhere, how do I catch those"
+  ]
+ },
+ "node-best-practices:sections/errorhandling/centralizedhandling.md": {
+  "One Paragraph Explainer": [
+   "should each route deal with its own errors or should there be one place for it"
+  ]
+ },
+ "node-best-practices:sections/errorhandling/failfast.md": {
+  "One Paragraph Explainer": [
+   "how do I check that the input is valid before my function does weird things with it"
+  ]
+ },
+ "node-best-practices:sections/errorhandling/operationalvsprogrammererror.md": {
+  "One Paragraph Explainer": [
+   "which errors can my app recover from and which ones mean the code itself is broken"
+  ]
+ },
+ "node-best-practices:sections/errorhandling/returningpromises.md": {
+  "One Paragraph Explainer": [
+   "the error trace is missing the function that called it, does return await matter"
+  ]
+ },
+ "node-best-practices:sections/errorhandling/shuttingtheprocess.md": {
+  "One Paragraph Explainer": [
+   "should I let the server crash and restart or keep running after an unknown error"
+  ]
+ },
+ "node-best-practices:sections/errorhandling/testingerrorflows.md": {
+  "One Paragraph Explainer": [
+   "how do I test that my code fails the right way and not just that it works"
+  ]
+ },
+ "node-best-practices:sections/errorhandling/usematurelogger.md": {
+  "One Paragraph Explainer": [
+   "is console.log good enough for a real app"
+  ]
+ },
+ "node-best-practices:sections/errorhandling/useonlythebuiltinerror.md": {
+  "One Paragraph Explainer": [
+   "can I just throw a string when something goes wrong"
+  ]
+ },
+ "node-best-practices:sections/performance/block-loop.md": {
+  "Don't block the event loop": [
+   "one user's heavy request makes the entire node server freeze for everybody"
+  ]
+ },
+ "node-best-practices:sections/performance/nativeoverutil.md": {
+  "One Paragraph Explainer": [
+   "do I still need lodash now that javascript has its own map and filter"
+  ]
+ },
+ "node-best-practices:sections/production/LTSrelease.md": {
+  "One Paragraph Explainer": [
+   "which node version should I run on a live server"
+  ]
+ },
+ "node-best-practices:sections/production/assigntransactionid.md": {
+  "One Paragraph Explainer": [
+   "logs from different users are all mixed together, how do I pick out one request"
+  ]
+ },
+ "node-best-practices:sections/production/bestateless.md": {
+  "One Paragraph Explainer": [
+   "is it bad to save uploads or sessions on the server's own disk"
+  ]
+ },
+ "node-best-practices:sections/production/createmaintenanceendpoint.md": {
+  "One Paragraph Explainer": [
+   "how can I grab a memory snapshot from a live app without logging into the box"
+  ]
+ },
+ "node-best-practices:sections/production/delegatetoproxy.md": {
+  "One Paragraph Explainer": [
+   "should node do the compression and https itself or should nginx do it"
+  ]
+ },
+ "node-best-practices:sections/production/frontendout.md": {
+  "One Paragraph Explainer": [
+   "should my node app serve the images and css files too"
+  ]
+ },
+ "node-best-practices:sections/production/guardprocess.md": {
+  "One Paragraph Explainer": [
+   "how do I make my node app come back by itself after it crashes"
+  ]
+ },
+ "node-best-practices:sections/production/installpackageswithnpmci.md": {
+  "One Paragraph Explainer": [
+   "what is the difference between npm install and npm ci on a server"
+  ]
+ },
+ "node-best-practices:sections/production/lockdependencies.md": {
+  "One Paragraph Explainer": [
+   "works on my machine but the server pulled a newer package version and broke"
+  ]
+ },
+ "node-best-practices:sections/production/logrouting.md": {
+  "One Paragraph Explainer": [
+   "should my app write its own log files or just print to the console"
+  ]
+ },
+ "node-best-practices:sections/production/measurememory.md": {
+  "One Paragraph Explainer": [
+   "node memory keeps climbing for days until it dies, how do I keep an eye on it"
+  ]
+ },
+ "node-best-practices:sections/production/monitoring.md": {
+  "One Paragraph Explainer": [
+   "what should I be watching on a live server so I know before customers do"
+  ]
+ },
+ "node-best-practices:sections/production/setnodeenv.md": {
+  "One Paragraph Explainer": [
+   "does it matter if I set NODE_ENV to production"
+  ]
+ },
+ "node-best-practices:sections/production/utilizecpu.md": {
+  "One Paragraph Explainer": [
+   "my server has 8 cores but node only uses one, how do I use the rest"
+  ]
+ },
+ "node-best-practices:sections/projectstructre/breakintcomponents.md": {
+  "One Paragraph Explainer": [
+   "my project folder is a mess, should I group files by feature or by type"
+  ]
+ },
+ "node-best-practices:sections/projectstructre/choose-framework.md": {
+  "A brief choosing guide": [
+   "express, fastify, nest or koa, which should I pick for a new project"
+  ]
+ },
+ "node-best-practices:sections/projectstructre/configguide.md": {
+  "One Paragraph Explainer": [
+   "how should I organize settings that differ between my laptop and the live server"
+  ]
+ },
+ "node-best-practices:sections/projectstructre/createlayers.md": {
+  "Separate component code into 3 layers": [
+   "where should web code, business rules and database code each live"
+  ]
+ },
+ "node-best-practices:sections/projectstructre/typescript-considerations.md": {
+  "One Paragraph Explainer": [
+   "is typescript worth it for a small node project or will it just add complexity"
+  ]
+ },
+ "node-best-practices:sections/projectstructre/wraputilities.md": {
+  "One Paragraph Explainer": [
+   "three of my services copy paste the same helper code, how should I share it"
+  ]
+ },
+ "node-best-practices:sections/security/avoid_publishing_secrets.md": {
+  "One Paragraph Explainer": [
+   "how do I avoid uploading passwords by accident when I publish a package"
+  ]
+ },
+ "node-best-practices:sections/security/avoideval.md": {
+  "One Paragraph Explainer": [
+   "why does everybody say never to run eval on text from a user"
+  ]
+ },
+ "node-best-practices:sections/security/childprocesses.md": {
+  "One Paragraph Explainer": [
+   "is it safe to pass what a user typed into a shell command"
+  ]
+ },
+ "node-best-practices:sections/security/commonsecuritybestpractices.md": {
+  "![✔] Comparing secret values and hashes securely": [
+   "can someone guess a secret by timing how long my comparison takes"
+  ],
+  "![✔] Generating random strings using Node.js": [
+   "how do I make a reset token nobody can guess"
+  ],
+  "![✔] Protect Personally Identifyable Information (PII Data)": [
+   "what do I need to be careful with when storing names, emails and addresses"
+  ],
+  "![✔] Have a security.txt File [PRODUCTION]": [
+   "how can strangers tell me about a security hole in my website"
+  ]
+ },
+ "node-best-practices:sections/security/dependencysecurity.md": {
+  "One Paragraph Explainer": [
+   "how do I find out if a package I installed has a known security problem"
+  ]
+ },
+ "node-best-practices:sections/security/escape-output.md": {
+  "One Paragraph Explainer": [
+   "a user put script tags in their profile name and it ran for other people"
+  ]
+ },
+ "node-best-practices:sections/security/expirejwt.md": {
+  "One Paragraph Explainer": [
+   "how do I log someone out right now if their token is still valid for a week"
+  ]
+ },
+ "node-best-practices:sections/security/hideerrors.md": {
+  "One Paragraph Explainer": [
+   "should users see the full error with the file paths"
+  ]
+ },
+ "node-best-practices:sections/security/limitrequests.md": {
+  "One Paragraph Explainer": [
+   "how do I stop one person from sending thousands of requests and taking my site down"
+  ]
+ },
+ "node-best-practices:sections/security/login-rate-limit.md": {
+  "One Paragraph Explainer": [
+   "someone keeps trying passwords on my login page over and over, how do I block that"
+  ]
+ },
+ "node-best-practices:sections/security/non-root-user.md": {
+  "One Paragraph Explainer": [
+   "is it a problem that my app in docker runs as root"
+  ]
+ },
+ "node-best-practices:sections/security/ormodmusage.md": {
+  "One Paragraph Explainer": [
+   "someone typed quotes into my search box and got the whole table, how do I prevent it"
+  ]
+ },
+ "node-best-practices:sections/security/regex.md": {
+  "One Paragraph Explainer": [
+   "can a weird input string make a text pattern check hang my server"
+  ]
+ },
+ "node-best-practices:sections/security/requestpayloadsizelimit.md": {
+  "One Paragraph Explainer": [
+   "what if somebody sends my server a gigantic request body"
+  ]
+ },
+ "node-best-practices:sections/security/safemoduleloading.md": {
+  "One Paragraph Explainer": [
+   "is it dangerous to load a file whose path came from the user"
+  ]
+ },
+ "node-best-practices:sections/security/saferedirects.md": {
+  "One Paragraph Explainer": [
+   "after login I send people to the page in the link, can that be abused"
+  ]
+ },
+ "node-best-practices:sections/security/sandbox.md": {
+  "One Paragraph Explainer": [
+   "how can I run code written by my users without letting it wreck my server"
+  ]
+ },
+ "node-best-practices:sections/security/secretmanagement.md": {
+  "One Paragraph Explainer": [
+   "where do I keep API keys if not in the code"
+  ]
+ },
+ "node-best-practices:sections/security/secureheaders.md": {
+  "HTTP Strict Transport Security (HSTS)": [
+   "how do I force browsers to always use https on my site"
+  ],
+  "X-Frame-Options": [
+   "someone put my site inside a hidden frame to trick people into clicking, how do I stop it"
+  ],
+  "Content-Security-Policy": [
+   "how do I limit which scripts are allowed to run on my page"
+  ]
+ },
+ "node-best-practices:sections/security/sessions.md": {
+  "One Paragraph Explainer": [
+   "what settings should my login cookies have so they can't be stolen easily"
+  ]
+ },
+ "node-best-practices:sections/security/userpasswords.md": {
+  "One Paragraph Explainer": [
+   "what is the right way to store passwords for my users"
+  ],
+  "Why use salt?": [
+   "why add random text to a password before scrambling it"
+  ]
+ },
+ "node-best-practices:sections/security/validation.md": {
+  "One Paragraph Explainer": [
+   "how do I check that the json someone sent has the right fields and types"
+  ]
+ },
+ "node-best-practices:sections/testingandquality/randomize-port.md": {
+  "One Paragraph Explainer": [
+   "my tests fail because the port is already in use when they run in parallel"
+  ]
+ }
+}

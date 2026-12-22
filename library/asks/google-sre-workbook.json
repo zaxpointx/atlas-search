@@ -1,0 +1,426 @@
+{
+ "google-sre-workbook:sre.google_workbook_alerting-on-slos.html": {
+  "Alerting Considerations": [
+   "my alerts are either too jumpy or way too late, how do I judge if they're good"
+  ],
+  "1: Target Error Rate ≥ SLO Threshold": [
+   "what's wrong with alerting whenever errors go over my limit for ten minutes"
+  ],
+  "4: Alert on Burn Rate": [
+   "alert me based on how fast I'm using up my allowed errors"
+  ],
+  "6: Multiwindow, Multi-Burn-Rate Alerts": [
+   "how do I get alerted quickly but have the alert stop soon after it's fixed"
+  ],
+  "Low-Traffic Services and Error Budget Alerting": [
+   "my site only gets a few visitors an hour so one error sets off the alarm"
+  ],
+  "Alerting at Scale": [
+   "we have hundreds of services, how do we set alerts without tuning each one"
+  ]
+ },
+ "google-sre-workbook:sre.google_workbook_canarying-releases.html": {
+  "What Is Canarying?": [
+   "release to a small slice of users first and compare with everybody else"
+  ],
+  "A Roll Forward Deployment Versus a Simple Canary Deployment": [
+   "how much less damage does testing on 5 percent of users do"
+  ],
+  "Choosing a Canary Population and Duration": [
+   "how many users and how long before I trust the new version"
+  ],
+  "Metrics Should Indicate Problems": [
+   "which numbers should I compare between the old and new version"
+  ],
+  "Before/After Evaluation Is Risky": [
+   "is it okay to just compare how the site did before and after the update"
+  ],
+  "Blue/Green Deployment": [
+   "keep two copies of production and flip traffic between them"
+  ],
+  "Artificial Load Generation": [
+   "are fake requests good enough for checking a new release"
+  ],
+  "Traffic Teeing": [
+   "copy real user traffic to a test version without affecting anyone"
+  ]
+ },
+ "google-sre-workbook:sre.google_workbook_configuration-design.html": {
+  "Configuration and Reliability": [
+   "can one wrong setting take down an entire service"
+  ],
+  "Questions Should Be Close to User Goals": [
+   "too many knobs in my app settings, what should I ask people instead"
+  ],
+  "Mandatory and Optional Questions": [
+   "which settings should be required and which should have a default"
+  ],
+  "Semantic validation": [
+   "catch typos and nonsense values before the settings go live"
+  ],
+  "Ownership and Change Tracking": [
+   "who changed this setting and when"
+  ],
+  "Safe Configuration Change Application": [
+   "how do I roll out a settings change without breaking everything at once"
+  ]
+ },
+ "google-sre-workbook:sre.google_workbook_configuration-specifics.html": {
+  "Configuration-Induced Toil": [
+   "I have fifty nearly identical yaml files and editing them is a pain"
+  ],
+  "Pitfall 1: Failing to Recognize Configuration as a Programming Language Problem": [
+   "my config files slowly turned into a homemade programming language"
+  ],
+  "Pitfall 5: Using an Existing General-Purpose Scripting Language Like Python, Ruby, or Lua": [
+   "should I just write my configuration in Python"
+  ],
+  "A Very Quick Introduction to Jsonnet": [
+   "generate json with variables and functions instead of copy pasting"
+  ],
+  "Testing": [
+   "how do I test that my generated config is correct"
+  ]
+ },
+ "google-sre-workbook:sre.google_workbook_data-processing.html": {
+  "Data freshness": [
+   "how do I promise that my data is never more than an hour old"
+  ],
+  "Data correctness": [
+   "how do I check a data job is giving right answers and not just finishing"
+  ],
+  "Testing with a 1% dry run": [
+   "try my data job on a small piece of real data first"
+  ],
+  "Reduce Hotspotting and Workload Patterns": [
+   "one key gets most of the data and that worker is overloaded"
+  ],
+  "Idempotent and Two-Phase Mutations": [
+   "rerunning my data job creates duplicate rows"
+  ],
+  "Checkpointing": [
+   "my ten hour job crashed at hour nine and has to start over"
+  ],
+  "Delayed data": [
+   "yesterday's data showed up late and messed up the report"
+  ],
+  "Corrupt data": [
+   "bad data got into the pipeline, how do I stop it spreading"
+  ],
+  "Case Study: Spotify": [
+   "how does a music streaming company collect events from all its users"
+  ]
+ },
+ "google-sre-workbook:sre.google_workbook_eliminating-toil.html": {
+  "Measuring Toil": [
+   "how do I figure out how much time we waste on manual work"
+  ],
+  "Toil Management Strategies": [
+   "too much boring manual work on my team, what are my options"
+  ],
+  "Reject the Toil": [
+   "is it okay to say no to doing a pointless manual task"
+  ],
+  "Start with Human-Backed Interfaces": [
+   "can I automate part of a process while people still handle the weird cases"
+  ],
+  "Provide Self-Service Methods": [
+   "let users help themselves instead of filing tickets with us"
+  ],
+  "Start Small and Then Improve": [
+   "where do I start when there's too much to automate at once"
+  ],
+  "Assess Risk Within Automation": [
+   "how do I keep my automation from doing something dangerous"
+  ],
+  "Legacy Systems": [
+   "we're stuck with an ancient system, how do we make it less painful"
+  ]
+ },
+ "google-sre-workbook:sre.google_workbook_engagement-model.html": {
+  "Phase 1: Architecture and Design": [
+   "when should reliability folks get involved in a new project"
+  ],
+  "Communicating Business and Production Priorities": [
+   "how do I find out what a team really needs from us before we help them"
+  ],
+  "Ending the Relationship": [
+   "when should we stop supporting another team's service"
+  ]
+ },
+ "google-sre-workbook:sre.google_workbook_error-budget-policy.html": {
+  "SLO Miss Policy": [
+   "what should happen to releases when we've had too many errors this month"
+  ],
+  "Outage Policy": [
+   "how bad does an outage have to be before we must write a report"
+  ],
+  "Escalation Policy": [
+   "who decides when two teams disagree about whether to freeze releases"
+  ]
+ },
+ "google-sre-workbook:sre.google_workbook_how-sre-relates.html": {
+  "No More Silos": [
+   "coders throw their work over a wall to the people who run it"
+  ],
+  "Change Should Be Gradual": [
+   "is it safer to change a little bit often or a lot at once"
+  ],
+  "Compare and Contrast": [
+   "are devops and site reliability engineering the same thing"
+  ],
+  "Narrow, Rigid Incentives Narrow Your Success": [
+   "bonuses for launching features make everyone ignore stability"
+  ]
+ },
+ "google-sre-workbook:sre.google_workbook_implementing-slos.html": {
+  "Getting Started": [
+   "I've never set reliability goals before, how do I start"
+  ],
+  "What to Measure: Using SLIs": [
+   "what should I measure to know if users are happy with my service"
+  ],
+  "Pipeline freshness, coverage, and correctness": [
+   "what do I measure for a data job instead of a website"
+  ],
+  "Using the SLIs to Calculate Starter SLOs": [
+   "how do I pick a first goal from last month's numbers"
+  ],
+  "Choosing an Appropriate Time Window": [
+   "should I track my goal over a month or a rolling 28 days"
+  ],
+  "Getting Stakeholder Agreement": [
+   "who has to agree before we commit to a reliability goal"
+  ],
+  "Establishing an Error Budget Policy": [
+   "what do we actually do when we've used up all our allowed downtime"
+  ],
+  "Improving the Quality of Your SLO": [
+   "our goal says everything's fine but users keep complaining"
+  ],
+  "Modeling User Journeys": [
+   "track the whole checkout flow instead of each server"
+  ],
+  "Modeling Dependencies": [
+   "how reliable can I be if the services I depend on go down"
+  ]
+ },
+ "google-sre-workbook:sre.google_workbook_incident-response.html": {
+  "Main Roles in Incident Response": [
+   "what jobs do people take on when there's an emergency"
+  ],
+  "Case Study 1: Software Bug—The Lights Are On but No One’s (Google) Home": [
+   "smart speakers stopped responding because of a bug, how did the team handle it"
+  ],
+  "Case Study 3: Power Outage—Lightning Never Strikes Twice…Until It Does": [
+   "lightning hit a data center over and over, how did they respond"
+  ],
+  "Incident Response Training": [
+   "how do I train my team before a real emergency happens"
+  ],
+  "Keep your audience informed": [
+   "how often should I tell people what's going on during an outage"
+  ],
+  "Establish criteria for an incident": [
+   "how do we decide ahead of time what counts as an emergency"
+  ],
+  "Drills": [
+   "how do we practice for outages without breaking stuff"
+  ]
+ },
+ "google-sre-workbook:sre.google_workbook_managing-load.html": {
+  "Anycast": [
+   "how does one ip address send people to the closest server"
+  ],
+  "Case Study 1: Pokémon GO on GCLB": [
+   "how did a hit mobile game survive way more players than expected"
+  ],
+  "Autoscaling": [
+   "add more servers automatically when it gets busy"
+  ],
+  "Working with Stateful Systems": [
+   "my app keeps user sessions in memory, can I still add and remove servers"
+  ],
+  "Configuring Conservatively": [
+   "my servers keep adding and removing themselves too fast"
+  ],
+  "Including Kill Switches and Manual Overrides": [
+   "how do I turn off automatic scaling if it goes crazy"
+  ],
+  "What was happening?": [
+   "turning away requests made the overloaded servers look healthy and get more traffic"
+  ]
+ },
+ "google-sre-workbook:sre.google_workbook_monitoring.html": {
+  "Speed": [
+   "how fresh does my monitoring data need to be"
+  ],
+  "Move information from logs to metrics": [
+   "should I count errors from log files or from counters"
+  ],
+  "Treat Your Configuration as Code": [
+   "should my dashboards and alerts be saved in version control"
+  ],
+  "Metrics with Purpose": [
+   "beyond the main numbers, what else should I graph to find the cause"
+  ],
+  "Dependencies": [
+   "watch the other services mine depends on"
+  ],
+  "Testing Alerting Logic": [
+   "how do I test that an alert would actually go off"
+  ]
+ },
+ "google-sre-workbook:sre.google_workbook_non-abstract-design.html": {
+  "What Is NALSD?": [
+   "how do I plan a big system with real numbers instead of just boxes and arrows"
+  ],
+  "One Machine": [
+   "would my whole design fit on a single computer"
+  ],
+  "Multidatacenter": [
+   "how do I design it so it survives losing an entire data center"
+  ]
+ },
+ "google-sre-workbook:sre.google_workbook_on-call.html": {
+  "Training roadmap": [
+   "what should new people learn before their first time on call"
+  ],
+  "Maintaining Playbooks": [
+   "how do I write instructions people can follow when an alert fires"
+  ],
+  "Anatomy of Pager Load": [
+   "why am I getting so many alerts at night"
+  ],
+  "Preexisting bugs": [
+   "old bugs we know about keep waking us up"
+  ],
+  "Shift Length": [
+   "should an on-call shift be 12 hours or 24 hours"
+  ],
+  "Scenario: A change in personal circumstances": [
+   "a teammate just had a baby and can't do nights anymore"
+  ],
+  "Plan for short-term swaps": [
+   "how do we make it easy to swap shifts"
+  ],
+  "Scenario: A culture of “survive the week”": [
+   "everyone on call just tries to survive the week and never fixes anything"
+  ]
+ },
+ "google-sre-workbook:sre.google_workbook_organizational-change.html": {
+  "Lewin’s Three-Stage Model": [
+   "how do I get a team to drop an old habit and make the new one stick"
+  ],
+  "Kotter’s Eight-Step Process for Leading Change": [
+   "steps for getting a whole company to accept a big change"
+  ],
+  "The Deming Cycle": [
+   "plan it, try it, check it, adjust it, then repeat"
+  ]
+ },
+ "google-sre-workbook:sre.google_workbook_overload.html": {
+  "From Load to Overload": [
+   "how does too much work turn into a stressed out team"
+  ],
+  "Recognizing the Symptoms of Overload": [
+   "signs that my team has way more work than it can handle"
+  ],
+  "Reducing Overload and Restoring Team Health": [
+   "my team is overwhelmed, what can we do this month"
+  ],
+  "Identify and alleviate psychosocial stressors": [
+   "people on my team feel powerless and anxious"
+  ]
+ },
+ "google-sre-workbook:sre.google_workbook_postmortem-culture.html": {
+  "Postmortem: All Satellite Machines Sent to Diskerase": [
+   "show me what a bad outage report looks like"
+  ],
+  "Key details omitted": [
+   "what details do people forget to include in an outage write-up"
+  ],
+  "Counterproductive finger pointing": [
+   "our report basically says it was one person's fault"
+  ],
+  "Concrete action items": [
+   "how do I write fix-it tasks that people really finish"
+  ],
+  "Promptness": [
+   "how soon after an outage should the report come out"
+  ],
+  "Use blameless language": [
+   "how do I word a report so nobody feels accused"
+  ],
+  "Reward action item closeout": [
+   "tasks from our outage reports never get done"
+  ],
+  "Lacking time to write postmortems": [
+   "we're too busy to write up what went wrong"
+  ],
+  "Repeating incidents": [
+   "the same outage keeps happening every few months"
+  ],
+  "Postmortem Templates": [
+   "where can I get a template for writing up an outage"
+  ]
+ },
+ "google-sre-workbook:sre.google_workbook_reaching-beyond.html": {
+  "Your Users, Not Your Monitoring, Decide Your Reliability": [
+   "our dashboards are all green but customers say it's broken"
+  ],
+  "When Your Customers Have a Hard Time, You Have to Slow Down": [
+   "other people's apps are built on mine and they keep struggling"
+  ]
+ },
+ "google-sre-workbook:sre.google_workbook_simplicity.html": {
+  "Measuring Complexity": [
+   "how do I tell if my system has gotten too complicated"
+  ],
+  "Background": [
+   "passing around a loose bag of keys and values made our code confusing"
+  ],
+  "Case Study 2: Project Lifecycle Complexity": [
+   "is it a good idea to throw out the messy system and build a new one"
+  ],
+  "Design": [
+   "our network has a hundred special cases, how do we clean it up"
+  ]
+ },
+ "google-sre-workbook:sre.google_workbook_slo-document.html": {
+  "SLIs and SLOs": [
+   "example of a filled in document with uptime and speed goals"
+  ],
+  "Error Budget": [
+   "how does a document spell out how many errors are allowed"
+  ]
+ },
+ "google-sre-workbook:sre.google_workbook_slo-engineering-case-studies.html": {
+  "Why Did Evernote Adopt the SRE Model?": [
+   "why did a note taking app company change how it runs its servers"
+  ],
+  "VALET": [
+   "easy to remember set of measurements for every service"
+  ],
+  "Evangelizing SLOs": [
+   "how do I get a whole company to care about reliability goals"
+  ]
+ },
+ "google-sre-workbook:sre.google_workbook_team-lifecycles.html": {
+  "Finding Your First SRE": [
+   "what should I look for when hiring our first reliability engineer"
+  ],
+  "Bootstrapping Your First SRE": [
+   "we hired one reliability person, what should they do first"
+  ],
+  "Converting a team in place": [
+   "can our existing ops team turn into a reliability team"
+  ],
+  "Where to split": [
+   "our team runs too many things, how should we split up"
+  ],
+  "Placement: How many time zones apart should the teams be?": [
+   "how many time zones apart should two halves of an on-call team be"
+  ]
+ }
+}

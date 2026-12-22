@@ -1,0 +1,135 @@
+{
+ "prompt-guide:pages/introduction/elements.en.mdx": {
+  "Elements of a Prompt": [
+   "what parts should a good prompt have"
+  ]
+ },
+ "prompt-guide:pages/introduction/examples.en.mdx": {
+  "Information Extraction": [
+   "how do I pull certain facts out of a paragraph using a prompt"
+  ],
+  "Text Classification": [
+   "how do I get the model to label text as positive or negative in exactly my format"
+  ]
+ },
+ "prompt-guide:pages/introduction/settings.en.mdx": {
+  "LLM Settings": [
+   "what do temperature and top p change about the answers I get"
+  ]
+ },
+ "prompt-guide:pages/introduction/tips.en.mdx": {
+  "Start Simple": [
+   "my giant prompt does not work, should I start over with something simpler"
+  ],
+  "Specificity": [
+   "the answers are too vague, how detailed should my instructions be"
+  ],
+  "To do or not to do?": [
+   "is it better to tell the model what to do or what not to do"
+  ]
+ },
+ "prompt-guide:pages/research/llm-agents.en.mdx": {
+  "Planning Without Feedback": [
+   "how does an agent break a big request into smaller steps"
+  ],
+  "Memory": [
+   "how does an AI agent remember things from earlier or from past chats"
+  ],
+  "Challenges": [
+   "what do AI agents still struggle with"
+  ]
+ },
+ "prompt-guide:pages/research/llm-tokenization.en.mdx": {
+  "LLM Tokenization": [
+   "why are language models bad at spelling and simple math sometimes"
+  ]
+ },
+ "prompt-guide:pages/research/rag-faithfulness.en.mdx": {
+  "How Faithful are RAG Models?": [
+   "if I give the model a document with wrong facts will it believe the document or itself"
+  ]
+ },
+ "prompt-guide:pages/research/rag.en.mdx": {
+  "Introduction to RAG": [
+   "how do I get a chatbot to answer from my own documents"
+  ],
+  "RAG vs. Fine-tuning": [
+   "should I train the model on my data or just look things up and paste them in"
+  ],
+  "RAG Evaluation": [
+   "how do I measure whether my document question bot is any good"
+  ]
+ },
+ "prompt-guide:pages/risks/adversarial.en.mdx": {
+  "Prompt Injection": [
+   "users can type text that makes my bot ignore my instructions, how does that work"
+  ],
+  "Prompt Leaking": [
+   "can someone get my chatbot to reveal its hidden instructions"
+  ],
+  "Defense Tactics": [
+   "how can I protect my AI app from sneaky inputs"
+  ]
+ },
+ "prompt-guide:pages/risks/biases.en.mdx": {
+  "Order of Exemplars": [
+   "does it matter what order I put my examples in"
+  ]
+ },
+ "prompt-guide:pages/risks/factuality.en.mdx": {
+  "Factuality": [
+   "how do I get the model to stop making things up"
+  ]
+ },
+ "prompt-guide:pages/techniques/consistency.en.mdx": {
+  "Self-Consistency": [
+   "what if I ask the same question several times and take the most common answer"
+  ]
+ },
+ "prompt-guide:pages/techniques/cot.en.mdx": {
+  "Chain-of-Thought (CoT) Prompting": [
+   "how do I get better answers on problems that need several steps of thinking"
+  ],
+  "Zero-shot COT Prompting": [
+   "does adding \"let's think step by step\" really help"
+  ]
+ },
+ "prompt-guide:pages/techniques/fewshot.en.mdx": {
+  "Few-Shot Prompting": [
+   "should I show the model a couple of examples before asking my question"
+  ],
+  "Limitations of Few-shot Prompting": [
+   "I gave it examples and it still gets the logic wrong, now what"
+  ]
+ },
+ "prompt-guide:pages/techniques/pal.en.mdx": {
+  "PAL (Program-Aided Language Models)": [
+   "can the model write code to solve the math instead of doing it in its head"
+  ]
+ },
+ "prompt-guide:pages/techniques/prompt_chaining.en.mdx": {
+  "Introduction to Prompt Chaining": [
+   "one prompt is trying to do too much, can I split it into a few that feed each other"
+  ]
+ },
+ "prompt-guide:pages/techniques/react.en.mdx": {
+  "ReAct Prompting": [
+   "how can a model think, look something up and then think again"
+  ]
+ },
+ "prompt-guide:pages/techniques/reflexion.en.mdx": {
+  "Reflexion": [
+   "can an agent look at its own mistake and do better on the next try"
+  ]
+ },
+ "prompt-guide:pages/techniques/tot.en.mdx": {
+  "Tree of Thoughts (ToT)": [
+   "how can a model explore several ideas and back up when one is a dead end"
+  ]
+ },
+ "prompt-guide:pages/techniques/zeroshot.en.mdx": {
+  "Zero-Shot Prompting": [
+   "can I just ask directly without giving any examples"
+  ]
+ }
+}

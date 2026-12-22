@@ -1,0 +1,29 @@
+{
+ "secure-linux-server:README.md": {
+  "Why Secure Your Server": [
+   "why would anyone bother hacking my little home server",
+   "could my server be hacked without me ever noticing"
+  ],
+  "Identify Your Principles": [
+   "what should I think about before I start locking down my home server"
+  ],
+  "Picking A Linux Distribution": [
+   "which kind of Linux should I choose for a home server"
+  ],
+  "Installing Linux": [
+   "what should I install or skip when setting up a new server"
+  ],
+  "Important Note Before You Make SSH Changes": [
+   "how do I avoid locking myself out when I change SSH settings"
+  ],
+  "Safe Defaults": [
+   "how do I run a Docker container so only my own machine can reach it"
+  ],
+  "Audit Published Ports": [
+   "how do I see which of my containers are open to the network"
+  ],
+  "Unban an IP": [
+   "fail2ban blocked my own address, how do I get back in"
+  ]
+ }
+}

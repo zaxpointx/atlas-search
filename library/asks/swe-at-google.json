@@ -1,0 +1,796 @@
+{
+ "swe-at-google:abseil.io_resources_swe-book_html_ch01.html": {
+  "Time and Change": [
+   "does it matter how I write a script I'll only run once versus something that lasts ten years",
+   "why does old code get so hard to upgrade after years of nobody touching it"
+  ],
+  "Hyrum’s Law": [
+   "I fixed a bug and people got mad because their code relied on the broken behavior",
+   "why do users end up depending on things my library never promised to do"
+  ],
+  "Example: Hash Ordering": [
+   "why does the order of items in a set change every time I run my program"
+  ],
+  "Why Not Just Aim for “Nothing Changes”?": [
+   "can I just never update anything if my code already works fine"
+  ],
+  "Policies That Don’t Scale": [
+   "every time we replace something, each team has to do the moving themselves and it gets worse as we grow"
+  ],
+  "Policies That Scale Well": [
+   "what kind of rules still work when a company goes from ten coders to a thousand"
+  ],
+  "Example: Compiler Upgrade": [
+   "upgrading our compiler was a nightmare, how do we make the next one easier"
+  ],
+  "Shifting Left": [
+   "why is it cheaper to catch a mistake while coding than after release"
+  ],
+  "Trade-offs and Costs": [
+   "besides money, what else counts as a cost when choosing between two technical options"
+  ],
+  "Example: Markers": [
+   "is it worth locking up cheap office supplies if people waste time looking for them"
+  ],
+  "Inputs to Decision Making": [
+   "how do I decide on something when half the factors can't be measured in numbers"
+  ],
+  "Example: Deciding Between Time and Scale": [
+   "should I copy a library into my project or depend on the shared one"
+  ],
+  "Revisiting Decisions, Making Mistakes": [
+   "is it bad to change my mind on a technical decision when new facts show up"
+  ],
+  "Software Engineering Versus Programming": [
+   "what's the difference between being a programmer and being a software engineer"
+  ]
+ },
+ "swe-at-google:abseil.io_resources_swe-book_html_ch02.html": {
+  "Help Me Hide My Code": [
+   "I'm embarrassed to show my unfinished code to other people, is that normal"
+  ],
+  "The Genius Myth": [
+   "do great programs really come from one genius working alone"
+  ],
+  "Early Detection": [
+   "when should I show people my project idea, early or after it's polished"
+  ],
+  "The Bus Factor": [
+   "what happens to our project if the only person who understands it leaves",
+   "is it faster to work alone or with people nearby to ask questions"
+  ],
+  "Case Study: Engineers and Offices": [
+   "are open offices or private rooms better for programmers"
+  ],
+  "The Three Pillars of Social Interaction": [
+   "what makes someone good to work with on a coding team besides skill"
+  ],
+  "Learn to give and take criticism": [
+   "how do I give feedback on someone's code without making them feel attacked",
+   "I take it personally when somebody criticizes my code"
+  ],
+  "Fail fast and iterate": [
+   "is it okay to fail at work as long as I learn from it"
+  ],
+  "Blameless Post-Mortem Culture": [
+   "what should you write down after a big mistake so it doesn't happen again"
+  ],
+  "Be open to influence": [
+   "how do I change my mind in front of the team without looking weak"
+  ]
+ },
+ "swe-at-google:abseil.io_resources_swe-book_html_ch03.html": {
+  "Challenges to Learning": [
+   "only one person knows how this works and everyone else just copies what they do"
+  ],
+  "Setting the Stage: Psychological Safety": [
+   "new people on my team are scared to ask questions, how do we fix that"
+  ],
+  "Psychological Safety in Large Groups": [
+   "how should people behave in a big group chat so beginners feel safe asking"
+  ],
+  "Ask Questions": [
+   "I've been here a year and still feel dumb asking questions"
+  ],
+  "Understand Context": [
+   "I inherited weird old code and want to rewrite it, should I figure out why it's like that first"
+  ],
+  "Scaling Your Questions: Ask the Community": [
+   "where should I ask when nobody on my own team knows the answer"
+  ],
+  "Group Chats": [
+   "is a chat room a bad place to keep answers people will need later"
+  ],
+  "Office Hours": [
+   "set up a weekly time where anyone can drop in and ask for help"
+  ],
+  "Updating documentation": [
+   "I found a mistake in the instructions, should I fix it myself"
+  ],
+  "Promoting documentation": [
+   "people keep solving the same problem but never write down the answer, how do I encourage that"
+  ],
+  "Incentives and recognition": [
+   "how do you reward people for teaching others instead of just shipping features"
+  ],
+  "Establishing Canonical Sources of Information": [
+   "we have five pages that all say different things about how to do this"
+  ],
+  "Readability: Standardized Mentorship Through Code Review": [
+   "getting certified to approve code in a language by having experienced people review yours"
+  ]
+ },
+ "swe-at-google:abseil.io_resources_swe-book_html_ch04.html": {
+  "Bias Is the Default": [
+   "how does software end up working badly for some groups of people without anyone meaning to"
+  ],
+  "Case Study: Google Misses the Mark on Racial Inclusion": [
+   "photo app labeled people in an offensive way, what went wrong"
+  ],
+  "Building Multicultural Capacity": [
+   "how can a team build things that work for users who aren't like them"
+  ],
+  "Values Versus Outcomes": [
+   "is it okay to ship faster if some users get left out"
+  ]
+ },
+ "swe-at-google:abseil.io_resources_swe-book_html_ch05.html": {
+  "Managers and Tech Leads (and Both)": [
+   "what's the difference between a manager and a tech lead"
+  ],
+  "The Tech Lead Manager": [
+   "can one person manage the team and also be the technical boss"
+  ],
+  "Case Study: Influencing Without Authority": [
+   "how do I get people to follow my plan when I'm not their boss"
+  ],
+  "The Only Thing to Fear Is…Well, Everything": [
+   "why would a good coder not want to become a manager"
+  ],
+  "Servant Leadership": [
+   "my job as leader is to help the team, not boss them around, what does that look like"
+  ],
+  "Failure Is an Option": [
+   "how do I make it safe for my team to take risks and fail"
+  ],
+  "Antipattern: Hire Pushovers": [
+   "is it smart to hire people who just do what I say"
+  ],
+  "Antipattern: Ignore Low Performers": [
+   "one teammate isn't pulling their weight and I keep hoping it fixes itself"
+  ],
+  "Antipattern: Be Everyone’s Friend": [
+   "I got promoted over my friends, how do I handle that"
+  ],
+  "Antipattern: Compromise the Hiring Bar": [
+   "should we hire someone just okay because we really need help now"
+  ],
+  "Antipattern: Treat Your Team Like Children": [
+   "my boss checks everything I do and I hate it"
+  ],
+  "Be a Zen Master": [
+   "why should a leader stay calm when everything is breaking"
+  ],
+  "Remove Roadblocks": [
+   "my team is stuck and I know who to call to unblock them"
+  ],
+  "Set Clear Goals": [
+   "everyone on the team is pulling in different directions"
+  ],
+  "Be Honest": [
+   "how do I tell someone their work is bad without doing the compliment sandwich"
+  ],
+  "Track Happiness": [
+   "how can I tell if my teammates are unhappy or burning out"
+  ],
+  "Intrinsic Versus Extrinsic Motivation": [
+   "will paying people more actually make them more motivated"
+  ]
+ },
+ "swe-at-google:abseil.io_resources_swe-book_html_ch06.html": {
+  "The Parable of the Airplane": [
+   "how do I decide something when every choice makes somebody unhappy"
+  ],
+  "Identify the Blinders": [
+   "being new to an old problem, how do I spot assumptions everyone else stopped noticing"
+  ],
+  "Decide, Then Iterate": [
+   "how do we pick a direction without debating it forever"
+  ],
+  "Always Be Leaving": [
+   "how do I make sure the team still works fine if I go on vacation"
+  ],
+  "Your Mission: Build a “Self-Driving” Team": [
+   "I'm the only person who can answer things and it's slowing everybody down"
+  ],
+  "Take care in anchoring a team’s identity": [
+   "a team built its whole identity around one product and now resists changing"
+  ],
+  "Important Versus Urgent": [
+   "all day I put out fires and never get to the stuff that really matters"
+  ],
+  "Learn to Drop Balls": [
+   "I have way too much to do, how do I choose what to ignore"
+  ],
+  "Protecting Your Energy": [
+   "how do I keep from burning out as my responsibilities grow"
+  ]
+ },
+ "swe-at-google:abseil.io_resources_swe-book_html_ch07.html": {
+  "Triage: Is It Even Worth Measuring?": [
+   "is it even worth tracking how fast our programmers work"
+  ],
+  "Selecting Meaningful Metrics with Goals and Signals": [
+   "how do I pick what to measure instead of grabbing whatever number is easy",
+   "why is counting lines of code a bad way to judge programmers"
+  ],
+  "Using Data to Validate Metrics": [
+   "my numbers say one thing but people say another, which do I believe"
+  ],
+  "Taking Action and Tracking Results": [
+   "we measured the problem, now how do we make people change"
+  ]
+ },
+ "swe-at-google:abseil.io_resources_swe-book_html_ch08.html": {
+  "Why Have Rules?": [
+   "why do teams need rules about how code should look"
+  ],
+  "Rules must pull their weight": [
+   "how many style rules is too many"
+  ],
+  "Optimize for the reader": [
+   "should code be easier to write or easier to read"
+  ],
+  "Advantages of consistency": [
+   "does it really matter if everyone formats their code the same way"
+  ],
+  "Avoid error-prone and surprising constructs": [
+   "should we ban clever tricks in a programming language"
+  ],
+  "Concede to practicalities": [
+   "when is it okay to break the style guide"
+  ],
+  "Changing the Rules": [
+   "how do we update a coding rule that doesn't make sense anymore"
+  ],
+  "Error Checkers": [
+   "can a tool check our coding rules so people don't have to"
+  ],
+  "Code Formatters": [
+   "stop arguing about spaces and line length in every review"
+  ]
+ },
+ "swe-at-google:abseil.io_resources_swe-book_html_ch09.html": {
+  "Code Is a Liability": [
+   "is having more code always better or does every line cost something later"
+  ],
+  "How Code Review Works at Google": [
+   "how many people need to approve my change before it goes in"
+  ],
+  "Ownership": [
+   "who gets to say yes to changes in a certain folder"
+  ],
+  "Code Correctness": [
+   "does having someone look over my code really catch bugs"
+  ],
+  "Psychological and Cultural Benefits": [
+   "what do I get out of reviews besides finding bugs"
+  ],
+  "Be Polite and Professional": [
+   "the reviewer's comments feel rude, how should both sides behave"
+  ],
+  "Write Small Changes": [
+   "my change is two thousand lines and nobody wants to look at it"
+  ],
+  "Write Good Change Descriptions": [
+   "what should I write in the message that explains my change"
+  ],
+  "Keep Reviewers to a Minimum": [
+   "is adding more reviewers to my change worth it"
+  ],
+  "Automate Where Possible": [
+   "what parts of checking code should a robot do before a human looks"
+  ],
+  "Greenfield Code Reviews": [
+   "I'm adding a brand new project from scratch, how should people review it"
+  ],
+  "Bug Fixes and Rollbacks": [
+   "how should I handle undoing a change that broke things"
+  ]
+ },
+ "swe-at-google:abseil.io_resources_swe-book_html_ch10.html": {
+  "Why Is Documentation Needed?": [
+   "nobody writes instructions for our code, why should we bother"
+  ],
+  "Documentation Is Like Code": [
+   "how do I stop our docs from getting old and wrong"
+  ],
+  "Case Study: The Google Wiki": [
+   "our wiki turned into a mess where nobody knows which page is right"
+  ],
+  "Know Your Audience": [
+   "who am I even writing this explanation for"
+  ],
+  "Function comments": [
+   "what should the comment above a function say"
+  ],
+  "Design Docs": [
+   "what goes in the plan you write before building something big"
+  ],
+  "Example: A bad tutorial": [
+   "my setup guide keeps confusing new people, what am I doing wrong"
+  ],
+  "Example: A bad tutorial made better": [
+   "how should I number the steps in a setup guide so beginners don't get lost"
+  ],
+  "Landing Pages": [
+   "the main page for our project is a pile of links, how do I fix it"
+  ],
+  "Documentation Reviews": [
+   "who should check documentation before it goes up"
+  ],
+  "Deprecating Documents": [
+   "what do I do with old help pages nobody updates"
+  ],
+  "When Do You Need Technical Writers?": [
+   "should we hire someone just to write docs"
+  ]
+ },
+ "swe-at-google:abseil.io_resources_swe-book_html_ch11.html": {
+  "The Story of Google Web Server": [
+   "what changed when a messy team started requiring tests on every change"
+  ],
+  "Write, Run, React": [
+   "I'm new to this, what does an automatic test even look like"
+  ],
+  "Benefits of Testing Code": [
+   "what do I gain from writing tests besides catching bugs"
+  ],
+  "Small tests": [
+   "what makes a test fast and dependable enough to run constantly"
+  ],
+  "Medium tests": [
+   "my test needs a local database running, what category does that fall in"
+  ],
+  "Case Study: Flaky Tests Are Expensive": [
+   "my tests pass sometimes and fail other times with no code change",
+   "how bad is it if one in a thousand test runs fails for no reason"
+  ],
+  "Test Scope": [
+   "how many small tests versus big end to end ones should I have"
+  ],
+  "The Beyoncé Rule": [
+   "who is at fault if someone breaks my feature and I had no test for it"
+  ],
+  "Testing for Failure": [
+   "should I test what happens when things go wrong too"
+  ],
+  "A Note on Code Coverage": [
+   "I have 90 percent of lines covered, does that mean my tests are good"
+  ],
+  "The Pitfalls of a Large Test Suite": [
+   "small changes break tons of unrelated tests and everything takes forever to run"
+  ],
+  "Testing on the Toilet": [
+   "fun way to get programmers to learn about testing, like posters in bathrooms"
+  ],
+  "The Limits of Automated Testing": [
+   "what can't automatic tests find that a person would notice"
+  ]
+ },
+ "swe-at-google:abseil.io_resources_swe-book_html_ch12.html": {
+  "Preventing Brittle Tests": [
+   "I cleaned up my code without changing what it does and a bunch of tests broke"
+  ],
+  "Strive for Unchanging Tests": [
+   "when is it okay to edit an old test"
+  ],
+  "Test via Public APIs": [
+   "should I test private helper functions directly"
+  ],
+  "Test State, Not Interactions": [
+   "should my test check the final result or that certain functions got called"
+  ],
+  "Make Your Tests Complete and Concise": [
+   "how do I make a test somebody can understand without reading other files"
+  ],
+  "Test Behaviors, Not Methods": [
+   "I have one giant test for each function, is there a better way"
+  ],
+  "Structure tests to emphasize behaviors": [
+   "how should I lay out the setup, action and check parts of a test"
+  ],
+  "Name tests after the behavior being tested": [
+   "what should I name my tests"
+  ],
+  "Don’t Put Logic in Tests": [
+   "is it bad to have loops and ifs inside a test"
+  ],
+  "Write Clear Failure Messages": [
+   "my failing test just says false is not true, how do I make it more helpful"
+  ],
+  "Tests and Code Sharing: DAMP, Not DRY": [
+   "is copy and pasting between tests actually okay"
+  ],
+  "Shared Setup": [
+   "my test setup code is huge and hides what the tests depend on"
+  ]
+ },
+ "swe-at-google:abseil.io_resources_swe-book_html_ch13.html": {
+  "Test Doubles": [
+   "my code charges real credit cards, how do I test it without paying"
+  ],
+  "Seams": [
+   "how do I write code so I can swap in a pretend version during tests"
+  ],
+  "Mocking Frameworks": [
+   "library that creates pretend objects for my tests"
+  ],
+  "Stubbing": [
+   "make a function return a fixed answer during a test"
+  ],
+  "Real Implementations": [
+   "should I use the real thing in my tests instead of a pretend one"
+  ],
+  "Determinism": [
+   "my tests depend on the clock and random order so results change"
+  ],
+  "Faking": [
+   "write a lightweight in-memory version of a database for testing"
+  ],
+  "Fakes Should Be Tested": [
+   "how do I know my pretend service acts like the real one"
+  ],
+  "The Dangers of Overusing Stubbing": [
+   "I faked so many things that my tests don't prove anything anymore"
+  ],
+  "Tests become less effective": [
+   "tests pass because I hard-coded the answers but the real thing is broken"
+  ],
+  "When Is Interaction Testing Appropriate?": [
+   "when does it make sense to check that a function was called"
+  ],
+  "Avoid overspecification": [
+   "my test checks every single call and breaks when I change anything small"
+  ]
+ },
+ "swe-at-google:abseil.io_resources_swe-book_html_ch14.html": {
+  "Fidelity": [
+   "all my small tests pass but the whole app still doesn't work"
+  ],
+  "Configuration issues": [
+   "a settings change took down the site even though all tests passed"
+  ],
+  "Why Not Have Larger Tests?": [
+   "why not just write only big tests that cover the entire app"
+  ],
+  "The benefits of hermetic SUTs": [
+   "how do I run full app tests without touching the internet or other services"
+  ],
+  "Case Study: Risks of testing in production and Webdriver Torso": [
+   "is it risky to run tests on the live site"
+  ],
+  "Record/replay proxies": [
+   "save real network traffic once and play it back in tests"
+  ],
+  "Test Data": [
+   "where do I get realistic data to fill my test environment"
+  ],
+  "Performance, Load, and Stress testing": [
+   "how do I make sure a new version isn't slower than the old one"
+  ],
+  "Bug bashes": [
+   "get the whole team together to try to break the app by clicking around"
+  ],
+  "A/B Diff Regression Testing": [
+   "run the old and new versions side by side and compare what they output"
+  ],
+  "Probers and Canary Analysis": [
+   "constantly check the live site with fake requests to see if it's working"
+  ],
+  "Disaster Recovery and Chaos Engineering": [
+   "break things on purpose to see if our system survives"
+  ],
+  "Driving out flakiness": [
+   "waiting two seconds in my test makes it slow and it still fails randomly"
+  ],
+  "Owning Large Tests": [
+   "nobody takes care of the big tests so they stay broken"
+  ]
+ },
+ "swe-at-google:abseil.io_resources_swe-book_html_ch15.html": {
+  "Why Deprecate?": [
+   "is it worth turning off an old system that still kind of works"
+  ],
+  "Why Is Deprecation So Hard?": [
+   "why won't people stop using our old tool even though the new one is better"
+  ],
+  "Deprecation During Design": [
+   "how do I design something so it's easy to get rid of someday"
+  ],
+  "Advisory Deprecation": [
+   "we told everybody the old version is going away but gave no date and nobody moved"
+  ],
+  "Compulsory Deprecation": [
+   "how do I force everyone off the old system by a certain date"
+  ],
+  "Deprecation Warnings": [
+   "too many warnings about outdated functions and people ignore them all"
+  ],
+  "Process Owners": [
+   "who should be responsible for shutting down an old system"
+  ],
+  "Discovery": [
+   "how do I find out who still uses my old code before deleting it"
+  ],
+  "Preventing backsliding": [
+   "people keep adding new uses of the thing we're trying to remove"
+  ]
+ },
+ "swe-at-google:abseil.io_resources_swe-book_html_ch16.html": {
+  "Why Is Version Control Important?": [
+   "is version control worth it if I'm the only one coding"
+  ],
+  "Centralized VCS Versus Distributed VCS": [
+   "what's the difference between git and older systems with one central server"
+  ],
+  "Scenario: no clear source of truth": [
+   "we have files named final v2 and nobody knows which one is real"
+  ],
+  "Dev Branches": [
+   "our branch lived for months and merging it back was horrible"
+  ],
+  "The “One-Version” Rule": [
+   "two parts of our program need different versions of the same library"
+  ],
+  "(Nearly) No Long-Lived Branches": [
+   "should everyone just work on the main branch"
+  ],
+  "Monorepos": [
+   "should all our projects live in one giant repo or many small ones"
+  ]
+ },
+ "swe-at-google:abseil.io_resources_swe-book_html_ch17.html": {
+  "How Do Googlers Use Code Search?": [
+   "why would a company need its own search engine for code"
+  ],
+  "Where?": [
+   "how do I find where a function is used across a huge codebase"
+  ],
+  "Integration with Other Developer Tools": [
+   "how do I jump from an error log straight to the line of code"
+  ],
+  "Ranking": [
+   "when I search code, how should the best results get picked to show first"
+  ],
+  "Expressiveness: Token Versus Substring Versus Regex": [
+   "searching code for symbols and punctuation doesn't work like normal search"
+  ]
+ },
+ "swe-at-google:abseil.io_resources_swe-book_html_ch18.html": {
+  "But All I Need Is a Compiler!": [
+   "why can't I just run the compiler by hand for my project"
+  ],
+  "Shell Scripts to the Rescue?": [
+   "my build is a pile of shell scripts and it's getting out of control"
+  ],
+  "The dark side of task-based build systems": [
+   "my build does steps in the wrong order unless I clean everything first"
+  ],
+  "Artifact-Based Build Systems": [
+   "build tool where you say what you want made instead of how to make it"
+  ],
+  "Isolating the environment": [
+   "it builds on my laptop but not on my friend's computer"
+  ],
+  "Making external dependencies deterministic": [
+   "a downloaded library changed and my build broke even though I changed nothing"
+  ],
+  "Remote caching": [
+   "share finished build pieces so teammates don't compile the same thing again"
+  ],
+  "Using Fine-Grained Modules and the 1:1:1 Rule": [
+   "should I split my project into lots of tiny modules"
+  ],
+  "Minimizing Module Visibility": [
+   "stop other teams from using my internal code"
+  ],
+  "Transitive external dependencies": [
+   "I use a library that uses another library, should I list both"
+  ],
+  "Security and reliability of external dependencies": [
+   "what if the site I download my libraries from goes down or gets hacked"
+  ]
+ },
+ "swe-at-google:abseil.io_resources_swe-book_html_ch19.html": {
+  "Notifications": [
+   "I get too many emails about code reviews"
+  ],
+  "Diffing": [
+   "what makes a side by side code comparison easier to read"
+  ],
+  "Analysis Results": [
+   "show automatic warnings right next to the code being reviewed"
+  ],
+  "\"Whose turn\" feature": [
+   "nobody knows if the review is waiting on me or on them"
+  ],
+  "Stage 5: Change Approvals (Scoring a Change)": [
+   "what does it mean when someone says looks good to me on a change"
+  ],
+  "After Commit: Tracking History": [
+   "why look back at old code reviews later"
+  ]
+ },
+ "swe-at-google:abseil.io_resources_swe-book_html_ch20.html": {
+  "Scalability": [
+   "how do you run a code checker on a giant codebase without it taking all day"
+  ],
+  "Usability": [
+   "our bug finding tool gives so many false alarms that everyone ignores it"
+  ],
+  "Focus on Developer Happiness": [
+   "how do I get programmers to actually like the code checking tool"
+  ],
+  "Make Static Analysis a Part of the Core Developer Workflow": [
+   "when should automatic code warnings show up so people fix them"
+  ],
+  "Suggested Fixes": [
+   "can the tool just fix the problem for me with one click"
+  ],
+  "Compiler Integration": [
+   "should a problem be a warning or stop the code from compiling"
+  ]
+ },
+ "swe-at-google:abseil.io_resources_swe-book_html_ch21.html": {
+  "Conflicting Requirements and Diamond Dependencies": [
+   "library A needs version 1 of something and library B needs version 2"
+  ],
+  "Compatibility Promises": [
+   "how do different languages promise that updates won't break my code"
+  ],
+  "Considerations When Importing": [
+   "what should I ask before adding somebody else's package to my project"
+  ],
+  "Nothing Changes (aka The Static Dependency Model)": [
+   "can I just freeze all my libraries forever"
+  ],
+  "Semantic Versioning": [
+   "what do the three numbers in a version like 2.4.1 mean"
+  ],
+  "Bundled Distribution Models": [
+   "why do linux distributions bundle a set of versions that work together"
+  ],
+  "SemVer Might Overpromise": [
+   "a tiny patch update broke my app even though the number said it was safe"
+  ],
+  "Minimum Version Selection": [
+   "install the oldest version that works instead of the newest"
+  ],
+  "Example: open sourcing gflags": [
+   "is putting my company's code online for free always a good idea"
+  ]
+ },
+ "swe-at-google:abseil.io_resources_swe-book_html_ch22.html": {
+  "What Is a Large-Scale Change?": [
+   "I need to change the same thing in thousands of files"
+  ],
+  "Who Deals with LSCs?": [
+   "who should do the work when an old function needs replacing everywhere"
+  ],
+  "Barriers to Atomic Changes": [
+   "why can't I change everything across the codebase in one single commit"
+  ],
+  "No Haunted Graveyards": [
+   "there's old scary code that everyone is afraid to touch"
+  ],
+  "Testing": [
+   "how do I test a change that touches half the codebase"
+  ],
+  "Case Study: Operation RoseHub": [
+   "volunteers fixed a security hole in thousands of open source projects"
+  ],
+  "Sharding and Submitting": [
+   "how do I break a huge change into small pieces that go in separately"
+  ],
+  "Cleanup": [
+   "the big migration is ninety percent done and stuck"
+  ]
+ },
+ "swe-at-google:abseil.io_resources_swe-book_html_ch23.html": {
+  "Fast Feedback Loops": [
+   "how do I find out quickly that my change broke something"
+  ],
+  "Accessible and actionable feedback": [
+   "the build failed and the message tells me nothing useful"
+  ],
+  "Why presubmit isn’t enough": [
+   "why not run every single test before letting code in"
+  ],
+  "CI Is Alerting": [
+   "how are failing tests like alarms on a live site"
+  ],
+  "Hermetic Testing": [
+   "my tests fail because some other server they talk to is down"
+  ],
+  "Culprit finding": [
+   "fifty changes went in and now a test fails, how do I find which one did it"
+  ],
+  "Failure management": [
+   "how fast should we undo a change that broke the build for everybody"
+  ],
+  "Scenario #2: Indecipherable test logs": [
+   "the test logs are impossible to read when a deploy fails"
+  ],
+  "Scenario #4: Keeping it green": [
+   "how do we keep the build passing when some tests always fail"
+  ],
+  "But I Can’t Afford CI": [
+   "we're a tiny startup, can we skip automated builds and tests"
+  ]
+ },
+ "swe-at-google:abseil.io_resources_swe-book_html_ch24.html": {
+  "Idioms of Continuous Delivery at Google": [
+   "is it safer to release small changes often or big ones rarely"
+  ],
+  "Velocity Is a Team Sport: How to Break Up a Deployment into Manageable Pieces": [
+   "our app is one big blob and releases are painful, should we split it"
+  ],
+  "Evaluating Changes in Isolation: Flag-Guarding Features": [
+   "how do I ship unfinished code without users seeing it"
+  ],
+  "Striving for Agility: Setting Up a Release Train": [
+   "how do we hit a release date when people always beg for one more feature"
+  ],
+  "No Binary Is Perfect": [
+   "should I wait until there are zero bugs before releasing"
+  ],
+  "Meet Your Release Deadline": [
+   "I missed the cutoff, can they hold the release for my feature"
+  ],
+  "Quality and User-Focus: Ship Only What Gets Used": [
+   "nobody uses half the features in our app and it keeps getting bigger"
+  ],
+  "Shifting Left: Making Data-Driven Decisions Earlier": [
+   "what works on my phone breaks on somebody's cheap old phone, how do we catch it"
+  ]
+ },
+ "swe-at-google:abseil.io_resources_swe-book_html_ch25.html": {
+  "Automation of Toil": [
+   "I'm tired of setting up each server by hand"
+  ],
+  "Automated scheduling": [
+   "let software decide which machine runs my program"
+  ],
+  "Containerization and Multitenancy": [
+   "how do several programs share a machine without messing with each other"
+  ],
+  "My neighbor’s dog barks in my RAM": [
+   "another program on the same computer ate all the memory and mine crashed"
+  ],
+  "Architecting for Failure": [
+   "what happens to my job if the machine dies halfway through"
+  ],
+  "Batch Versus Serving": [
+   "difference between a job that crunches data and one that answers users"
+  ],
+  "Managing State": [
+   "where should my app keep its data if any machine can disappear"
+  ],
+  "Connecting to a Service": [
+   "my program keeps moving between machines, how do others find its address"
+  ],
+  "One-Off Code": [
+   "I need to run a quick script once on lots of machines"
+  ],
+  "What is serverless?": [
+   "what does it mean when people say there's no server to manage"
+  ],
+  "The trade-off": [
+   "is it cheaper to only pay when my code runs or keep a machine on"
+  ],
+  "Public Versus Private": [
+   "should we use a cloud provider or run our own machines"
+  ]
+ }
+}

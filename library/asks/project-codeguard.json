@@ -1,0 +1,169 @@
+{
+ "project-codeguard:skills/codeguard/references/api-web-services.md": {
+  "GraphQL‑Specific Controls": [
+   "how do I stop someone from sending a giant nested query to my GraphQL API"
+  ],
+  "Management Endpoints": [
+   "should my admin pages be reachable from the open internet"
+  ]
+ },
+ "project-codeguard:skills/codeguard/references/authentication-mfa.md": {
+  "Password Policy": [
+   "what password rules should I set for my own site in 2026"
+  ],
+  "Recovery and Reset": [
+   "how do I build a forgot password email that can't be abused"
+  ]
+ },
+ "project-codeguard:skills/codeguard/references/authorization-access-control.md": {
+  "Core Principles": [
+   "what should happen by default when no rule says a user is allowed"
+  ],
+  "Preventing IDOR": [
+   "users can see other people's orders by changing the number in the link"
+  ]
+ },
+ "project-codeguard:skills/codeguard/references/client-side-web-security.md": {
+  "Framework Escape Hatches": [
+   "I use React so am I already safe from script injection"
+  ],
+  "Third‑Party JavaScript": [
+   "is it risky to paste a chat widget or analytics script on my site"
+  ]
+ },
+ "project-codeguard:skills/codeguard/references/crypto-algorithms.md": {
+  "Banned Algorithms": [
+   "which old hash and encryption methods should I never use"
+  ],
+  "Key Exchange (KEM)": [
+   "how do I get my encryption ready for quantum computers"
+  ]
+ },
+ "project-codeguard:skills/codeguard/references/data-storage.md": {
+  "Backend Database Protection": [
+   "how do I keep strangers from connecting to my database server"
+  ],
+  "Secure Permission Management": [
+   "should my app log in to the database as root"
+  ]
+ },
+ "project-codeguard:skills/codeguard/references/devops-ci-cd-containers.md": {
+  "Docker and Container Hardening": [
+   "what settings make a Docker container harder to break out of"
+  ],
+  "Node.js in Containers": [
+   "how should I write a Dockerfile for a Node app"
+  ],
+  "Virtual Patching (Temporary Mitigation)": [
+   "I can't fix a hole in my site yet, how can I block attacks meanwhile"
+  ]
+ },
+ "project-codeguard:skills/codeguard/references/digital-certificates.md": {
+  "Expiration Status": [
+   "what happens when a site's security certificate runs out"
+  ],
+  "Self-Signed Certificates": [
+   "is it ok to use a certificate I made myself"
+  ]
+ },
+ "project-codeguard:skills/codeguard/references/file-handling-and-uploads.md": {
+  "Filename Security": [
+   "what should I name the files people upload to my site"
+  ],
+  "Content Type and File Signature Validation": [
+   "how do I tell if an uploaded picture is really a picture"
+  ],
+  "Storage Security": [
+   "where on the server should I keep files that users upload"
+  ]
+ },
+ "project-codeguard:skills/codeguard/references/framework-and-languages.md": {
+  "Django": [
+   "what settings should I change before putting a Django site online"
+  ],
+  "Node.js": [
+   "what are the security basics for an Express or Node server"
+  ]
+ },
+ "project-codeguard:skills/codeguard/references/hardcoded-credentials.md": {
+  "Hardcoded Credentials": [
+   "is it ok to leave an API key in code if the repo is private"
+  ],
+  "Recognition Patterns": [
+   "what do leaked AWS or GitHub keys look like in code"
+  ]
+ },
+ "project-codeguard:skills/codeguard/references/iac-security.md": {
+  "Network Security": [
+   "my Terraform opens a port to 0.0.0.0/0, is that bad"
+  ],
+  "Secrets Management": [
+   "will marking a Terraform variable sensitive keep it out of the state file"
+  ]
+ },
+ "project-codeguard:skills/codeguard/references/input-validation-injection.md": {
+  "Prototype Pollution (JavaScript)": [
+   "how can user data mess up every object in my JavaScript app"
+  ]
+ },
+ "project-codeguard:skills/codeguard/references/logging.md": {
+  "What to Log": [
+   "which events should my app write down for security"
+  ],
+  "Detection & Alerting": [
+   "what strange login activity should set off an alarm"
+  ]
+ },
+ "project-codeguard:skills/codeguard/references/mcp-security.md": {
+  "Secure Tool and UX Design": [
+   "is one do everything tool for my AI a bad idea"
+  ],
+  "Human-in-the-Loop": [
+   "which AI tool calls should wait for a person to say yes"
+  ],
+  "All-Local (stdio or HTTP)": [
+   "my local MCP server uses HTTP, which address should it listen on"
+  ]
+ },
+ "project-codeguard:skills/codeguard/references/mobile-apps.md": {
+  "Ground Rules": [
+   "can someone pull an API key out of my phone app"
+  ],
+  "Secrets and Key Storage": [
+   "where should an iPhone or Android app save a login token"
+  ],
+  "Biometrics and Local Authentication": [
+   "can a fingerprint check in my app be faked"
+  ],
+  "WebViews": [
+   "is it safe to show a web page inside my mobile app"
+  ]
+ },
+ "project-codeguard:skills/codeguard/references/session-management-and-cookies.md": {
+  "Expiration and Logout": [
+   "how long should someone stay logged in before I kick them out"
+  ],
+  "Client-Side Storage": [
+   "should I keep the login token in localStorage"
+  ],
+  "Cookie Theft Detection and Response": [
+   "how can I notice that someone stole a user's login cookie"
+  ]
+ },
+ "project-codeguard:skills/codeguard/references/supply-chain-security.md": {
+  "Package Hygiene (npm focus applicable to others)": [
+   "should my build server run npm install or npm ci"
+  ],
+  "Development Practices": [
+   "how do I avoid installing a fake package with a similar name"
+  ],
+  "Vulnerability Management": [
+   "a library I use has a hole and there's no fix yet"
+  ]
+ },
+ "project-codeguard:skills/codeguard/references/xml-and-serialization.md": {
+  "XML Parser Hardening": [
+   "how do I safely read XML that comes from a stranger"
+  ]
+ }
+}

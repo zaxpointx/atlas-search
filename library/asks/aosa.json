@@ -1,0 +1,599 @@
+{
+ "aosa:docs/en/500L/a-3d-modeller.html": {
+  "Selecting Scene Objects": [
+   "how does a 3d program know which object I clicked on"
+  ]
+ },
+ "aosa:docs/en/500L/a-continuous-integration-system.html": {
+  "Introduction": [
+   "how would I build a little program that runs my tests every time I push code"
+  ],
+  "Error Handling": [
+   "what should happen if the machine running my tests dies halfway through"
+  ]
+ },
+ "aosa:docs/en/500L/a-flow-shop-scheduler.html": {
+  "Local Search": [
+   "there are too many possible schedules to try them all, how do I find a good enough one"
+  ]
+ },
+ "aosa:docs/en/500L/a-pedometer-in-the-real-world.html": {
+  "Pedometer Theory": [
+   "how does a phone count my steps from its motion sensor"
+  ],
+  "1. Jumpy Peaks": [
+   "how do I clean up jittery sensor readings so I don't count fake steps"
+  ]
+ },
+ "aosa:docs/en/500L/a-python-interpreter-written-in-python.html": {
+  "Building an Interpreter": [
+   "how does python actually run my code under the hood"
+  ],
+  "Dynamic Typing: What the Compiler Doesn't Know": [
+   "why can't python tell what type a variable is before the program runs"
+  ]
+ },
+ "aosa:docs/en/500L/a-rejection-sampler.html": {
+  "What is Sampling?": [
+   "how do I pick random items when some should be rarer than others, like game loot"
+  ],
+  "Working with Log Values": [
+   "multiplying lots of tiny probabilities gives me zero, how do I get around that"
+  ]
+ },
+ "aosa:docs/en/500L/a-simple-object-model.html": {
+  "Customizing Reading and Writing and Attribute": [
+   "how does python decide what to do when an attribute is not there"
+  ]
+ },
+ "aosa:docs/en/500L/a-simple-web-server.html": {
+  "Hello, Web": [
+   "how do I write a tiny web server from scratch in python"
+  ],
+  "Serving Static Pages": [
+   "how does a web server decide which file to send back for an address"
+  ]
+ },
+ "aosa:docs/en/500L/a-template-engine.html": {
+  "Compiling to Python": [
+   "how do those double curly brace html templates get turned into a finished page"
+  ]
+ },
+ "aosa:docs/en/500L/a-web-crawler-with-asyncio-coroutines.html": {
+  "Async": [
+   "how can one thread download hundreds of pages at once"
+  ],
+  "The Traditional Approach": [
+   "why does making one thread per download stop working when there are too many"
+  ]
+ },
+ "aosa:docs/en/500L/an-archaeology-inspired-database.html": {
+  "Designing a Database Like an Archaeologist": [
+   "how could a database keep every old version of the data so I can look back in time"
+  ]
+ },
+ "aosa:docs/en/500L/an-event-driven-web-framework.html": {
+  "Server-Sent Events (SSE)": [
+   "how can a server keep sending updates over one open connection"
+  ],
+  "WebSockets": [
+   "what makes websockets different from normal web requests"
+  ]
+ },
+ "aosa:docs/en/500L/blockcode-a-visual-programming-toolkit.html": {
+  "blocks.js": [
+   "how would I build a drag and drop coding toy like Scratch in the browser"
+  ]
+ },
+ "aosa:docs/en/500L/clustering-by-consensus.html": {
+  "Consensus by Paxos": [
+   "how do several servers agree on one answer when some of them might crash"
+  ],
+  "Interface Correctness": [
+   "every piece passes its own tests but they don't fit together, how do I catch that"
+  ]
+ },
+ "aosa:docs/en/500L/contingent-a-fully-dynamic-build-system.html": {
+  "Build Systems and Consistency": [
+   "my build shows stale output until I delete everything and start over, why"
+  ],
+  "Learning Connections": [
+   "how can a build tool work out by itself which files depend on which"
+  ]
+ },
+ "aosa:docs/en/500L/dagoba-an-in-memory-graph-database.html": {
+  "The Problem with Being Eager": [
+   "is it better to compute results only when they are needed or all up front"
+  ]
+ },
+ "aosa:docs/en/500L/dbdb-dog-bed-database.html": {
+  "Characterizing Failure": [
+   "what happens to my saved data if the program dies in the middle of a write"
+  ],
+  "Inserting and Updating": [
+   "how can a database save a change without overwriting the old data in place"
+  ]
+ },
+ "aosa:docs/en/500L/making-your-own-image-filters.html": {
+  "Photographs, the Digital Way": [
+   "what is a digital photo really made of"
+  ],
+  "Extracting the Dominant Hue from an Image": [
+   "how do I find the main color of a picture with code"
+  ]
+ },
+ "aosa:docs/en/500L/optical-character-recognition-ocr.html": {
+  "How Do We Use ANNs?": [
+   "how do I turn a drawing of a number into something a neural network can take in"
+  ],
+  "Training via Backpropagation (ocr.py)": [
+   "how does a neural network actually learn from its mistakes"
+  ]
+ },
+ "aosa:docs/en/500L/static-analysis.html": {
+  "Looking For Unused Variables": [
+   "can a tool catch a variable name I spelled wrong before I run the program"
+  ]
+ },
+ "aosa:docs/en/500L/the-same-origin-policy.html": {
+  "Same-Origin Policy": [
+   "why does the browser stop one website from reading data from another"
+  ],
+  "Cross-Origin Resource Sharing (CORS)": [
+   "my page can't call an API on another domain, how does the server allow it"
+  ],
+  "JSON with Padding (JSONP)": [
+   "how did sites get data from other domains by loading it as a script"
+  ]
+ },
+ "aosa:docs/en/500L/web-spreadsheet.html": {
+  "JS: Background Worker": [
+   "how do I run formulas typed by a user without freezing or breaking my page"
+  ]
+ },
+ "aosa:docs/en/posa/from-socialcalc-to-ethercalc.html": {
+  "Multi-core Scaling": [
+   "my node spreadsheet server only uses one core, how did a real project get around that"
+  ]
+ },
+ "aosa:docs/en/posa/high-performance-networking-in-chrome.html": {
+  "Optimizing DNS with Prefetching": [
+   "how does the browser look up addresses before I even click the link"
+  ],
+  "Optimizing Navigation with Prerendering": [
+   "how can a page seem to open instantly when I press enter"
+  ]
+ },
+ "aosa:docs/en/posa/infinispan.html": {
+  "The Grinder and Apache JMeter": [
+   "what free tools can hammer my server with fake traffic to see how it holds up"
+  ]
+ },
+ "aosa:docs/en/posa/memshrink.html": {
+  "You Make What You Measure": [
+   "my program uses tons of memory but nothing is technically leaking, what else could it be"
+  ],
+  "Not Your Fault Does Not Mean Not Your Problem": [
+   "users blame my app but the add-ons are the ones eating memory, is that my problem"
+  ]
+ },
+ "aosa:docs/en/posa/ninja.html": {
+  "Optimizing Ninja": [
+   "how do I find which parts of a slow program are worth speeding up"
+  ],
+  "Dependency Files": [
+   "how does a build know to recompile a file when only a header it includes changed"
+  ]
+ },
+ "aosa:docs/en/posa/parsing-xml-at-the-speed-of-light.html": {
+  "In-place parsing": [
+   "how do fast parsers avoid copying every piece of text they read"
+  ]
+ },
+ "aosa:docs/en/posa/secrets-of-mobile-network-performance.html": {
+  "Power Conservation": [
+   "why is the first request on a phone so slow after it sat idle"
+  ],
+  "TCP Fast Open": [
+   "can the back and forth at the start of each connection be skipped"
+  ]
+ },
+ "aosa:docs/en/posa/talos.html": {
+  "Understanding What You Are Measuring": [
+   "our speed tests give numbers but nobody knows what they mean, what should we do"
+  ],
+  "Rewrite vs. Refactor": [
+   "should we throw out our old test tool and start over or fix it bit by bit"
+  ]
+ },
+ "aosa:docs/en/posa/warp.html": {
+  "Issuing as Few System Calls as Possible": [
+   "why does asking the operating system for things too often slow down a web server"
+  ],
+  "Slowloris Protection": [
+   "what if someone opens lots of connections and sends data super slowly on purpose"
+  ]
+ },
+ "aosa:docs/en/posa/working-with-big-data-in-bioinformatics.html": {
+  "Thread-safety and Threading": [
+   "is safe to use from many threads the same as actually using many threads"
+  ]
+ },
+ "aosa:docs/en/posa/zotonic.html": {
+  "Problem Solving: Fighting the Slashdot Effect": [
+   "my small site suddenly got linked by a huge one, how do I survive the traffic"
+  ],
+  "Prevent Overload on Server Start or Restart": [
+   "how do I stop everything from hitting the server at once right after a restart"
+  ]
+ },
+ "aosa:docs/en/v1/asterisk.html": {
+  "1.1.1. Channels": [
+   "how does phone system software think about a call between two people"
+  ]
+ },
+ "aosa:docs/en/v1/audacity.html": {
+  "2.6. BlockFiles": [
+   "how can an audio editor cut something out of a three hour recording without lag"
+  ]
+ },
+ "aosa:docs/en/v1/bash.html": {
+  "3.5.3. Word Splitting": [
+   "why does my shell variable with a space in it turn into two arguments"
+  ],
+  "3.5.4. Globbing": [
+   "when does the star in a command get replaced with real file names"
+  ],
+  "3.7.1. What I Have Found Is Important": [
+   "what did someone learn from maintaining the same program for twenty years"
+  ]
+ },
+ "aosa:docs/en/v1/bdb.html": {
+  "4.6.2. Write-ahead Logging": [
+   "why do databases write to a log before changing the actual data"
+  ],
+  "4.7.2. The Conflict Matrix": [
+   "how does a database decide which locks can be held at the same time"
+  ],
+  "4.9.2. Recovery": [
+   "what does a database do when it starts back up after a crash"
+  ]
+ },
+ "aosa:docs/en/v1/cmake.html": {
+  "Dependency Analysis": [
+   "how does cmake know what to rebuild when a source file changes"
+  ],
+  "5.3.3. Plugins Did Not Work": [
+   "why did letting people write plugins in C go badly for a build tool"
+  ]
+ },
+ "aosa:docs/en/v1/graphite.html": {
+  "7.1. The Database Library: Storing Time-Series Data": [
+   "how should I store numbers that come in every minute for years without the file growing forever"
+  ],
+  "7.5. An Obvious Bottleneck": [
+   "everyone refreshes the same graphs and my server is dying, what helps"
+  ]
+ },
+ "aosa:docs/en/v1/hdfs.html": {
+  "8.2.1. NameNode": [
+   "how does a file system spread over thousands of machines remember where everything is"
+  ],
+  "8.3.3. Replication Management": [
+   "what happens when a machine holding copies of my file dies"
+  ]
+ },
+ "aosa:docs/en/v1/integration.html": {
+  "9.1.1. What Does Continuous Integration Software Do?": [
+   "what does a continuous integration tool actually do for me"
+  ],
+  "9.2.6. Trust": [
+   "is it dangerous to let a test server run code from strangers"
+  ]
+ },
+ "aosa:docs/en/v1/jitsi.html": {
+  "10.4. Protocol Provider Service": [
+   "how can one chat app support many different chat networks without a mess"
+  ]
+ },
+ "aosa:docs/en/v1/llvm.html": {
+  "11.1. A Quick Introduction to Classical Compiler Design": [
+   "what are the main steps in turning source code into a program"
+  ],
+  "11.6.3. Automatic Test Case Reduction with BugPoint": [
+   "a huge file crashes my compiler, how do I shrink it to the little piece that matters"
+  ]
+ },
+ "aosa:docs/en/v1/mercurial.html": {
+  "12.1.2. Distributed Version Control": [
+   "why can I commit with no internet in some version control tools but not others"
+  ],
+  "12.2.2. Fast Revision Storage: Revlogs": [
+   "how do you save every version of a file without storing full copies each time"
+  ]
+ },
+ "aosa:docs/en/v1/nosql.html": {
+  "13.4.3. Consistent Hash Rings": [
+   "I add a server and nearly all my keys move to a different one, how do I avoid that"
+  ],
+  "13.4.5. Which Partitioning Scheme to Use": [
+   "should I split data by ranges of keys or by hashing them"
+  ],
+  "13.5.2. Strong Consistency": [
+   "how many copies have to answer before I can trust that a value is the latest"
+  ],
+  "13.5.3. Eventual Consistency": [
+   "is it ok if copies of my data disagree for a little while"
+  ]
+ },
+ "aosa:docs/en/v1/packaging.html": {
+  "The Dependencies Issue": [
+   "why has installing python packages been such a mess with dependencies"
+  ],
+  "The Uninstall Issue": [
+   "why couldn't python cleanly remove a package it had installed"
+  ]
+ },
+ "aosa:docs/en/v1/riak.html": {
+  "15.5.1. Supervisor Callback Functions": [
+   "how does erlang restart broken pieces by itself so the system stays up"
+  ],
+  "15.6. Replication and Communication in Riak": [
+   "how does a database with no boss server spread data and gossip between nodes"
+  ]
+ },
+ "aosa:docs/en/v1/selenium.html": {
+  "16.3.5. Lower the Bus Factor": [
+   "what if the one person who understands our project leaves"
+  ],
+  "16.4.2. Dealing with the Combinatorial Explosion": [
+   "we support many browsers and many languages, how do we avoid writing every combination"
+  ]
+ },
+ "aosa:docs/en/v1/sendmail.html": {
+  "17.4.6. Accepting and Fixing Bogus Input": [
+   "should my program fix bad input quietly or reject it"
+  ],
+  "17.8.1. Things I Would Do Differently": [
+   "what would the author of an old famous mail program do differently today"
+  ]
+ },
+ "aosa:docs/en/v1/snowflock.html": {
+  "18.2. VM Cloning": [
+   "how can you make many copies of a running virtual machine in seconds"
+  ]
+ },
+ "aosa:docs/en/v1/socialcalc.html": {
+  "19.7.2. Conflict Resolution": [
+   "two people edit the same spreadsheet cell at once, how do you sort it out"
+  ],
+  "19.3. Command Run-loop": [
+   "how does a browser spreadsheet stay responsive while it recalculates"
+  ]
+ },
+ "aosa:docs/en/v1/telepathy.html": {
+  "20.5. Robustness": [
+   "how do I design an app so one crashing part does not take down the rest"
+  ]
+ },
+ "aosa:docs/en/v1/thousandparsec.html": {
+  "21.3.1. Server Persistence": [
+   "how do long running online games save so a server crash does not lose everything"
+  ]
+ },
+ "aosa:docs/en/v1/violet.html": {
+  "22.8. Undo/Redo": [
+   "how do I add undo and redo to my drawing app"
+  ],
+  "22.9. Plugin Architecture": [
+   "how can I let other people add new features to my program without touching its core"
+  ]
+ },
+ "aosa:docs/en/v1/vistrails.html": {
+  "23.1.2. Data and Workflow Provenance": [
+   "how do I keep track of exactly how I got a result so I can redo it later"
+  ],
+  "23.4.2. Visual Differences and Analogies": [
+   "how can I see what changed between two versions of a data workflow"
+  ]
+ },
+ "aosa:docs/en/v1/vtk.html": {
+  "24.2.3. Pipeline Architecture": [
+   "how do you chain steps that load, change and draw data for 3d graphics"
+  ]
+ },
+ "aosa:docs/en/v1/wesnoth.html": {
+  "25.1. Project Overview": [
+   "how can a game let players add content without knowing the main programming language"
+  ],
+  "25.4. Wesnoth's Multiplayer Implementation": [
+   "how does a turn based game keep all the players in sync over the internet"
+  ]
+ },
+ "aosa:docs/en/v2/distsys.html": {
+  "Redundancy": [
+   "how do I make sure one dead server does not take my whole site down"
+  ],
+  "Partitions": [
+   "my images don't fit on one server anymore, how do I split them up"
+  ],
+  "Indexes": [
+   "how do I find one tiny piece of data inside terabytes quickly"
+  ],
+  "Queues": [
+   "saving things takes too long when lots of people write at once, what helps"
+  ]
+ },
+ "aosa:docs/en/v2/ffreleng.html": {
+  "Who Can Send the \"Go to Build\"?": [
+   "who gets to say a release is ready to go"
+  ],
+  "Complete Updates vs. Partial Updates": [
+   "how do browsers update with a tiny download instead of the entire program"
+  ],
+  "Establishing Clear Handoffs": [
+   "releases are stressful because nobody knows whose turn it is, how do we fix that"
+  ]
+ },
+ "aosa:docs/en/v2/freertos.html": {
+  "3.1. What is \"Embedded\" and \"Real-Time\"?": [
+   "what makes the software in a pacemaker or car different from normal programs"
+  ],
+  "Task Priorities and the Ready List": [
+   "how does a little chip decide which task runs next"
+  ]
+ },
+ "aosa:docs/en/v2/gdb.html": {
+  "Breakpoints": [
+   "how does a debugger stop my program at a certain line"
+  ],
+  "Stack frames": [
+   "what is a stack frame when I look at a crash"
+  ]
+ },
+ "aosa:docs/en/v2/ghc.html": {
+  "Lightweight Threads and Parallelism": [
+   "how can a program have thousands of threads without slowing to a crawl"
+  ]
+ },
+ "aosa:docs/en/v2/git.html": {
+  "6.6. The Object Database": [
+   "what does git actually store inside the .git folder"
+  ],
+  "6.7. Storage and Compression Techniques": [
+   "how does git keep years of history without taking up a ton of space"
+  ]
+ },
+ "aosa:docs/en/v2/gpsd.html": {
+  "7.6. Zero Configuration, Zero Hassles": [
+   "how do I make a program that just works without any settings to fill in"
+  ],
+  "7.9. Designing for Zero Defects": [
+   "how do you write software for navigation where a bug could get people hurt"
+  ]
+ },
+ "aosa:docs/en/v2/ironlang.html": {
+  "8.6. Interpreting and Compilation": [
+   "why does some code start slow and then get faster the longer it runs"
+  ]
+ },
+ "aosa:docs/en/v2/itk.html": {
+  "Streaming": [
+   "how do you process an image that is too big to fit in memory"
+  ]
+ },
+ "aosa:docs/en/v2/mailman.html": {
+  "10.7. VERP": [
+   "how does a mailing list figure out which address is bouncing"
+  ],
+  "10.3. Runners": [
+   "how do you split a mail program into separate workers that each do one job"
+  ]
+ },
+ "aosa:docs/en/v2/matplotlib.html": {
+  "11.2. Overview of matplotlib Architecture": [
+   "what is going on inside matplotlib when I draw a graph"
+  ],
+  "11.7. Regression Testing": [
+   "how do you automatically test that a chart still looks right"
+  ]
+ },
+ "aosa:docs/en/v2/mediawiki.html": {
+  "Caching": [
+   "how does a site as big as Wikipedia serve so many readers"
+  ],
+  "Magic Words and Templates": [
+   "what are those things in double curly braces on wiki pages"
+  ]
+ },
+ "aosa:docs/en/v2/moodle.html": {
+  "Plugins": [
+   "how can schools customize Moodle without breaking when they upgrade"
+  ],
+  "Should This Script Mix Logic and Output?": [
+   "is it bad to mix the page html with the code that does the work"
+  ]
+ },
+ "aosa:docs/en/v2/nginx.html": {
+  "Workers Model": [
+   "how can one nginx process handle thousands of visitors at once"
+  ],
+  "14.1. Why Is High Concurrency Important?": [
+   "why does it matter if thousands of slow connections stay open together"
+  ]
+ },
+ "aosa:docs/en/v2/openmpi.html": {
+  "Plugin Architecture": [
+   "how do groups with different goals share one codebase without fighting"
+  ],
+  "The Message Passing Interface (MPI)": [
+   "how do programs on a supercomputer talk to each other"
+  ]
+ },
+ "aosa:docs/en/v2/oscar.html": {
+  "16.7. Lessons Learned": [
+   "what can go wrong in the design of a big medical records system over the years"
+  ]
+ },
+ "aosa:docs/en/v2/pjs.html": {
+  "Java programs have their own threads; JavaScript can lock up your browser.": [
+   "why does a long loop in javascript freeze the browser tab"
+  ],
+  "Make It Work": [
+   "how do I prove my code works and keeps working while I speed it up"
+  ]
+ },
+ "aosa:docs/en/v2/puppet.html": {
+  "Agent": [
+   "how does each server find out what setup it is supposed to have"
+  ],
+  "Resource Abstraction Layer": [
+   "how can one setup file work on different kinds of linux"
+  ]
+ },
+ "aosa:docs/en/v2/pypy.html": {
+  "19.5. The PyPy JIT": [
+   "why is one version of python so much faster than the normal one"
+  ]
+ },
+ "aosa:docs/en/v2/sqlalchemy.html": {
+  "20.2. The Core/ORM Dichotomy": [
+   "do I have to use objects for my tables or can I just write queries in python"
+  ],
+  "20.9. Unit of Work": [
+   "how does a python database library decide what order to save related things in"
+  ]
+ },
+ "aosa:docs/en/v2/twisted.html": {
+  "The Reactor": [
+   "how can one thread wait on lots of network connections and react to each"
+  ],
+  "web2: a lesson on rewrites": [
+   "is rewriting everything from scratch a good idea, what happened when a real project tried"
+  ]
+ },
+ "aosa:docs/en/v2/yesod.html": {
+  "Type Safety": [
+   "can the compiler catch it when I put the wrong kind of data in my database"
+  ],
+  "Type-Safe URLs": [
+   "how can I make broken links impossible inside my own site"
+  ]
+ },
+ "aosa:docs/en/v2/yocto.html": {
+  "Dependencies": [
+   "what is the difference between something needed to build a package and to run it"
+  ]
+ },
+ "aosa:docs/en/v2/zeromq.html": {
+  "24.6. Batching": [
+   "sending lots of tiny messages is slow, would grouping them help"
+  ],
+  "24.9. Lock-Free Algorithms": [
+   "how can threads share data without using locks"
+  ],
+  "24.4. Critical Path": [
+   "which part of a fast messaging program is really worth optimizing"
+  ]
+ }
+}

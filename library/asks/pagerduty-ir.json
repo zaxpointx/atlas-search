@@ -1,0 +1,348 @@
+{
+ "pagerduty-ir:docs/after/after_an_incident.md": {
+  "Steps for Incident Commander": [
+   "the outage is over, what does the person in charge still have to do"
+  ],
+  "Reviewing the Incident": [
+   "why look back at an outage in detail once it's fixed"
+  ]
+ },
+ "pagerduty-ir:docs/after/effective_post_mortems.md": {
+  "Dos": [
+   "what makes an outage report worth reading"
+  ],
+  "Don'ts": [
+   "things to avoid saying in an outage report"
+  ]
+ },
+ "pagerduty-ir:docs/after/post_mortem_process.md": {
+  "Owner Designation": [
+   "who gets picked to write up what went wrong"
+  ],
+  "Owner Responsibilities": [
+   "I was told to write the outage report, what are my duties"
+  ]
+ },
+ "pagerduty-ir:docs/after/post_mortem_template.md": {
+  "Introduction": [
+   "blank outage report I can copy and fill in"
+  ],
+  "Impact": [
+   "which numbers show how badly customers were affected"
+  ],
+  "External Message": [
+   "what do we tell customers after an outage is fixed"
+  ]
+ },
+ "pagerduty-ir:docs/before/call_etiquette.md": {
+  "First Steps": [
+   "I just joined an emergency call, what should I do first"
+  ],
+  "Lingo": [
+   "what do people mean by ack on an emergency call"
+  ],
+  "There's no incident commander on the call! I don't know what to do!": [
+   "nobody is in charge on this emergency call"
+  ]
+ },
+ "pagerduty-ir:docs/before/complex_incidents.md": {
+  "Identifying Complex Incidents": [
+   "several things broke at the same time and it's confusing"
+  ],
+  "Sub-Teams": [
+   "split people into smaller groups to fix different problems at once"
+  ]
+ },
+ "pagerduty-ir:docs/before/different_roles.md": {
+  "Why have one?": [
+   "why have one person in charge during an outage"
+  ],
+  "How can I become one?": [
+   "how can I learn to run emergency calls"
+  ],
+  "What are the responsibilities?": [
+   "what does the person running an outage call do"
+  ]
+ },
+ "pagerduty-ir:docs/before/severity_levels.md": {
+  "Introduction": [
+   "how do I rate how serious a problem is from 1 to 5"
+  ]
+ },
+ "pagerduty-ir:docs/before/what_is_an_incident.md": {
+  "What is an incident?": [
+   "what counts as an incident and what is just a bug"
+  ],
+  "What is a major incident?": [
+   "how many teams have to be involved before it's a major problem"
+  ],
+  "Automated Monitoring": [
+   "how do we find out something broke, from machines or from people"
+  ],
+  "Mentality Shift": [
+   "why do rules change when there's an emergency"
+  ]
+ },
+ "pagerduty-ir:docs/crisis/leadership.md": {
+  "Do's and Don'ts when Leading A Crisis": [
+   "what should leaders do and not do in a company crisis"
+  ],
+  "Succession planning": [
+   "what if the person who leads in a crisis can't be reached"
+  ]
+ },
+ "pagerduty-ir:docs/crisis/operations.md": {
+  "Crisis Classification Scheme": [
+   "when is a problem big enough to wake up the executives"
+  ]
+ },
+ "pagerduty-ir:docs/crisis/prework.md": {
+  "Crisis Simulations": [
+   "how can company leaders practice for a disaster"
+  ]
+ },
+ "pagerduty-ir:docs/during/during_an_incident.md": {
+  "Don't Panic!": [
+   "the site is down and I got paged, what are my first steps"
+  ],
+  "Steps for Incident Commander": [
+   "I'm in charge of this outage, what do I do step by step"
+  ],
+  "Steps for Scribe": [
+   "what should I write down while others fix the outage"
+  ],
+  "Steps for Subject Matter Experts": [
+   "I'm the database expert on the call, what's expected of me"
+  ],
+  "Steps for Customer Liaison": [
+   "who tells customers and posts updates while it's broken"
+  ]
+ },
+ "pagerduty-ir:docs/during/external_communication_guidelines.md": {
+  "When to communicate publicly": [
+   "when should we tell the public that something is broken"
+  ],
+  "Initial communication:": [
+   "what do we say first when we don't know what's wrong yet"
+  ],
+  "Updates": [
+   "how often should we update the status page"
+  ],
+  "Resolution": [
+   "what do we post once everything works again"
+  ]
+ },
+ "pagerduty-ir:docs/during/security_incident_response.md": {
+  "Checklist": [
+   "I think we've been hacked, what do I do in order"
+  ],
+  "Attack Mitigation": [
+   "how do I stop an attack that's happening right now"
+  ],
+  "Cut Off Attack Vector": [
+   "make sure the hacker can't get back in the same way"
+  ],
+  "Isolate Affected Instances": [
+   "should I wipe a hacked server right away or keep it"
+  ],
+  "Compromised Data": [
+   "how do I find out what data the hackers took"
+  ],
+  "Forensic Analysis": [
+   "how do I study a hacked machine to see what happened"
+  ],
+  "Internal Communication": [
+   "who inside the company should know we got hacked"
+  ],
+  "Liaise With Law Enforcement / External Actors": [
+   "should I call the police after a hack"
+  ]
+ },
+ "pagerduty-ir:docs/getting_started.md": {
+  "Introduction": [
+   "our small team has no plan for outages, where do we begin"
+  ],
+  "Define what an \"Incident\" and \"Major Incident\" are for you.": [
+   "how do I write a simple definition of an emergency for my team"
+  ],
+  "Practice": [
+   "run a fake emergency to get used to it"
+  ],
+  "Add in a Deputy as a role.": [
+   "the person in charge of outages needs a helper, when do I add one"
+  ]
+ },
+ "pagerduty-ir:docs/oncall/alerting_principles.md": {
+  "Alert Priority": [
+   "which alerts should wake someone up and which can wait till morning"
+  ],
+  "\"Production server disk space is filling, expected to be full in 48 hours. Log rotation is insufficient to resolve.\"": [
+   "disk will be full in two days, is that urgent"
+  ],
+  "Alert Content": [
+   "what should the text of an alert say"
+  ],
+  "Provide clear steps to resolve the problem, or link to a run book. Alerts with neither of these things are useless.": [
+   "the alert gives no hint about how to fix it"
+  ],
+  "Testing Your Alerts": [
+   "how do I make sure my alert really works"
+  ]
+ },
+ "pagerduty-ir:docs/oncall/being_oncall.md": {
+  "Responsibilities": [
+   "it's my first week on call, what am I supposed to do"
+  ],
+  "Not Responsibilities": [
+   "do I have to answer every alert the second it goes off"
+  ],
+  "Recommendations": [
+   "how should we set up the schedule for who's on call"
+  ],
+  "Notification Method Recommendations": [
+   "I sleep through my alerts, how should I set up my phone"
+  ],
+  "Etiquette": [
+   "good manners when you share on-call duty with teammates"
+  ]
+ },
+ "pagerduty-ir:docs/oncall/whos_oncall.md": {
+  "Introduction": [
+   "should people outside engineering be on call too"
+  ]
+ },
+ "pagerduty-ir:docs/resources/anti_patterns.md": {
+  "Getting everyone on the call.": [
+   "we wake up every engineer for every outage"
+  ],
+  "Too frequent status updates.": [
+   "the bosses want an update every five minutes during an outage"
+  ],
+  "Litigating severities during the incident call.": [
+   "people argue about how serious it is while the site is still down"
+  ],
+  "Hesitating to escalate to other responders.": [
+   "I feel bad waking up a coworker at 3am for help"
+  ],
+  "Neglecting the postmortem and followup activities.": [
+   "it's fixed so do we really need to write a report"
+  ],
+  "Trying to take on multiple roles.": [
+   "the person in charge also tries to fix the bug themselves"
+  ],
+  "Trying to be a hero.": [
+   "one person tries to fix everything alone"
+  ],
+  "Requiring Incident Commanders to have deep technical knowledge.": [
+   "does the person leading an outage need to be the best coder"
+  ]
+ },
+ "pagerduty-ir:docs/resources/chatops.md": {
+  "Introduction": [
+   "chat bot commands that help during an outage"
+  ]
+ },
+ "pagerduty-ir:docs/training/courses/incident_response.md": {
+  "What is Incident Response?": [
+   "what is the point of having an organized way to handle outages"
+  ],
+  "OK vs Not OK": [
+   "flip a switch in your head between normal days and emergencies"
+  ],
+  "Incident Commander": [
+   "is the leader of an emergency there to fix it"
+  ],
+  "Higher than the CEO": [
+   "the ceo joins the call and starts giving orders, who's in charge"
+  ],
+  "Acronym Overload": [
+   "people keep using abbreviations I don't know on the call"
+  ],
+  "Any Strong Objections?": [
+   "how do I get the group to agree on a plan fast"
+  ],
+  "Bystander Effect": [
+   "I said can someone do this and nobody did"
+  ],
+  "Assign Specific People": [
+   "how do I hand out tasks so they actually get done"
+  ],
+  "Time Limit": [
+   "should I give people a deadline when I ask them to check something"
+  ],
+  "Executive Swoop": [
+   "a boss bursts in and derails the people fixing the outage"
+  ],
+  "Handovers Are Encouraged": [
+   "I've been leading this outage for hours and I'm exhausted"
+  ]
+ },
+ "pagerduty-ir:docs/training/customer_liaison.md": {
+  "Responsibilities": [
+   "what does the person who talks to customers in an outage do"
+  ]
+ },
+ "pagerduty-ir:docs/training/deputy.md": {
+  "Responsibilities": [
+   "what does the second in command do during an outage"
+  ]
+ },
+ "pagerduty-ir:docs/training/glossary.md": {
+  "Span of Control": [
+   "how many people can one person manage in an emergency"
+  ],
+  "Grenade Thrower": [
+   "someone joins late, throws out a wild theory and then leaves"
+  ]
+ },
+ "pagerduty-ir:docs/training/incident_commander.md": {
+  "Size-Up": [
+   "how do I figure out what's going on at the start of an emergency"
+  ],
+  "Stabilize": [
+   "we have a few possible fixes, how do I pick one"
+  ],
+  "Start of Call Announcement": [
+   "what do I say to start an emergency call"
+  ],
+  "Gaining Consensus (Polling During a Decision)": [
+   "how do I ask if anyone objects without a long debate"
+  ],
+  "Transfer of Command": [
+   "how do I hand over control of an outage to someone else"
+  ],
+  "Getting Straight Answers": [
+   "I ask a yes or no question and get a long speech"
+  ],
+  "Executive Swoop - Overriding the Incident Commander": [
+   "an executive tries to take over my emergency call"
+  ],
+  "The Belligerent Responder": [
+   "someone on the call is being rude and won't follow instructions"
+  ]
+ },
+ "pagerduty-ir:docs/training/internal_liaison.md": {
+  "Provide Executive Status Updates": [
+   "how do I keep company bosses informed without bothering the fixers"
+  ]
+ },
+ "pagerduty-ir:docs/training/scribe.md": {
+  "Responsibilities": [
+   "what does the note taker do during an outage"
+  ],
+  "Note Important Actions": [
+   "what parts of an emergency call are worth writing down"
+  ]
+ },
+ "pagerduty-ir:docs/training/subject_matter_expert.md": {
+  "Before Going On-Call": [
+   "how do I prepare the day before my on-call week starts"
+  ],
+  "\"Never Hesitate to Escalate\"": [
+   "I'm stuck at 2am, is it okay to call someone else"
+  ],
+  "Wartime": [
+   "how are emergencies run differently from normal work days"
+  ]
+ }
+}
